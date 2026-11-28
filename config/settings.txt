@@ -1,0 +1,18 @@
+
+# Download all sources every 50 minutes
+SOURCE_UPDATE_MINUTES=50
+
+# Check all collected servers every cycle
+SERVER_CHECK_EVERY_UPDATE=true
+
+# TCP connection timeout, in seconds
+TCP_TIMEOUT=5
+
+# Maximum number of links in one output file
+MAX_LINKS_PER_FILE=50
+
+# Sort working servers by latency
+SORT_BY_LATENCY=true
+
+# Sing-Box validation is postponed
+SINGBOX_VALIDATION=false
