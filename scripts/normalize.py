@@ -104,7 +104,9 @@ def normalize_link(link):
             return ""
 
         try:
-            port = parsed.port or 443
+            port = parsed.port
+            if port is None:
+                port = 443
         except ValueError:
             return ""
 
