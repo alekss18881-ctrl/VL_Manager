@@ -222,7 +222,7 @@ def check_all_singbox(links, timeout, binary):
 
     workers = min(20, max(1, len(links)))
 
-    print(f"Starting Sing-Box HTTPS checks: {len(links)}")
+    print(f"Starting Sing-Box HTTPS and YouTube checks: {len(links)}")
 
     with concurrent.futures.ThreadPoolExecutor(
         max_workers=workers
@@ -244,11 +244,29 @@ def check_all_singbox(links, timeout, binary):
             completed += 1
 
             try:
-                ok, latency, reason = future.result()
-            except Exception as error:
-                ok, latency, reason = False, None, str(error)
+                (
+                    ok,
+                    latency,
+                    reason,
+                    youtube_ok,
+                    youtube_reason,
+                ) = future.result()
 
-            results.append((link, ok, latency, reason))
+            except Exception as error:
+                ok = False
+                latency = None
+                reason = str(error)
+                youtube_ok = None
+                youtube_reason = "NOT_TESTED"
+
+            results.append((
+                link,
+                ok,
+                latency,
+                reason,
+                youtube_ok,
+                youtube_reason,
+            ))
 
             if completed % 10 == 0 or completed == len(links):
                 print(
@@ -280,6 +298,9 @@ def build_info(
     singbox_enabled,
     singbox_alive_count,
     singbox_failed_count,
+    youtube_checked_count,
+    youtube_alive_count,
+    youtube_failed_count,
     alive_count,
     failed_count,
 ):
@@ -341,6 +362,12 @@ def build_info(
         f"Sing-Box HTTPS working: {singbox_alive_count}",
         f"Sing-Box HTTPS failed: {singbox_failed_count}",
         "",
+        "YOUTUBE CHECK",
+        "-------------",
+        f"YouTube checks performed: {youtube_checked_count}",
+        f"YouTube working: {youtube_alive_count}",
+        f"YouTube failed: {youtube_failed_count}",
+        "",
         "FINAL RESULTS",
         "-------------",
         f"Final working VLESS links: {alive_count}",
@@ -357,6 +384,7 @@ def build_info(
 def build_output(
     stage_dir,
     alive,
+    youtube_alive,
     failed,
     other_links,
     max_links,
@@ -372,11 +400,25 @@ def build_output(
     write_lines(vless_dir / "alive.txt", alive)
     write_lines(vless_dir / "failed.txt", failed)
 
+    # Existing regular VLESS files.
     for index in range(0, len(alive), max_links):
         part_number = index // max_links + 1
         part = alive[index:index + max_links]
 
         filename = f"final_{part_number:02d}.txt"
+        write_lines(vless_dir / filename, part)
+
+    # Separate YouTube-capable VLESS files.
+    write_lines(
+        vless_dir / "youtube_alive.txt",
+        youtube_alive[:max_links],
+    )
+
+    for index in range(max_links, len(youtube_alive), max_links):
+        part_number = index // max_links + 1
+        part = youtube_alive[index:index + max_links]
+
+        filename = f"youtube_alive_{part_number:02d}.txt"
         write_lines(vless_dir / filename, part)
 
     write_lines(
@@ -440,8 +482,6 @@ def main():
     downloaded_texts = []
     source_errors = []
 
-    # Download every source independently.
-    # A failed source does not stop the update.
     for number, url in enumerate(sources, start=1):
         print(f"Downloading source {number}/{len(sources)}: {url}")
 
@@ -461,7 +501,6 @@ def main():
         f"{sources_downloaded}/{len(sources)}"
     )
 
-    # Do not publish an empty result if every source failed.
     if sources_downloaded == 0:
         raise RuntimeError(
             "All sources failed to download. "
@@ -517,6 +556,10 @@ def main():
 
     singbox_alive_count = 0
     singbox_failed_count = 0
+    youtube_checked_count = 0
+    youtube_alive_count = 0
+    youtube_failed_count = 0
+    youtube_alive = []
 
     if singbox_enabled:
         tcp_links = [item[0] for item in tcp_alive]
@@ -547,9 +590,19 @@ def main():
 
         for item in singbox_alive:
             link = item[0]
+
             alive_results.append(
                 (link, True, tcp_latency.get(link), item[3])
             )
+
+            if item[4] is not None:
+                youtube_checked_count += 1
+
+                if item[4]:
+                    youtube_alive.append(link)
+                    youtube_alive_count += 1
+                else:
+                    youtube_failed_count += 1
 
         failed.extend(
             f"{item[0]}  # SINGBOX_FAILED: {item[3]}"
@@ -558,12 +611,16 @@ def main():
 
         print(f"Sing-Box HTTPS working: {singbox_alive_count}")
         print(f"Sing-Box HTTPS failed: {singbox_failed_count}")
+        print(f"YouTube checks performed: {youtube_checked_count}")
+        print(f"YouTube working: {youtube_alive_count}")
+        print(f"YouTube failed: {youtube_failed_count}")
 
     else:
         print(
             "WARNING: Sing-Box validation is disabled. "
             "Only TCP checks will be used."
         )
+
         alive_results = tcp_alive
 
     if sort_by_latency:
@@ -576,10 +633,16 @@ def main():
 
     alive = [item[0] for item in alive_results]
 
+    # Keep YouTube list in the same TCP-latency order as alive.txt.
+    youtube_set = set(youtube_alive)
+    youtube_alive = [
+        link for link in alive if link in youtube_set
+    ]
+
     print(f"Final working VLESS links: {len(alive)}")
+    print(f"YouTube-capable VLESS links: {len(youtube_alive)}")
     print(f"Total failed VLESS links: {len(failed)}")
 
-    # Preserve the previous subscription if no server works.
     if not alive:
         raise RuntimeError(
             "No working VLESS servers found. "
@@ -604,6 +667,9 @@ def main():
         singbox_enabled=singbox_enabled,
         singbox_alive_count=singbox_alive_count,
         singbox_failed_count=singbox_failed_count,
+        youtube_checked_count=youtube_checked_count,
+        youtube_alive_count=youtube_alive_count,
+        youtube_failed_count=youtube_failed_count,
         alive_count=len(alive),
         failed_count=len(failed),
     )
@@ -621,6 +687,7 @@ def main():
         build_output(
             stage_dir,
             alive,
+            youtube_alive,
             failed,
             sorted(set(other_links)),
             max_links,
@@ -635,6 +702,7 @@ def main():
 
     print("Output successfully updated.")
     print(f"Working VLESS links: {len(alive)}")
+    print(f"YouTube-capable VLESS links: {len(youtube_alive)}")
     print("Information file created: output/INFO.txt")
 
     if source_errors:
