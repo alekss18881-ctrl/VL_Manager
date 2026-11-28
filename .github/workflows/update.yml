@@ -94,7 +94,7 @@ jobs:
           path: output/
           retention-days: 7
 
-      - name: Save successful update time
+      - name: Publish output files to repository
         if: steps.interval.outputs.run_update == 'true'
         shell: bash
         run: |
@@ -103,11 +103,11 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add state/last_successful_update.txt
+          git add state/last_successful_update.txt output/
 
           if git diff --cached --quiet; then
-            echo "No timestamp changes to commit."
+            echo "No changes to publish."
           else
-            git commit -m "Update last successful run time"
+            git commit -m "Update VLESS subscription files"
             git push
           fi
