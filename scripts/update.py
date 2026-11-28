@@ -1,4 +1,3 @@
-
 #!/usr/bin/env python3
 
 import concurrent.futures
@@ -8,10 +7,12 @@ import socket
 import sys
 import tempfile
 import time
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 import urllib.request
+
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPT_DIR))
@@ -222,7 +223,9 @@ def check_all_singbox(links, timeout, binary):
 
     workers = min(20, max(1, len(links)))
 
-    print(f"Starting Sing-Box HTTPS and YouTube checks: {len(links)}")
+    print(
+        f"Starting Sing-Box HTTPS and YouTube checks: {len(links)}"
+    )
 
     with concurrent.futures.ThreadPoolExecutor(
         max_workers=workers
@@ -276,6 +279,17 @@ def check_all_singbox(links, timeout, binary):
     return results
 
 
+def youtube_failure_code(reason):
+    """
+    Convert detailed YouTube error text into a short statistics code.
+    """
+
+    if not reason:
+        return "UNKNOWN"
+
+    return reason.split(":", 1)[0].strip() or "UNKNOWN"
+
+
 def write_lines(path, lines):
     path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -301,6 +315,7 @@ def build_info(
     youtube_checked_count,
     youtube_alive_count,
     youtube_failed_count,
+    youtube_failure_reasons,
     alive_count,
     failed_count,
 ):
@@ -368,6 +383,20 @@ def build_info(
         f"YouTube working: {youtube_alive_count}",
         f"YouTube failed: {youtube_failed_count}",
         "",
+    ])
+
+    if youtube_failure_reasons:
+        lines.extend([
+            "YOUTUBE FAILURE REASONS",
+            "-----------------------",
+        ])
+
+        for reason, count in youtube_failure_reasons.most_common():
+            lines.append(f"{reason}: {count}")
+
+        lines.append("")
+
+    lines.extend([
         "FINAL RESULTS",
         "-------------",
         f"Final working VLESS links: {alive_count}",
@@ -400,7 +429,7 @@ def build_output(
     write_lines(vless_dir / "alive.txt", alive)
     write_lines(vless_dir / "failed.txt", failed)
 
-    # Existing regular VLESS files.
+    # Regular VLESS files.
     for index in range(0, len(alive), max_links):
         part_number = index // max_links + 1
         part = alive[index:index + max_links]
@@ -464,8 +493,12 @@ def main():
     singbox_timeout = max(
         5, get_int(settings, "SINGBOX_TIMEOUT", 15)
     )
-    max_links = max(1, get_int(settings, "MAX_LINKS_PER_FILE", 50))
-    sort_by_latency = get_bool(settings, "SORT_BY_LATENCY", True)
+    max_links = max(
+        1, get_int(settings, "MAX_LINKS_PER_FILE", 50)
+    )
+    sort_by_latency = get_bool(
+        settings, "SORT_BY_LATENCY", True
+    )
     singbox_enabled = get_bool(
         settings, "SINGBOX_VALIDATION", True
     )
@@ -483,7 +516,9 @@ def main():
     source_errors = []
 
     for number, url in enumerate(sources, start=1):
-        print(f"Downloading source {number}/{len(sources)}: {url}")
+        print(
+            f"Downloading source {number}/{len(sources)}: {url}"
+        )
 
         try:
             text = download_source(url)
@@ -556,10 +591,13 @@ def main():
 
     singbox_alive_count = 0
     singbox_failed_count = 0
+
     youtube_checked_count = 0
     youtube_alive_count = 0
     youtube_failed_count = 0
+
     youtube_alive = []
+    youtube_failure_reasons = Counter()
 
     if singbox_enabled:
         tcp_links = [item[0] for item in tcp_alive]
@@ -604,6 +642,9 @@ def main():
                 else:
                     youtube_failed_count += 1
 
+                    reason_code = youtube_failure_code(item[5])
+                    youtube_failure_reasons[reason_code] += 1
+
         failed.extend(
             f"{item[0]}  # SINGBOX_FAILED: {item[3]}"
             for item in singbox_failed
@@ -614,6 +655,15 @@ def main():
         print(f"YouTube checks performed: {youtube_checked_count}")
         print(f"YouTube working: {youtube_alive_count}")
         print(f"YouTube failed: {youtube_failed_count}")
+
+        if youtube_failure_reasons:
+            print("")
+            print("YouTube failure reasons:")
+
+            for reason, count in youtube_failure_reasons.most_common():
+                print(f"  {reason}: {count}")
+
+            print("")
 
     else:
         print(
@@ -633,7 +683,7 @@ def main():
 
     alive = [item[0] for item in alive_results]
 
-    # Keep YouTube list in the same TCP-latency order as alive.txt.
+    # Keep the YouTube list in the same TCP-latency order as alive.txt.
     youtube_set = set(youtube_alive)
     youtube_alive = [
         link for link in alive if link in youtube_set
@@ -670,6 +720,7 @@ def main():
         youtube_checked_count=youtube_checked_count,
         youtube_alive_count=youtube_alive_count,
         youtube_failed_count=youtube_failed_count,
+        youtube_failure_reasons=youtube_failure_reasons,
         alive_count=len(alive),
         failed_count=len(failed),
     )
