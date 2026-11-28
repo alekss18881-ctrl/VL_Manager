@@ -1,8 +1,8 @@
 VL_Manager - UPDATE INFORMATION
 ================================
 
-Last successful update: 2026-11-28 20:28:59 UTC
-Last server check: 2026-11-28 20:28:59 UTC
+Last successful update: 2026-11-28 20:54:34 UTC
+Last server check: 2026-11-28 20:54:34 UTC
 
 SOURCES
 -------
@@ -25,13 +25,13 @@ TCP failed: 21
 SING-BOX HTTPS CHECK
 --------------------
 Sing-Box validation: Enabled
-Sing-Box HTTPS working: 179
-Sing-Box HTTPS failed: 186
+Sing-Box HTTPS working: 189
+Sing-Box HTTPS failed: 176
 
 FINAL RESULTS
 -------------
-Final working VLESS links: 179
-Total failed VLESS links: 207
+Final working VLESS links: 189
+Total failed VLESS links: 197
 
 Validation method: TCP + Sing-Box HTTPS
 Status: SUCCESS
