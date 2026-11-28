@@ -51,6 +51,31 @@ jobs:
             echo "50 minutes have passed. Starting update."
           fi
 
+      - name: Install Sing-Box 1.12.22
+        if: steps.interval.outputs.run_update == 'true'
+        shell: bash
+        run: |
+          VERSION="1.12.22"
+          FILE="sing-box-${VERSION}-linux-amd64.tar.gz"
+          URL="https://github.com/SagerNet/sing-box/releases/download/v${VERSION}/${FILE}"
+
+          mkdir -p "$RUNNER_TEMP/singbox"
+
+          curl -fL --retry 3 "$URL" -o "$RUNNER_TEMP/$FILE"
+
+          tar -xzf "$RUNNER_TEMP/$FILE" -C "$RUNNER_TEMP/singbox"
+
+          BIN=$(find "$RUNNER_TEMP/singbox" -type f -name sing-box | head -n 1)
+
+          if [ -z "$BIN" ]; then
+            echo "Sing-Box binary not found"
+            exit 1
+          fi
+
+          sudo install -m 755 "$BIN" /usr/local/bin/sing-box
+
+          sing-box version
+
       - name: Run VL_Manager
         if: steps.interval.outputs.run_update == 'true'
         run: python scripts/update.py
@@ -73,5 +98,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add state/last_successful_update.txt
-          git commit -m "Update last successful run time"
-          git push
+
+          if git diff --cached --quiet; then
+            echo "No timestamp changes to commit."
+          else
+            git commit -m "Update last successful run time"
+            git push
+          fi
