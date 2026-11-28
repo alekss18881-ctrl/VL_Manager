@@ -1,0 +1,397 @@
+
+#!/usr/bin/env python3
+
+import concurrent.futures
+import os
+import re
+import shutil
+import socket
+import sys
+import tempfile
+import time
+from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
+
+import urllib.request
+
+# Import the normalizer created in the previous step.
+SCRIPT_DIR = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPT_DIR))
+from normalize import normalize_text
+
+
+ROOT = SCRIPT_DIR.parent
+SOURCES_FILE = ROOT / "config" / "sources.txt"
+SETTINGS_FILE = ROOT / "config" / "settings.txt"
+OUTPUT_DIR = ROOT / "output"
+
+LINK_RE = re.compile(
+    r"(?:vless|trojan|hysteria2?|hysteria)://[^\s\"'<>]+",
+    re.IGNORECASE,
+)
+
+OTHER_PROTOCOLS = {"trojan", "hysteria", "hysteria2"}
+
+
+def read_settings():
+    settings = {}
+
+    if not SETTINGS_FILE.exists():
+        return settings
+
+    for line in SETTINGS_FILE.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+
+        key, value = line.split("=", 1)
+        settings[key.strip()] = value.strip()
+
+    return settings
+
+
+def get_int(settings, key, default):
+    try:
+        return int(settings.get(key, default))
+    except (TypeError, ValueError):
+        return default
+
+
+def get_bool(settings, key, default=False):
+    value = settings.get(key, str(default)).lower()
+    return value in {"true", "1", "yes", "on"}
+
+
+def read_sources():
+    if not SOURCES_FILE.exists():
+        raise RuntimeError(f"Source list not found: {SOURCES_FILE}")
+
+    sources = []
+
+    for line in SOURCES_FILE.read_text(encoding="utf-8").splitlines():
+        url = line.strip()
+
+        if not url or url.startswith("#"):
+            continue
+
+        if not url.startswith(("http://", "https://")):
+            raise RuntimeError(f"Invalid source URL: {url}")
+
+        sources.append(url)
+
+    if not sources:
+        raise RuntimeError("No source URLs found in config/sources.txt")
+
+    return sources
+
+
+def download_source(url):
+    request = urllib.request.Request(
+        url,
+        headers={"User-Agent": "VL_Manager/1.0"},
+    )
+
+    with urllib.request.urlopen(request, timeout=30) as response:
+        content = response.read()
+
+    return content.decode("utf-8", errors="replace")
+
+
+def extract_links(text):
+    return LINK_RE.findall(text)
+
+
+def get_query(parsed):
+    return parse_qs(parsed.query, keep_blank_values=True)
+
+
+def first(query, key):
+    values = query.get(key, [])
+    return values[0] if values else ""
+
+
+def dedup_key(link):
+    """
+    Duplicate comparison:
+    host, port, UUID, security, type, sni, pbk, sid,
+    serviceName, path, flow, host header, alpn, fp.
+    Tag is deliberately ignored.
+    """
+    parsed = urlsplit(link)
+    query = get_query(parsed)
+
+    if "@" not in parsed.netloc:
+        return link
+
+    uuid = parsed.netloc.rsplit("@", 1)[0].lower()
+
+    try:
+        host = (parsed.hostname or "").rstrip(".").lower()
+        port = parsed.port or 443
+    except ValueError:
+        return link
+
+    fields = (
+        uuid,
+        host,
+        str(port),
+        first(query, "security").lower(),
+        first(query, "type").lower(),
+        first(query, "sni").lower(),
+        first(query, "pbk"),
+        first(query, "sid"),
+        first(query, "serviceName"),
+        first(query, "path"),
+        first(query, "flow"),
+        first(query, "host"),
+        first(query, "alpn").lower(),
+        first(query, "fp").lower(),
+    )
+
+    return fields
+
+
+def remove_duplicates(links):
+    seen = set()
+    unique = []
+
+    for link in links:
+        key = dedup_key(link)
+
+        if key in seen:
+            continue
+
+        seen.add(key)
+        unique.append(link)
+
+    return unique
+
+
+def get_server_address(link):
+    parsed = urlsplit(link)
+
+    try:
+        host = parsed.hostname
+        port = parsed.port or 443
+    except ValueError:
+        return None, None
+
+    return host, port
+
+
+def check_tcp(link, timeout):
+    host, port = get_server_address(link)
+
+    if not host or not port:
+        return False, None, "Invalid host or port"
+
+    started = time.perf_counter()
+
+    try:
+        with socket.create_connection((host, port), timeout=timeout):
+            latency_ms = (time.perf_counter() - started) * 1000
+            return True, latency_ms, "TCP reachable"
+
+    except (OSError, TimeoutError) as error:
+        return False, None, str(error)
+
+
+def check_all(links, timeout):
+    results = []
+
+    workers = min(100, max(1, len(links)))
+
+    with concurrent.futures.ThreadPoolExecutor(
+        max_workers=workers
+    ) as executor:
+        futures = {
+            executor.submit(check_tcp, link, timeout): link
+            for link in links
+        }
+
+        for future in concurrent.futures.as_completed(futures):
+            link = futures[future]
+
+            try:
+                ok, latency, reason = future.result()
+            except Exception as error:
+                ok, latency, reason = False, None, str(error)
+
+            results.append((link, ok, latency, reason))
+
+    return results
+
+
+def write_lines(path, lines):
+    path.parent.mkdir(parents=True, exist_ok=True)
+
+    with path.open("w", encoding="utf-8") as file:
+        for line in lines:
+            file.write(line + "\n")
+
+
+def build_output(stage_dir, alive, failed, other_links, max_links):
+    vless_dir = stage_dir / "vless"
+    other_dir = stage_dir / "other_protocols"
+
+    vless_dir.mkdir(parents=True, exist_ok=True)
+    other_dir.mkdir(parents=True, exist_ok=True)
+
+    write_lines(vless_dir / "alive.txt", alive)
+    write_lines(vless_dir / "failed.txt", failed)
+
+    # Split working VLESS links into files of at most MAX_LINKS_PER_FILE.
+    for index in range(0, len(alive), max_links):
+        part_number = index // max_links + 1
+        part = alive[index:index + max_links]
+
+        filename = f"final_{part_number:02d}.txt"
+        write_lines(vless_dir / filename, part)
+
+    write_lines(
+        other_dir / "trojan_hysteria.txt",
+        other_links,
+    )
+
+
+def publish_output(stage_dir):
+    """
+    Replace the previous output directory only after a successful run.
+    Restore the previous directory if publishing fails.
+    """
+    backup_dir = OUTPUT_DIR.with_name("output_previous")
+
+    if backup_dir.exists():
+        shutil.rmtree(backup_dir)
+
+    had_previous = OUTPUT_DIR.exists()
+
+    try:
+        if had_previous:
+            OUTPUT_DIR.rename(backup_dir)
+
+        stage_dir.rename(OUTPUT_DIR)
+
+        if backup_dir.exists():
+            shutil.rmtree(backup_dir)
+
+    except Exception:
+        if OUTPUT_DIR.exists() and backup_dir.exists():
+            shutil.rmtree(OUTPUT_DIR)
+
+        if backup_dir.exists():
+            backup_dir.rename(OUTPUT_DIR)
+
+        raise
+
+
+def main():
+    settings = read_settings()
+
+    timeout = max(1, get_int(settings, "TCP_TIMEOUT", 5))
+    max_links = max(1, get_int(settings, "MAX_LINKS_PER_FILE", 50))
+    sort_by_latency = get_bool(settings, "SORT_BY_LATENCY", True)
+
+    print("=== VL_Manager update started ===")
+
+    sources = read_sources()
+    print(f"Sources configured: {len(sources)}")
+
+    # Download every source first. If one fails, do not publish partial data.
+    downloaded_texts = []
+
+    for number, url in enumerate(sources, start=1):
+        print(f"Downloading source {number}/{len(sources)}: {url}")
+        text = download_source(url)
+        downloaded_texts.append(text)
+
+    print("All sources downloaded successfully.")
+
+    raw_vless = []
+    other_links = []
+
+    for text in downloaded_texts:
+        for link in extract_links(text):
+            protocol = link.split("://", 1)[0].lower()
+
+            if protocol == "vless":
+                raw_vless.append(link)
+            elif protocol in OTHER_PROTOCOLS:
+                other_links.append(link)
+
+    print(f"VLESS links found: {len(raw_vless)}")
+    print(f"Trojan/Hysteria links found: {len(other_links)}")
+
+    # Use the normalizer from scripts/normalize.py.
+    normalized = []
+
+    for link in raw_vless:
+        result = normalize_text(link)
+
+        if result:
+            normalized.extend(result)
+
+    print(f"VLESS links normalized: {len(normalized)}")
+
+    unique = remove_duplicates(normalized)
+    print(f"Unique VLESS links: {len(unique)}")
+
+    print("Starting TCP checks...")
+    checked = check_all(unique, timeout)
+
+    alive_results = [
+        item for item in checked if item[1]
+    ]
+    failed_results = [
+        item for item in checked if not item[1]
+    ]
+
+    if sort_by_latency:
+        alive_results.sort(key=lambda item: item[2])
+
+    alive = [item[0] for item in alive_results]
+    failed = [
+        f"{item[0]}  # TCP_FAILED: {item[3]}"
+        for item in failed_results
+    ]
+
+    print(f"TCP reachable: {len(alive)}")
+    print(f"TCP failed: {len(failed)}")
+
+    # Build new output in a temporary directory.
+    OUTPUT_DIR.parent.mkdir(parents=True, exist_ok=True)
+
+    stage_dir = Path(
+        tempfile.mkdtemp(
+            prefix="output_stage_",
+            dir=str(OUTPUT_DIR.parent),
+        )
+    )
+
+    try:
+        build_output(
+            stage_dir,
+            alive,
+            failed,
+            sorted(set(other_links)),
+            max_links,
+        )
+
+        publish_output(stage_dir)
+
+    finally:
+        if stage_dir.exists():
+            shutil.rmtree(stage_dir)
+
+    print("Output successfully updated.")
+    print(f"Working VLESS links: {len(alive)}")
+    print("=== VL_Manager update completed ===")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except Exception as error:
+        print(f"UPDATE FAILED: {error}", file=sys.stderr)
+        raise SystemExit(1)
