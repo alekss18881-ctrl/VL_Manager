@@ -2,13 +2,13 @@
 #!/usr/bin/env python3
 
 import concurrent.futures
-import os
 import re
 import shutil
 import socket
 import sys
 import tempfile
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 import urllib.request
@@ -266,23 +266,112 @@ def write_lines(path, lines):
             file.write(line + "\n")
 
 
-def build_output(stage_dir, alive, failed, other_links, max_links):
+def build_info(
+    update_time,
+    sources_total,
+    sources_downloaded,
+    source_errors,
+    raw_vless_count,
+    other_count,
+    normalized_count,
+    unique_count,
+    tcp_alive_count,
+    tcp_failed_count,
+    singbox_enabled,
+    singbox_alive_count,
+    singbox_failed_count,
+    alive_count,
+    failed_count,
+):
+    if singbox_enabled:
+        validation = "TCP + Sing-Box HTTPS"
+        singbox_status = "Enabled"
+    else:
+        validation = "TCP only"
+        singbox_status = "Disabled"
+
+    if source_errors:
+        status = "SUCCESS - PARTIAL SOURCES"
+    else:
+        status = "SUCCESS"
+
+    lines = [
+        "VL_Manager - UPDATE INFORMATION",
+        "================================",
+        "",
+        f"Last successful update: {update_time}",
+        f"Last server check: {update_time}",
+        "",
+        "SOURCES",
+        "-------",
+        f"Sources configured: {sources_total}",
+        f"Sources downloaded: {sources_downloaded}",
+        f"Sources failed: {len(source_errors)}",
+        "",
+    ]
+
+    if source_errors:
+        lines.extend([
+            "FAILED SOURCES",
+            "--------------",
+        ])
+
+        for url, error in source_errors:
+            lines.append(f"URL: {url}")
+            lines.append(f"Error: {error}")
+
+        lines.append("")
+
+    lines.extend([
+        "VLESS STATISTICS",
+        "----------------",
+        f"VLESS links collected: {raw_vless_count}",
+        f"VLESS links normalized: {normalized_count}",
+        f"Unique VLESS links: {unique_count}",
+        f"Other protocol links: {other_count}",
+        "",
+        "TCP CHECK",
+        "---------",
+        f"TCP reachable: {tcp_alive_count}",
+        f"TCP failed: {tcp_failed_count}",
+        "",
+        "SING-BOX HTTPS CHECK",
+        "--------------------",
+        f"Sing-Box validation: {singbox_status}",
+        f"Sing-Box HTTPS working: {singbox_alive_count}",
+        f"Sing-Box HTTPS failed: {singbox_failed_count}",
+        "",
+        "FINAL RESULTS",
+        "-------------",
+        f"Final working VLESS links: {alive_count}",
+        f"Total failed VLESS links: {failed_count}",
+        "",
+        f"Validation method: {validation}",
+        f"Status: {status}",
+        "",
+    ])
+
+    return "\n".join(lines)
+
+
+def build_output(
+    stage_dir,
+    alive,
+    failed,
+    other_links,
+    max_links,
+    info_text,
+):
     vless_dir = stage_dir / "vless"
     other_dir = stage_dir / "other_protocols"
 
     vless_dir.mkdir(parents=True, exist_ok=True)
     other_dir.mkdir(parents=True, exist_ok=True)
 
-    # All working VLESS links in one file.
     write_lines(vless_dir / "all.txt", alive)
-
-    # Separate file with working links for convenience.
     write_lines(vless_dir / "alive.txt", alive)
-
-    # Failed VLESS links with failure reasons.
     write_lines(vless_dir / "failed.txt", failed)
 
-    # Split working links into files with a maximum of max_links.
     for index in range(0, len(alive), max_links):
         part_number = index // max_links + 1
         part = alive[index:index + max_links]
@@ -290,11 +379,13 @@ def build_output(stage_dir, alive, failed, other_links, max_links):
         filename = f"final_{part_number:02d}.txt"
         write_lines(vless_dir / filename, part)
 
-    # Other protocols are stored separately and are not validated by Sing-Box.
     write_lines(
         other_dir / "trojan_hysteria.txt",
         other_links,
     )
+
+    info_path = stage_dir / "INFO.txt"
+    info_path.write_text(info_text, encoding="utf-8")
 
 
 def publish_output(stage_dir):
@@ -347,13 +438,35 @@ def main():
     print(f"Sources configured: {len(sources)}")
 
     downloaded_texts = []
+    source_errors = []
 
+    # Download every source independently.
+    # A failed source does not stop the update.
     for number, url in enumerate(sources, start=1):
         print(f"Downloading source {number}/{len(sources)}: {url}")
-        text = download_source(url)
-        downloaded_texts.append(text)
 
-    print("All sources downloaded successfully.")
+        try:
+            text = download_source(url)
+            downloaded_texts.append(text)
+            print(f"Source {number} downloaded successfully.")
+
+        except Exception as error:
+            source_errors.append((url, str(error)))
+            print(f"WARNING: Source {number} failed: {error}")
+
+    sources_downloaded = len(downloaded_texts)
+
+    print(
+        f"Sources downloaded successfully: "
+        f"{sources_downloaded}/{len(sources)}"
+    )
+
+    # Do not publish an empty result if every source failed.
+    if sources_downloaded == 0:
+        raise RuntimeError(
+            "All sources failed to download. "
+            "Previous output files will be preserved."
+        )
 
     raw_vless = []
     other_links = []
@@ -402,6 +515,9 @@ def main():
         for item in tcp_failed
     ]
 
+    singbox_alive_count = 0
+    singbox_failed_count = 0
+
     if singbox_enabled:
         tcp_links = [item[0] for item in tcp_alive]
 
@@ -418,6 +534,9 @@ def main():
         singbox_failed = [
             item for item in singbox_results if not item[1]
         ]
+
+        singbox_alive_count = len(singbox_alive)
+        singbox_failed_count = len(singbox_failed)
 
         alive_results = []
 
@@ -437,8 +556,8 @@ def main():
             for item in singbox_failed
         )
 
-        print(f"Sing-Box HTTPS working: {len(singbox_alive)}")
-        print(f"Sing-Box HTTPS failed: {len(singbox_failed)}")
+        print(f"Sing-Box HTTPS working: {singbox_alive_count}")
+        print(f"Sing-Box HTTPS failed: {singbox_failed_count}")
 
     else:
         print(
@@ -460,6 +579,35 @@ def main():
     print(f"Final working VLESS links: {len(alive)}")
     print(f"Total failed VLESS links: {len(failed)}")
 
+    # Preserve the previous subscription if no server works.
+    if not alive:
+        raise RuntimeError(
+            "No working VLESS servers found. "
+            "Previous output files will be preserved."
+        )
+
+    update_time = datetime.now(timezone.utc).strftime(
+        "%Y-%m-%d %H:%M:%S UTC"
+    )
+
+    info_text = build_info(
+        update_time=update_time,
+        sources_total=len(sources),
+        sources_downloaded=sources_downloaded,
+        source_errors=source_errors,
+        raw_vless_count=len(raw_vless),
+        other_count=len(other_links),
+        normalized_count=len(normalized),
+        unique_count=len(unique),
+        tcp_alive_count=len(tcp_alive),
+        tcp_failed_count=len(tcp_failed),
+        singbox_enabled=singbox_enabled,
+        singbox_alive_count=singbox_alive_count,
+        singbox_failed_count=singbox_failed_count,
+        alive_count=len(alive),
+        failed_count=len(failed),
+    )
+
     OUTPUT_DIR.parent.mkdir(parents=True, exist_ok=True)
 
     stage_dir = Path(
@@ -476,6 +624,7 @@ def main():
             failed,
             sorted(set(other_links)),
             max_links,
+            info_text,
         )
 
         publish_output(stage_dir)
@@ -486,6 +635,16 @@ def main():
 
     print("Output successfully updated.")
     print(f"Working VLESS links: {len(alive)}")
+    print("Information file created: output/INFO.txt")
+
+    if source_errors:
+        print(
+            "WARNING: Update completed with "
+            "some unavailable sources."
+        )
+    else:
+        print("All sources downloaded successfully.")
+
     print("=== VL_Manager update completed ===")
 
 
