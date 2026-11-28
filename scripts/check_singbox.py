@@ -10,6 +10,9 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 
+YOUTUBE_TEST_VIDEO = "aqz-KE-bpKQ"
+
+
 def first(query, key, default=""):
     values = query.get(key, [])
     return values[0] if values else default
@@ -153,6 +156,186 @@ def wait_for_proxy(port, process, timeout=5):
     return False
 
 
+def curl_command(socks_port, url, timeout):
+    return [
+        "curl",
+        "--silent",
+        "--show-error",
+        "--location",
+        "--compressed",
+        "--user-agent",
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36",
+        "--connect-timeout",
+        str(min(timeout, 10)),
+        "--max-time",
+        str(timeout),
+        "--socks5-hostname",
+        f"127.0.0.1:{socks_port}",
+        url,
+    ]
+
+
+def check_youtube(socks_port, timeout):
+    """
+    Returns:
+        (True, reason) when YouTube page and video data both work.
+        (False, reason) otherwise.
+    """
+
+    try:
+        # Test 1: YouTube connectivity endpoint.
+        endpoint = subprocess.run(
+            curl_command(
+                socks_port,
+                "https://www.youtube.com/generate_204",
+                timeout,
+            ) + [
+                "--output", "/dev/null",
+                "--write-out", "%{http_code}",
+            ],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            text=True,
+            timeout=timeout + 5,
+        )
+
+        if endpoint.returncode != 0:
+            return False, (
+                "YOUTUBE_ENDPOINT_FAILED: "
+                f"{endpoint.stderr.strip()[:200]}"
+            )
+
+        if endpoint.stdout.strip() != "204":
+            return False, (
+                "YOUTUBE_ENDPOINT_HTTP: "
+                f"{endpoint.stdout.strip()}"
+            )
+
+        # Test 2: download a real video stream fragment.
+        watch_url = (
+            "https://www.youtube.com/watch?v="
+            + YOUTUBE_TEST_VIDEO
+        )
+
+        page = subprocess.run(
+            curl_command(socks_port, watch_url, timeout),
+            stdout=subprocess.PIPE,
+            stderr=subprocess.PIPE,
+            timeout=timeout + 5,
+        )
+
+        if page.returncode != 0:
+            return False, (
+                "YOUTUBE_PAGE_FAILED: "
+                f"{page.stderr.decode(errors='replace')[:200]}"
+            )
+
+        html = page.stdout.decode("utf-8", errors="replace")
+
+        marker = "ytInitialPlayerResponse"
+        marker_position = html.find(marker)
+
+        if marker_position < 0:
+            return False, "YOUTUBE_PLAYER_DATA_NOT_FOUND"
+
+        json_start = html.find("{", marker_position)
+
+        if json_start < 0:
+            return False, "YOUTUBE_PLAYER_JSON_NOT_FOUND"
+
+        decoder = json.JSONDecoder()
+
+        try:
+            player_data, _ = decoder.raw_decode(html[json_start:])
+        except json.JSONDecodeError:
+            return False, "YOUTUBE_PLAYER_JSON_INVALID"
+
+        streaming = player_data.get("streamingData", {})
+
+        formats = (
+            streaming.get("formats", [])
+            + streaming.get("adaptiveFormats", [])
+        )
+
+        video_url = ""
+
+        for item in formats:
+            candidate = item.get("url", "")
+
+            if not candidate:
+                continue
+
+            mime_type = item.get("mimeType", "")
+
+            if not mime_type.startswith("video/"):
+                continue
+
+            hostname = urlsplit(candidate).hostname or ""
+
+            if (
+                hostname == "googlevideo.com"
+                or hostname.endswith(".googlevideo.com")
+            ):
+                video_url = candidate
+                break
+
+        if not video_url:
+            return False, (
+                "YOUTUBE_DIRECT_VIDEO_URL_NOT_FOUND"
+            )
+
+        # Download only the first 1024 bytes.
+        with tempfile.TemporaryDirectory(
+            prefix="vl_youtube_"
+        ) as temp:
+            video_path = Path(temp) / "video.part"
+
+            download = subprocess.run(
+                curl_command(socks_port, video_url, timeout) + [
+                    "--range", "0-1023",
+                    "--max-filesize", "1048576",
+                    "--output", str(video_path),
+                    "--write-out", "%{http_code}",
+                ],
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+                text=True,
+                timeout=timeout + 5,
+            )
+
+            if download.returncode != 0:
+                return False, (
+                    "YOUTUBE_VIDEO_DOWNLOAD_FAILED: "
+                    f"{download.stderr.strip()[:200]}"
+                )
+
+            status = download.stdout.strip()
+
+            if status not in ("200", "206"):
+                return False, (
+                    f"YOUTUBE_VIDEO_HTTP: {status}"
+                )
+
+            if not video_path.exists():
+                return False, "YOUTUBE_VIDEO_EMPTY"
+
+            size = video_path.stat().st_size
+
+            if size <= 0:
+                return False, "YOUTUBE_VIDEO_EMPTY"
+
+        return True, (
+            f"YOUTUBE_OK: HTTP 204, video data received ({size} bytes)"
+        )
+
+    except subprocess.TimeoutExpired:
+        return False, "YOUTUBE_TIMEOUT"
+
+    except Exception as error:
+        return False, f"YOUTUBE_ERROR: {error}"
+
+
 def check_singbox(link, timeout=15, binary="sing-box"):
     started = time.perf_counter()
     process = None
@@ -161,7 +344,9 @@ def check_singbox(link, timeout=15, binary="sing-box"):
         socks_port = get_free_port()
         config = make_config(link, socks_port)
 
-        with tempfile.TemporaryDirectory(prefix="vl_singbox_") as temp:
+        with tempfile.TemporaryDirectory(
+            prefix="vl_singbox_"
+        ) as temp:
             config_path = Path(temp) / "config.json"
             log_path = Path(temp) / "sing-box.log"
 
@@ -180,8 +365,17 @@ def check_singbox(link, timeout=15, binary="sing-box"):
                 )
 
                 if validation.returncode != 0:
-                    reason = (validation.stderr or validation.stdout).strip()
-                    return False, None, f"CONFIG_ERROR: {reason[:300]}"
+                    reason = (
+                        validation.stderr or validation.stdout
+                    ).strip()
+
+                    return (
+                        False,
+                        None,
+                        f"CONFIG_ERROR: {reason[:300]}",
+                        None,
+                        "NOT_TESTED",
+                    )
 
                 process = subprocess.Popen(
                     [binary, "run", "-c", str(config_path)],
@@ -191,10 +385,19 @@ def check_singbox(link, timeout=15, binary="sing-box"):
 
                 if not wait_for_proxy(socks_port, process):
                     log_file.flush()
+
                     details = log_path.read_text(
-                        encoding="utf-8", errors="replace"
+                        encoding="utf-8",
+                        errors="replace",
                     )[-500:]
-                    return False, None, f"PROXY_START_FAILED: {details}"
+
+                    return (
+                        False,
+                        None,
+                        f"PROXY_START_FAILED: {details}",
+                        None,
+                        "NOT_TESTED",
+                    )
 
                 request = subprocess.run(
                     [
@@ -217,22 +420,55 @@ def check_singbox(link, timeout=15, binary="sing-box"):
 
                 if request.returncode != 0:
                     reason = request.stderr.strip()
-                    return False, None, f"HTTPS_FAILED: {reason[:300]}"
+
+                    return (
+                        False,
+                        None,
+                        f"HTTPS_FAILED: {reason[:300]}",
+                        None,
+                        "NOT_TESTED",
+                    )
 
                 status = request.stdout.strip()
 
                 if not status.startswith("2"):
-                    return False, None, f"HTTP_STATUS: {status}"
+                    return (
+                        False,
+                        None,
+                        f"HTTP_STATUS: {status}",
+                        None,
+                        "NOT_TESTED",
+                    )
+
+                # YouTube tests use the same running VLESS connection.
+                youtube_ok, youtube_reason = check_youtube(
+                    socks_port,
+                    timeout,
+                )
 
         latency = (time.perf_counter() - started) * 1000
-        return True, latency, f"HTTPS_OK: HTTP {status}"
+
+        return (
+            True,
+            latency,
+            f"HTTPS_OK: HTTP {status}",
+            youtube_ok,
+            youtube_reason,
+        )
 
     except Exception as error:
-        return False, None, f"SINGBOX_ERROR: {error}"
+        return (
+            False,
+            None,
+            f"SINGBOX_ERROR: {error}",
+            None,
+            "NOT_TESTED",
+        )
 
     finally:
         if process is not None and process.poll() is None:
             process.terminate()
+
             try:
                 process.wait(timeout=3)
             except subprocess.TimeoutExpired:
