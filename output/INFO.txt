@@ -1,8 +1,8 @@
 VL_Manager - UPDATE INFORMATION
 ================================
 
-Last successful update: 2026-11-28 21:43:22 UTC
-Last server check: 2026-11-28 21:43:22 UTC
+Last successful update: 2026-11-28 22:30:41 UTC
+Last server check: 2026-11-28 22:30:41 UTC
 
 SOURCES
 -------
@@ -12,38 +12,39 @@ Sources failed: 0
 
 VLESS STATISTICS
 ----------------
-VLESS links collected: 801
-VLESS links normalized: 731
-Unique VLESS links: 466
-Other protocol links: 2
+VLESS links collected: 776
+VLESS links normalized: 716
+Unique VLESS links: 448
+Other protocol links: 5
 
 TCP CHECK
 ---------
-TCP reachable: 437
-TCP failed: 29
+TCP reachable: 413
+TCP failed: 35
 
 SING-BOX HTTPS CHECK
 --------------------
 Sing-Box validation: Enabled
-Sing-Box HTTPS working: 253
-Sing-Box HTTPS failed: 184
+Sing-Box HTTPS working: 234
+Sing-Box HTTPS failed: 179
 
 YOUTUBE CHECK
 -------------
-YouTube checks performed: 253
-YouTube working: 121
-YouTube failed: 132
+YouTube checks performed: 234
+YouTube working: 125
+YouTube failed: 109
 
 YOUTUBE FAILURE REASONS
 -----------------------
-YOUTUBE_DIRECT_VIDEO_URL_NOT_FOUND: 108
-YOUTUBE_ENDPOINT_FAILED: 23
-YOUTUBE_VIDEO_DOWNLOAD_FAILED: 1
+YOUTUBE_DIRECT_VIDEO_URL_NOT_FOUND: 87
+YOUTUBE_ENDPOINT_FAILED: 17
+YOUTUBE_VIDEO_DOWNLOAD_FAILED: 4
+YOUTUBE_VIDEO_HTTP: 1
 
 FINAL RESULTS
 -------------
-Final working VLESS links: 253
-Total failed VLESS links: 213
+Final working VLESS links: 234
+Total failed VLESS links: 214
 
 Validation method: TCP + Sing-Box HTTPS
 Status: SUCCESS

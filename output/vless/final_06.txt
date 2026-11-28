@@ -1,3 +1,0 @@
-vless://e5a80650-1c87-42c8-b10b-688475d05b84@201.34.129.176:8443?encryption=none&security=tls&sni=v18.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com&fp=edge&type=grpc&serviceName=v18-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com#RussiaCIDR
-vless://e5a80650-1c87-42c8-b10b-688475d05b84@201.34.129.176:443?encryption=none&security=tls&sni=v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com&fp=firefox&alpn=h2&type=grpc&serviceName=v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com#RussiaCIDR
-vless://80de563a-cac8-40ea-8cb0-4cb082dd92f9@5.178.109.174:14430?encryption=none&security=none&type=ws&path=/vless&host=5.178.109.174#openproxylist.com
