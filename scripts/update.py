@@ -273,9 +273,16 @@ def build_output(stage_dir, alive, failed, other_links, max_links):
     vless_dir.mkdir(parents=True, exist_ok=True)
     other_dir.mkdir(parents=True, exist_ok=True)
 
+    # All working VLESS links in one file.
+    write_lines(vless_dir / "all.txt", alive)
+
+    # Separate file with working links for convenience.
     write_lines(vless_dir / "alive.txt", alive)
+
+    # Failed VLESS links with failure reasons.
     write_lines(vless_dir / "failed.txt", failed)
 
+    # Split working links into files with a maximum of max_links.
     for index in range(0, len(alive), max_links):
         part_number = index // max_links + 1
         part = alive[index:index + max_links]
@@ -283,6 +290,7 @@ def build_output(stage_dir, alive, failed, other_links, max_links):
         filename = f"final_{part_number:02d}.txt"
         write_lines(vless_dir / filename, part)
 
+    # Other protocols are stored separately and are not validated by Sing-Box.
     write_lines(
         other_dir / "trojan_hysteria.txt",
         other_links,
