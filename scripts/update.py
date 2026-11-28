@@ -11,13 +11,13 @@ import tempfile
 import time
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
-
 import urllib.request
 
-# Import the normalizer created in the previous step.
 SCRIPT_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPT_DIR))
+
 from normalize import normalize_text
+from check_singbox import check_singbox
 
 
 ROOT = SCRIPT_DIR.parent
@@ -112,12 +112,6 @@ def first(query, key):
 
 
 def dedup_key(link):
-    """
-    Duplicate comparison:
-    host, port, UUID, security, type, sni, pbk, sid,
-    serviceName, path, flow, host header, alpn, fp.
-    Tag is deliberately ignored.
-    """
     parsed = urlsplit(link)
     query = get_query(parsed)
 
@@ -223,6 +217,47 @@ def check_all(links, timeout):
     return results
 
 
+def check_all_singbox(links, timeout, binary):
+    results = []
+
+    workers = min(20, max(1, len(links)))
+
+    print(f"Starting Sing-Box HTTPS checks: {len(links)}")
+
+    with concurrent.futures.ThreadPoolExecutor(
+        max_workers=workers
+    ) as executor:
+        futures = {
+            executor.submit(
+                check_singbox,
+                link,
+                timeout,
+                binary,
+            ): link
+            for link in links
+        }
+
+        completed = 0
+
+        for future in concurrent.futures.as_completed(futures):
+            link = futures[future]
+            completed += 1
+
+            try:
+                ok, latency, reason = future.result()
+            except Exception as error:
+                ok, latency, reason = False, None, str(error)
+
+            results.append((link, ok, latency, reason))
+
+            if completed % 10 == 0 or completed == len(links):
+                print(
+                    f"Sing-Box progress: {completed}/{len(links)}"
+                )
+
+    return results
+
+
 def write_lines(path, lines):
     path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -241,7 +276,6 @@ def build_output(stage_dir, alive, failed, other_links, max_links):
     write_lines(vless_dir / "alive.txt", alive)
     write_lines(vless_dir / "failed.txt", failed)
 
-    # Split working VLESS links into files of at most MAX_LINKS_PER_FILE.
     for index in range(0, len(alive), max_links):
         part_number = index // max_links + 1
         part = alive[index:index + max_links]
@@ -256,10 +290,6 @@ def build_output(stage_dir, alive, failed, other_links, max_links):
 
 
 def publish_output(stage_dir):
-    """
-    Replace the previous output directory only after a successful run.
-    Restore the previous directory if publishing fails.
-    """
     backup_dir = OUTPUT_DIR.with_name("output_previous")
 
     if backup_dir.exists():
@@ -290,15 +320,24 @@ def main():
     settings = read_settings()
 
     timeout = max(1, get_int(settings, "TCP_TIMEOUT", 5))
+    singbox_timeout = max(
+        5, get_int(settings, "SINGBOX_TIMEOUT", 15)
+    )
     max_links = max(1, get_int(settings, "MAX_LINKS_PER_FILE", 50))
     sort_by_latency = get_bool(settings, "SORT_BY_LATENCY", True)
+    singbox_enabled = get_bool(
+        settings, "SINGBOX_VALIDATION", True
+    )
+    singbox_binary = settings.get(
+        "SINGBOX_BINARY", "sing-box"
+    )
 
     print("=== VL_Manager update started ===")
+    print(f"Sing-Box validation enabled: {singbox_enabled}")
 
     sources = read_sources()
     print(f"Sources configured: {len(sources)}")
 
-    # Download every source first. If one fails, do not publish partial data.
     downloaded_texts = []
 
     for number, url in enumerate(sources, start=1):
@@ -323,7 +362,6 @@ def main():
     print(f"VLESS links found: {len(raw_vless)}")
     print(f"Trojan/Hysteria links found: {len(other_links)}")
 
-    # Use the normalizer from scripts/normalize.py.
     normalized = []
 
     for link in raw_vless:
@@ -340,26 +378,80 @@ def main():
     print("Starting TCP checks...")
     checked = check_all(unique, timeout)
 
-    alive_results = [
+    tcp_alive = [
         item for item in checked if item[1]
     ]
-    failed_results = [
+
+    tcp_failed = [
         item for item in checked if not item[1]
     ]
 
-    if sort_by_latency:
-        alive_results.sort(key=lambda item: item[2])
+    print(f"TCP reachable: {len(tcp_alive)}")
+    print(f"TCP failed: {len(tcp_failed)}")
 
-    alive = [item[0] for item in alive_results]
     failed = [
         f"{item[0]}  # TCP_FAILED: {item[3]}"
-        for item in failed_results
+        for item in tcp_failed
     ]
 
-    print(f"TCP reachable: {len(alive)}")
-    print(f"TCP failed: {len(failed)}")
+    if singbox_enabled:
+        tcp_links = [item[0] for item in tcp_alive]
 
-    # Build new output in a temporary directory.
+        singbox_results = check_all_singbox(
+            tcp_links,
+            singbox_timeout,
+            singbox_binary,
+        )
+
+        singbox_alive = [
+            item for item in singbox_results if item[1]
+        ]
+
+        singbox_failed = [
+            item for item in singbox_results if not item[1]
+        ]
+
+        alive_results = []
+
+        tcp_latency = {
+            item[0]: item[2]
+            for item in tcp_alive
+        }
+
+        for item in singbox_alive:
+            link = item[0]
+            alive_results.append(
+                (link, True, tcp_latency.get(link), item[3])
+            )
+
+        failed.extend(
+            f"{item[0]}  # SINGBOX_FAILED: {item[3]}"
+            for item in singbox_failed
+        )
+
+        print(f"Sing-Box HTTPS working: {len(singbox_alive)}")
+        print(f"Sing-Box HTTPS failed: {len(singbox_failed)}")
+
+    else:
+        print(
+            "WARNING: Sing-Box validation is disabled. "
+            "Only TCP checks will be used."
+        )
+        alive_results = tcp_alive
+
+    if sort_by_latency:
+        alive_results.sort(
+            key=lambda item: (
+                item[2] is None,
+                item[2] if item[2] is not None else float("inf"),
+            )
+        )
+
+    alive = [item[0] for item in alive_results]
+
+    print(f"Final working VLESS links: {len(alive)}")
+    print(f"Total failed VLESS links: {len(failed)}")
+
     OUTPUT_DIR.parent.mkdir(parents=True, exist_ok=True)
 
     stage_dir = Path(
