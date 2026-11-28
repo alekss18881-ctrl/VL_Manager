@@ -16,6 +16,7 @@ from urllib.parse import (
     quote,
     urlencode,
     urlsplit,
+    unquote,
 )
 
 UUID_RE = re.compile(
@@ -48,18 +49,18 @@ def clean_tag(tag):
 
 
 def normalize_path(path):
-    """
-    Reject paths containing query-like characters.
-    Encoded %3F and %3D are rejected too.
-    """
     if not path:
         return ""
 
-    if any(token in path.lower() for token in ("?", "=", "%3f", "%3d")):
+    # Decode one additional level to fix double-encoded paths.
+    path = unquote(path)
+
+    # Unsafe paths are reset to "/".
+    lowered = path.lower()
+    if "?" in path or "=" in path or "%3f" in lowered or "%3d" in lowered:
         return "/"
 
     return path
-
 
 def normalize_alpn(value):
     """Keep only supported ALPN values, in their original order."""
@@ -219,7 +220,7 @@ def normalize_link(link):
         normalized_query = urlencode(params, doseq=False, safe="/,:")
         result = f"vless://{authority}?{normalized_query}"
 
-        tag = clean_tag(parsed.fragment)
+        tag = clean_tag(unquote(parsed.fragment))
         if tag:
             result += "#" + quote(tag, safe="._-")
 
