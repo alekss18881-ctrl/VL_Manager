@@ -1,2 +1,0 @@
-vless://e692b693-267e-4f22-bc79-e34669465e16@201.34.129.176:22966?encryption=none&security=tls&sni=v12.plade.globalinetforallalwaysandneverbanyoubelieveme.com&fp=edge&type=ws&path=/v12-plade-globalinetforallalwaysandneverbanyoubelieveme-com-ws#GermanyCIDR
-vless://5bbd37be-01ad-43ed-b8b7-37375e4bbedc@201.34.129.176:28038?encryption=none&security=tls&sni=v2.hiphopgen.globalinetforallalwaysandneverbanyoubelieveme.com&fp=firefox&packetEncoding=xudp&type=grpc&serviceName=v2-hiphopgen-globalinetforallalwaysandneverbanyoubelieveme-com#GermanyCIDR
