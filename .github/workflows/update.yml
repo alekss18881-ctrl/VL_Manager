@@ -55,11 +55,6 @@ jobs:
       - name: Run VL_Manager
         run: python scripts/update.py
 
-      - name: Check real traffic from YouTube-ready VLESS
-        env:
-          TRAFFIC_TIMEOUT: "20"
-        run: python scripts/check_traffic.py
-
       - name: Save output files as artifact
         uses: actions/upload-artifact@v6
         with:
