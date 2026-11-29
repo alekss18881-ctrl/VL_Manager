@@ -1,6 +1,6 @@
 #profile-title: YouTube Alive
 #profile-update-interval: 1
-# Last update: 2026-11-29 23:48:38 UTC
+# Last update: 2026-11-29 23:32:43 UTC
 
 vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?encryption=none&security=tls&sni=packs.plumstatic.com&fp=chrome&type=ws&path=/ws#BulgariaCIDR
 vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?encryption=none&security=tls&sni=packs.plumstatic.com&fp=android&type=ws&path=/ws#openproxylist.com
