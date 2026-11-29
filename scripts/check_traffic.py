@@ -48,7 +48,7 @@ def curl_request(port, url, timeout, output=None):
         "--max-time", str(timeout),
         "--socks5-hostname", f"127.0.0.1:{port}",
         "--user-agent", "VL_Manager-Traffic-Check/1.0",
-        "--write-out", "\\n%{http_code}",
+        "--write-out", "\n%{http_code}",
     ]
     if output is not None:
         command += ["--max-filesize", str(MAX_DOWNLOAD_BYTES), "--output", str(output)]
@@ -61,12 +61,12 @@ def curl_request(port, url, timeout, output=None):
         text=True, timeout=timeout + 5,
     )
     if result.returncode != 0:
-        detail = result.stderr.strip().replace("\\n", " ")[:180]
+        detail = result.stderr.strip().replace("\n", " ")[:180]
         raise RuntimeError(f"CURL_ERROR: {detail or result.returncode}")
 
-    if "\\n" not in result.stdout:
+    if "\n" not in result.stdout:
         raise RuntimeError("INVALID_HTTP_RESPONSE")
-    body, status_text = result.stdout.rsplit("\\n", 1)
+    body, status_text = result.stdout.rsplit("\n", 1)
     try:
         status = int(status_text.strip())
     except ValueError:
@@ -177,7 +177,7 @@ def check_one(link, timeout, binary):
                     f"DOWNLOAD={size}B; SPEED={speed:.2f}Mbps",
                 )
     except Exception as error:
-        reason = str(error).replace("\\n", " ")[:300]
+        reason = str(error).replace("\n", " ")[:300]
         return False, f"TRAFFIC_FAILED: {reason}"
     finally:
         if process is not None and process.poll() is None:
@@ -220,10 +220,10 @@ def main():
 
     VLESS_DIR.mkdir(parents=True, exist_ok=True)
     OK_FILE.write_text(
-        "".join(line + "\\n" for line in ok_lines), encoding="utf-8"
+        "".join(line + "\n" for line in ok_lines), encoding="utf-8"
     )
     FAILED_FILE.write_text(
-        "".join(line + "\\n" for line in failed_lines), encoding="utf-8"
+        "".join(line + "\n" for line in failed_lines), encoding="utf-8"
     )
 
     print(
