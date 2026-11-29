@@ -1,3 +1,7 @@
+#profile-title: YouTube Alive
+#profile-update-interval: 1
+# Last update: 2026-11-29 23:48:38 UTC
+
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.238.135:443?encryption=none&security=tls&sni=mintleaf.moltex.click&fp=edge&alpn=http/1.1&type=ws&path=/api/de4/stream&host=mintleaf.moltex.click#GermanyCIDR
 vless://e5a80650-1c87-42c8-b10b-688475d05b84@201.34.129.176:443?encryption=none&security=tls&sni=v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com&fp=firefox&type=grpc&serviceName=v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com#Anycast-IPCIDR
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@foliose.merlano.monster:443?encryption=none&security=tls&sni=bookcloth.merlano.monster&fp=edge&alpn=http/1.1&type=ws&path=/api/de2/stream&host=foliose.merlano.monster#GermanyCIDR
