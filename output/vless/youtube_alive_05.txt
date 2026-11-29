@@ -1,3 +1,7 @@
+#profile-title: YouTube Alive
+#profile-update-interval: 1
+# Last update: 2026-11-29 23:48:38 UTC
+
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@pebble.gerqix.online:443?encryption=none&security=tls&sni=windlass.gerqix.online&fp=safari&alpn=h2&type=grpc&serviceName=glush.de2.v1#GermanyCIDR
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@sandstone.gerqix.online:443?encryption=none&security=tls&sni=sandstone.gerqix.online&fp=chrome&alpn=h2&type=grpc&serviceName=glush.de6.v1#GermanyCIDR
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@sandstone.gerqix.online:443?encryption=none&security=tls&sni=sandstone.gerqix.online&fp=random&alpn=h2&type=grpc&serviceName=glush.de6.v1#GermanyCIDR
