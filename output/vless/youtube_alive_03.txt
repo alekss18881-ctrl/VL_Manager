@@ -1,3 +1,7 @@
+#profile-title: YouTube Alive
+#profile-update-interval: 1
+# Last update: 2026-11-29 23:48:38 UTC
+
 vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?encryption=none&security=tls&sni=hy.cksurge.ir&fp=ios&type=tcp#CYBERPORTALWhiteList135t.merjsxrd
 vless://1af36694-b548-4b18-89a0-bc076eab4ed7@178.172.227.124:10443?encryption=none&security=none&type=tcp#openproxylist.com
 vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?encryption=none&security=tls&sni=baza221.wba-pn.ru&fp=safari&alpn=http/1.1&type=ws&path=/&host=baza221.wba-pn.ru#TheNetherlandsCIDR
