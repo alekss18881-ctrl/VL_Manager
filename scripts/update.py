@@ -446,7 +446,7 @@ def build_output(
         part = alive[index:index + max_links]
 
         filename = f"final_{part_number:02d}.txt"
-        write_youtube_subscription(vless_dir / filename, part, update_time)
+        write_lines(vless_dir / filename, part)
 
     # Separate YouTube-capable VLESS files.
     write_youtube_subscription(
@@ -460,7 +460,7 @@ def build_output(
         part = youtube_alive[index:index + max_links]
 
         filename = f"youtube_alive_{part_number:02d}.txt"
-        write_lines(vless_dir / filename, part)
+        write_youtube_subscription(vless_dir / filename, part, update_time)
 
     write_lines(
         other_dir / "trojan_hysteria.txt",
