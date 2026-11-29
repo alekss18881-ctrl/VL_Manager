@@ -297,6 +297,16 @@ def write_lines(path, lines):
         for line in lines:
             file.write(line + "\n")
 
+def write_youtube_subscription(path, lines, update_time):
+    """Write a YouTube subscription with metadata understood by Happ and Throne."""
+    metadata = [
+        "#profile-title: YouTube Alive",
+        "#profile-update-interval: 1",
+        f"# Last update: {update_time}",
+        "",
+    ]
+    write_lines(path, metadata + lines)
+
 
 def build_info(
     update_time,
@@ -418,6 +428,7 @@ def build_output(
     other_links,
     max_links,
     info_text,
+    update_time,
 ):
     vless_dir = stage_dir / "vless"
     other_dir = stage_dir / "other_protocols"
@@ -435,12 +446,13 @@ def build_output(
         part = alive[index:index + max_links]
 
         filename = f"final_{part_number:02d}.txt"
-        write_lines(vless_dir / filename, part)
+        write_youtube_subscription(vless_dir / filename, part, update_time)
 
     # Separate YouTube-capable VLESS files.
-    write_lines(
+    write_youtube_subscription(
         vless_dir / "youtube_alive.txt",
         youtube_alive[:max_links],
+        update_time,
     )
 
     for index in range(max_links, len(youtube_alive), max_links):
@@ -743,6 +755,7 @@ def main():
             sorted(set(other_links)),
             max_links,
             info_text,
+            update_time,
         )
 
         publish_output(stage_dir)
