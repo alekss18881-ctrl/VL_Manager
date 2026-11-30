@@ -440,25 +440,30 @@ def build_output(
     write_subscription(vless_dir / "alive.txt", alive, update_time)
     write_subscription(vless_dir / "failed.txt", failed, update_time)
 
-    # Regular VLESS files.
-    for index in range(0, len(alive), max_links):
-        part_number = index // max_links + 1
-        part = alive[index:index + max_links]
-
-        filename = f"final_{part_number:02d}.txt"
-        write_subscription(vless_dir / filename, part, update_time)
-
-    # Separate YouTube-capable VLESS files.
+    # First regular VLESS file contains 30 links; following files contain max_links (50).
+    first_file_links = min(30, max_links)
     write_subscription(
-        vless_dir / "youtube_alive.txt",
-        youtube_alive[:max_links],
+        vless_dir / "final_01.txt",
+        alive[:first_file_links],
         update_time,
     )
 
-    for index in range(max_links, len(youtube_alive), max_links):
-        part_number = index // max_links + 1
-        part = youtube_alive[index:index + max_links]
+    for index in range(first_file_links, len(alive), max_links):
+        part_number = 2 + (index - first_file_links) // max_links
+        part = alive[index:index + max_links]
+        filename = f"final_{part_number:02d}.txt"
+        write_subscription(vless_dir / filename, part, update_time)
 
+    # YouTube-capable VLESS files follow the same 30-then-50 layout.
+    write_subscription(
+        vless_dir / "youtube_alive_01.txt",
+        youtube_alive[:first_file_links],
+        update_time,
+    )
+
+    for index in range(first_file_links, len(youtube_alive), max_links):
+        part_number = 2 + (index - first_file_links) // max_links
+        part = youtube_alive[index:index + max_links]
         filename = f"youtube_alive_{part_number:02d}.txt"
         write_subscription(vless_dir / filename, part, update_time)
 
