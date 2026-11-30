@@ -435,6 +435,7 @@ def build_output(
     write_final_files(vless_dir, alive, max_links, update_time)
 
     # YouTube-capable VLESS files follow the same 30-then-50 layout.
+    first_file_links = min(30, max_links)
     write_subscription(
         vless_dir / "youtube_alive_01.txt",
         youtube_alive[:first_file_links],
