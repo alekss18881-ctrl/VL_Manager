@@ -1,6 +1,6 @@
 #profile-title: trojan_hysteria
 #profile-update-interval: 1
-# Last update: 2026-12-01 00:44:55 МСК
+# Last update: 2026-12-01 01:57:24 МСК
 
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
@@ -14,5 +14,4 @@ hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@136.234.38.2:8454?sni=edge-ru3.
 hysteria2://6260affa-b5c5-4bf5-9968-a172032ffd5d@84.54.44.219:9447?security=tls&alpn=h3&insecure=0&sni=hy-chi.velo-vpn.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
 hysteria2://6260affa-b5c5-4bf5-9968-a172032ffd5d@84.54.44.219:9447?sni=hy-chi.velo-vpn.org&security=tls#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
 hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@5.35.89.180:443?sni=5-35-89-180.sslip.io&fp=firefox&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D
-trojan://5d2aa258-534c-4a38-8123-7f1653834635@84.32.185.8:20455?security=tls&sni=w-mebel.pro&alpn=h2&fp=firefox&type=grpc&serviceName=vpn-status&grpc-service-name=vpn-status#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
 trojan://66-cPfP23AsbzRHKHQSjhXL2sqP8qMg-@177.28.7.230:8228?security=tls&sni=msk-sw100.marshonet.com&alpn=h2&fp=edge&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
