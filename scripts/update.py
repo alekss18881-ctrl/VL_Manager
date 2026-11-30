@@ -9,7 +9,7 @@ import sys
 import tempfile
 import time
 from collections import Counter
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 import urllib.request
@@ -336,104 +336,34 @@ def build_info(
     alive_count,
     failed_count,
 ):
-    if singbox_enabled:
-        validation = "TCP + Sing-Box HTTPS"
-        singbox_status = "Enabled"
-    else:
-        validation = "TCP only"
-        singbox_status = "Disabled"
-
-    if source_errors:
-        status = "SUCCESS - PARTIAL SOURCES"
-    else:
-        status = "SUCCESS"
-
     lines = [
-        "VL_Manager - UPDATE INFORMATION",
+        "VL_Manager — КРАТКАЯ СТАТИСТИКА",
         "================================",
         "",
-        f"Last successful update: {update_time}",
-        f"Last server check: {update_time}",
+        f"Последнее обновление: {update_time}",
+        f"Последняя проверка серверов: {update_time}",
         "",
-        "SOURCES",
-        "-------",
-        f"Sources configured: {sources_total}",
-        f"Sources downloaded: {sources_downloaded}",
-        f"Sources failed: {len(source_errors)}",
+        "ИСТОЧНИКИ",
+        f"Настроено: {sources_total} | загружено: {sources_downloaded} | ошибок: {len(source_errors)}",
+        "",
+        "VLESS",
+        f"Получено: {raw_vless_count} | нормализовано: {normalized_count} | уникальных: {unique_count}",
+        f"Другие протоколы (Trojan/Hysteria): {other_count}",
+        "",
+        "ПРОВЕРКИ",
+        f"TCP доступно: {tcp_alive_count} | не прошло: {tcp_failed_count}",
+        f"Sing-Box HTTPS: прошло {singbox_alive_count} | не прошло {singbox_failed_count} | проверка {'включена' if singbox_enabled else 'выключена'}",
+        f"Google gstatic (2xx): {gstatic_pass_count}",
+        f"Cloudflare (HTTP 204): {cloudflare_204_count}",
+        f"Оба endpoint прошли: {both_endpoints_pass_count}",
+        f"Только Google: {gstatic_only_count} | только Cloudflare: {cloudflare_only_count} | оба не прошли: {neither_endpoint_pass_count}",
+        f"YouTube: проверено {youtube_checked_count} | работает {youtube_alive_count} | не работает {youtube_failed_count}",
+        "",
+        "ИТОГ",
+        f"Рабочих VLESS: {alive_count} | нерабочих: {failed_count}",
         "",
     ]
-
-    if source_errors:
-        lines.extend([
-            "FAILED SOURCES",
-            "--------------",
-        ])
-
-        for url, error in source_errors:
-            lines.append(f"URL: {url}")
-            lines.append(f"Error: {error}")
-
-        lines.append("")
-
-    lines.extend([
-        "VLESS STATISTICS",
-        "----------------",
-        f"VLESS links collected: {raw_vless_count}",
-        f"VLESS links normalized: {normalized_count}",
-        f"Unique VLESS links: {unique_count}",
-        f"Other protocol links: {other_count}",
-        "",
-        "TCP CHECK",
-        "---------",
-        f"TCP reachable: {tcp_alive_count}",
-        f"TCP failed: {tcp_failed_count}",
-        "",
-        "SING-BOX HTTPS CHECK",
-        "--------------------",
-        f"Sing-Box validation: {singbox_status}",
-        f"Sing-Box HTTPS working: {singbox_alive_count}",
-        f"Sing-Box HTTPS failed: {singbox_failed_count}",
-        "",
-        "ENDPOINT COMPARISON",
-        "-------------------",
-        f"gstatic passed (2xx): {gstatic_pass_count}",
-        f"Cloudflare returned HTTP 204: {cloudflare_204_count}",
-        f"Both endpoints passed: {both_endpoints_pass_count}",
-        f"Only gstatic passed: {gstatic_only_count}",
-        f"Only Cloudflare passed: {cloudflare_only_count}",
-        f"Neither endpoint passed: {neither_endpoint_pass_count}",
-        "",
-        "YOUTUBE CHECK",
-        "-------------",
-        f"YouTube checks performed: {youtube_checked_count}",
-        f"YouTube working: {youtube_alive_count}",
-        f"YouTube failed: {youtube_failed_count}",
-        "",
-    ])
-
-    if youtube_failure_reasons:
-        lines.extend([
-            "YOUTUBE FAILURE REASONS",
-            "-----------------------",
-        ])
-
-        for reason, count in youtube_failure_reasons.most_common():
-            lines.append(f"{reason}: {count}")
-
-        lines.append("")
-
-    lines.extend([
-        "FINAL RESULTS",
-        "-------------",
-        f"Final working VLESS links: {alive_count}",
-        f"Total failed VLESS links: {failed_count}",
-        "",
-        f"Validation method: {validation}",
-        f"Status: {status}",
-        "",
-    ])
-
-    return "\n".join(lines)
+    return "\\n".join(lines)
 
 
 def build_output(
@@ -835,7 +765,7 @@ def main():
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary_path:
         with open(summary_path, "a", encoding="utf-8") as summary:
-            summary.write("## Google / Cloudflare endpoint comparison\\n\\n")
+            summary.write(f"## Результаты обновления — {update_time}\\n\\n")\n            summary.write(f"Рабочих VLESS: **{len(alive)}** | нерабочих: **{len(failed)}**\\n\\n")\n            summary.write("## Google / Cloudflare\\n\\n")
             summary.write("| Metric | Links |\\n|---|---:|\\n")
             summary.write(f"| gstatic passed (2xx) | {gstatic_pass_count} |\\n")
             summary.write(f"| Cloudflare HTTP 204 | {cloudflare_204_count} |\\n")
