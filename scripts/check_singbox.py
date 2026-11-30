@@ -687,7 +687,8 @@ def check_singbox(link, timeout=15, binary="sing-box"):
         return (
             True,
             latency,
-            f"HTTPS_OK: HTTP {status}",
+            f"HTTPS_OK: {status}; "
+            f"cloudflare_204={'yes' if cloudflare_ok else 'no'}",
             youtube_ok,
             youtube_reason,
         )
