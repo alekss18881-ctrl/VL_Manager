@@ -1,59 +1,33 @@
-VL_Manager - UPDATE INFORMATION
+VL_Manager — КРАТКАЯ СТАТИСТИКА
 ================================
 
-Last successful update: 2026-11-30 20:35:52 UTC
-Last server check: 2026-11-30 20:35:52 UTC
+Последнее обновление: 2026-12-01 00:06:25 МСК
+Последняя проверка серверов: 2026-12-01 00:06:25 МСК
 
-SOURCES
--------
-Sources configured: 2
-Sources downloaded: 2
-Sources failed: 0
+ИСТОЧНИКИ
+Настроено: 6 | загружено: 6 | ошибок: 0
 
-VLESS STATISTICS
-----------------
-VLESS links collected: 1821
-VLESS links normalized: 1621
-Unique VLESS links: 1074
-Other protocol links: 6
+VLESS
+Получено: 2230 | нормализовано: 2011 | уникальных: 1280
+Другие протоколы (Trojan/Hysteria): 7
 
-TCP CHECK
----------
-TCP reachable: 1017
-TCP failed: 57
+ПРОВЕРКИ
+TCP доступно: 1188 | не прошло: 92
+Sing-Box HTTPS: прошло 589 | не прошло 599 | проверка включена
+Google gstatic (2xx): 634
+Cloudflare (HTTP 204): 622
+Оба endpoint прошли: 589
+Только Google: 45 | только Cloudflare: 33 | оба не прошли: 521
+YouTube: проверено 589 | работает 323 | не работает 266
 
-SING-BOX HTTPS CHECK
---------------------
-Sing-Box validation: Enabled
-Sing-Box HTTPS working: 559
-Sing-Box HTTPS failed: 458
+ИТОГ
+Рабочих VLESS: 589 | нерабочих: 691
 
-ENDPOINT COMPARISON
--------------------
-gstatic passed (2xx): 599
-Cloudflare returned HTTP 204: 593
-Both endpoints passed: 559
-Only gstatic passed: 40
-Only Cloudflare passed: 34
-Neither endpoint passed: 384
-
-YOUTUBE CHECK
--------------
-YouTube checks performed: 559
-YouTube working: 327
-YouTube failed: 232
-
-YOUTUBE FAILURE REASONS
------------------------
-YOUTUBE_DIRECT_VIDEO_URL_NOT_FOUND: 168
-YOUTUBE_ENDPOINT_FAILED: 56
-YOUTUBE_VIDEO_DOWNLOAD_FAILED: 7
-YOUTUBE_VIDEO_HTTP: 1
-
-FINAL RESULTS
--------------
-Final working VLESS links: 559
-Total failed VLESS links: 515
-
-Validation method: TCP + Sing-Box HTTPS
-Status: SUCCESS
+СОДЕРЖИМОЕ ПАПОК OUTPUT
+output/vless/: файлов 23
+  alive.txt: 589 рабочих ссылок
+  failed.txt: 691 нерабочих ссылок
+  final_*.txt: 589 ссылок в разбивке для подписки
+  youtube_alive_*.txt: 323 ссылок с доступом к YouTube
+output/other_protocols/: файлов 1
+  trojan_hysteria.txt: 7 ссылок
