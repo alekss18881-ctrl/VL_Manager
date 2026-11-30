@@ -144,6 +144,9 @@ def normalize_link(link):
         sid = first(query, "sid")
         flow = first(query, "flow")
         path = normalize_path(first(query, "path"))
+        # WebSocket and HTTP upgrade paths must be absolute paths.
+        if transport in {"ws", "httpupgrade"} and path and not path.startswith("/"):
+            path = "/" + path
         service_name = first(query, "serviceName")
         host_header = first(query, "host")
         alpn = normalize_alpn(first(query, "alpn"))
@@ -230,7 +233,9 @@ def normalize_link(link):
         authority_host = f"[{host}]" if ":" in host else host
         authority = f"{uuid}@{authority_host}:{port}"
 
-        normalized_query = urlencode(params, doseq=False, safe="/,:")
+        # Encode path slashes as %2F, literal plus signs as %2B,
+        # and spaces as %20 without converting plus signs to spaces.
+        normalized_query = urlencode(params, doseq=False, safe=",:", quote_via=quote)
         result = f"vless://{authority}?{normalized_query}"
 
         tag = clean_tag(unquote(parsed.fragment))
