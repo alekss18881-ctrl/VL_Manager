@@ -363,7 +363,7 @@ def build_info(
         f"Рабочих VLESS: {alive_count} | нерабочих: {failed_count}",
         "",
     ]
-    return "\\n".join(lines)
+    return "\n".join(lines)
 
 
 def build_output(
@@ -419,8 +419,22 @@ def build_output(
         update_time,
     )
 
+    vless_files = sorted(vless_dir.glob("*.txt"))
+    other_files = sorted(other_dir.glob("*.txt"))
+    folder_lines = [
+        "",
+        "СОДЕРЖИМОЕ ПАПОК OUTPUT",
+        f"output/vless/: файлов {len(vless_files)}",
+        f"  alive.txt: {len(alive)} рабочих ссылок",
+        f"  failed.txt: {len(failed)} нерабочих ссылок",
+        f"  final_*.txt: {len(alive)} ссылок в разбивке для подписки",
+        f"  youtube_alive_*.txt: {len(youtube_alive)} ссылок с доступом к YouTube",
+        f"output/other_protocols/: файлов {len(other_files)}",
+        f"  trojan_hysteria.txt: {len(other_links)} ссылок",
+        "",
+    ]
     info_path = stage_dir / "INFO.txt"
-    info_path.write_text(info_text, encoding="utf-8")
+    info_path.write_text(info_text + "\n".join(folder_lines), encoding="utf-8")
 
 
 def publish_output(stage_dir):
@@ -697,9 +711,9 @@ def main():
             "Previous output files will be preserved."
         )
 
-    update_time = datetime.now(timezone.utc).strftime(
-        "%Y-%m-%d %H:%M:%S UTC"
-    )
+    update_time = datetime.now(timezone.utc).astimezone(
+        timezone(timedelta(hours=3))
+    ).strftime("%Y-%m-%d %H:%M:%S МСК")
 
     info_text = build_info(
         update_time=update_time,
@@ -765,14 +779,16 @@ def main():
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary_path:
         with open(summary_path, "a", encoding="utf-8") as summary:
-            summary.write(f"## Результаты обновления — {update_time}\\n\\n")\n            summary.write(f"Рабочих VLESS: **{len(alive)}** | нерабочих: **{len(failed)}**\\n\\n")\n            summary.write("## Google / Cloudflare\\n\\n")
-            summary.write("| Metric | Links |\\n|---|---:|\\n")
-            summary.write(f"| gstatic passed (2xx) | {gstatic_pass_count} |\\n")
-            summary.write(f"| Cloudflare HTTP 204 | {cloudflare_204_count} |\\n")
-            summary.write(f"| Both passed | {both_endpoints_pass_count} |\\n")
-            summary.write(f"| Only gstatic passed | {gstatic_only_count} |\\n")
-            summary.write(f"| Only Cloudflare passed | {cloudflare_only_count} |\\n")
-            summary.write(f"| Neither passed | {neither_endpoint_pass_count} |\\n")
+            summary.write(f"## Результаты обновления — {update_time}\n\n")
+            summary.write(f"Рабочих VLESS: **{len(alive)}** | нерабочих: **{len(failed)}**\n\n")
+            summary.write("## Google / Cloudflare\n\n")
+            summary.write("| Показатель | Количество |\n|---|---:|\n")
+            summary.write(f"| Google gstatic (2xx) | {gstatic_pass_count} |\n")
+            summary.write(f"| Cloudflare (HTTP 204) | {cloudflare_204_count} |\n")
+            summary.write(f"| Оба прошли | {both_endpoints_pass_count} |\n")
+            summary.write(f"| Только Google | {gstatic_only_count} |\n")
+            summary.write(f"| Только Cloudflare | {cloudflare_only_count} |\n")
+            summary.write(f"| Оба не прошли | {neither_endpoint_pass_count} |\n")
 
     if source_errors:
         print(
