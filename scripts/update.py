@@ -487,7 +487,7 @@ def build_output(
         part_number = 2 + (index - first_file_links) // max_links
         part = youtube_alive[index:index + max_links]
         filename = f"youtube_alive_{part_number:02d}.txt"
-        write_subscription(vless_dir / filename, part, update_time)
+        write_subscription(vless_dir / filename, part, update_time, update_time_moscow)
 
     write_subscription(
         other_dir / "trojan_hysteria.txt",
