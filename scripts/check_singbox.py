@@ -672,20 +672,14 @@ def check_singbox(link, timeout=15, binary="sing-box"):
                         "NOT_TESTED",
                     )
 
-                # YouTube tests use the same running VLESS connection.
-                youtube_ok, youtube_reason = check_youtube(
-                    socks_port,
-                    timeout,
-                )
-
         latency = (time.perf_counter() - started) * 1000
 
         return (
             True,
             latency,
             f"HTTPS_OK: HTTP {status}",
-            youtube_ok,
-            youtube_reason,
+            None,
+            "NOT_TESTED",
         )
 
     except Exception as error:
@@ -701,6 +695,65 @@ def check_singbox(link, timeout=15, binary="sing-box"):
         if process is not None and process.poll() is None:
             process.terminate()
 
+            try:
+                process.wait(timeout=3)
+            except subprocess.TimeoutExpired:
+                process.kill()
+                process.wait()
+
+
+def check_youtube_link(link, timeout=15, binary="sing-box"):
+    """Run the independent YouTube test through a fresh Sing-Box proxy."""
+    process = None
+
+    try:
+        socks_port = get_free_port()
+        config = make_config(link, socks_port)
+
+        with tempfile.TemporaryDirectory(prefix="vl_youtube_singbox_") as temp:
+            config_path = Path(temp) / "config.json"
+            log_path = Path(temp) / "sing-box.log"
+
+            config_path.write_text(
+                json.dumps(config, ensure_ascii=False),
+                encoding="utf-8",
+            )
+
+            with log_path.open("w", encoding="utf-8") as log_file:
+                validation = subprocess.run(
+                    [binary, "check", "-c", str(config_path)],
+                    stdout=subprocess.PIPE,
+                    stderr=subprocess.PIPE,
+                    text=True,
+                    timeout=10,
+                )
+
+                if validation.returncode != 0:
+                    reason = (validation.stderr or validation.stdout).strip()
+                    return False, f"CONFIG_ERROR: {reason[:300]}"
+
+                process = subprocess.Popen(
+                    [binary, "run", "-c", str(config_path)],
+                    stdout=log_file,
+                    stderr=subprocess.STDOUT,
+                )
+
+                if not wait_for_proxy(socks_port, process):
+                    log_file.flush()
+                    details = log_path.read_text(
+                        encoding="utf-8",
+                        errors="replace",
+                    )[-500:]
+                    return False, f"PROXY_START_FAILED: {details}"
+
+                return check_youtube(socks_port, timeout)
+
+    except Exception as error:
+        return False, f"YOUTUBE_SINGBOX_ERROR: {str(error)[:200]}"
+
+    finally:
+        if process is not None and process.poll() is None:
+            process.terminate()
             try:
                 process.wait(timeout=3)
             except subprocess.TimeoutExpired:
