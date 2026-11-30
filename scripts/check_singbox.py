@@ -635,8 +635,7 @@ def check_singbox(link, timeout=15, binary="sing-box"):
                         timeout=timeout + 5,
                     )
 
-                # Keep the existing gstatic result as the acceptance
-                # criterion; Cloudflare is measured alongside it for comparison.
+                # Both endpoints are required for a VLESS link to be accepted.
                 gstatic = probe("https://www.gstatic.com/generate_204")
 
                 try:
@@ -646,38 +645,36 @@ def check_singbox(link, timeout=15, binary="sing-box"):
                 except subprocess.TimeoutExpired:
                     cloudflare = None
 
-                if gstatic.returncode != 0:
-                    reason = gstatic.stderr.strip()
-
-                    return (
-                        False,
-                        None,
-                        f"HTTPS_FAILED: {reason[:300]}",
-                        None,
-                        "NOT_TESTED",
-                    )
-
-                gstatic_status = gstatic.stdout.strip()
-
-                if not gstatic_status.startswith("2"):
-                    return (
-                        False,
-                        None,
-                        f"HTTP_STATUS: gstatic={gstatic_status}",
-                        None,
-                        "NOT_TESTED",
-                    )
-
+                gstatic_status = (
+                    gstatic.stdout.strip()
+                    if gstatic.returncode == 0
+                    else "ERROR"
+                )
                 cloudflare_status = (
                     cloudflare.stdout.strip()
                     if cloudflare is not None and cloudflare.returncode == 0
                     else "ERROR"
+                )
+
+                gstatic_ok = (
+                    gstatic.returncode == 0
+                    and gstatic_status.startswith("2")
                 )
                 cloudflare_ok = cloudflare_status == "204"
                 status = (
                     f"gstatic={gstatic_status}, "
                     f"cloudflare={cloudflare_status}"
                 )
+
+                if not gstatic_ok or not cloudflare_ok:
+                    return (
+                        False,
+                        None,
+                        f"ENDPOINT_CHECK_FAILED: {status}; "
+                        f"cloudflare_204={'yes' if cloudflare_ok else 'no'}",
+                        None,
+                        "NOT_TESTED",
+                    )
 
                 # YouTube tests use the same running VLESS connection.
                 youtube_ok, youtube_reason = check_youtube(
@@ -690,8 +687,7 @@ def check_singbox(link, timeout=15, binary="sing-box"):
         return (
             True,
             latency,
-            f"HTTPS_OK: {status}; "
-            f"cloudflare_204={'yes' if cloudflare_ok else 'no'}",
+            f"HTTPS_OK: {status}; cloudflare_204=yes",
             youtube_ok,
             youtube_reason,
         )
