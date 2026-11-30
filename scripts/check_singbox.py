@@ -611,31 +611,37 @@ def check_singbox(link, timeout=15, binary="sing-box"):
                         "NOT_TESTED",
                     )
 
-                request = subprocess.run(
-                    [
-                        "curl",
-                        "--silent",
-                        "--show-error",
-                        "--output",
-                        "/dev/null",
-                        "--write-out",
-                        "%{http_code}",
-                        "--connect-timeout",
-                        str(min(timeout, 10)),
-                        "--max-time",
-                        str(timeout),
-                        "--socks5-hostname",
-                        f"127.0.0.1:{socks_port}",
-                        "https://www.gstatic.com/generate_204",
-                    ],
-                    stdout=subprocess.PIPE,
-                    stderr=subprocess.PIPE,
-                    text=True,
-                    timeout=timeout + 5,
-                )
+                def probe(url):
+                    return subprocess.run(
+                        [
+                            "curl",
+                            "--silent",
+                            "--show-error",
+                            "--output",
+                            "/dev/null",
+                            "--write-out",
+                            "%{http_code}",
+                            "--connect-timeout",
+                            str(min(timeout, 10)),
+                            "--max-time",
+                            str(timeout),
+                            "--socks5-hostname",
+                            f"127.0.0.1:{socks_port}",
+                            url,
+                        ],
+                        stdout=subprocess.PIPE,
+                        stderr=subprocess.PIPE,
+                        text=True,
+                        timeout=timeout + 5,
+                    )
 
-                if request.returncode != 0:
-                    reason = request.stderr.strip()
+                # Keep the existing gstatic result as the acceptance
+                # criterion; Cloudflare is measured alongside it for comparison.
+                gstatic = probe("https://www.gstatic.com/generate_204")
+                cloudflare = probe("https://cp.cloudflare.com/generate_204")
+
+                if gstatic.returncode != 0:
+                    reason = gstatic.stderr.strip()
 
                     return (
                         False,
@@ -645,16 +651,30 @@ def check_singbox(link, timeout=15, binary="sing-box"):
                         "NOT_TESTED",
                     )
 
-                status = request.stdout.strip()
+                gstatic_status = gstatic.stdout.strip()
 
-                if not status.startswith("2"):
+                if not gstatic_status.startswith("2"):
                     return (
                         False,
                         None,
-                        f"HTTP_STATUS: {status}",
+                        f"HTTP_STATUS: gstatic={gstatic_status}",
                         None,
                         "NOT_TESTED",
                     )
+
+                cloudflare_status = (
+                    cloudflare.stdout.strip()
+                    if cloudflare.returncode == 0
+                    else "ERROR"
+                )
+                cloudflare_ok = (
+                    cloudflare.returncode == 0
+                    and cloudflare_status == "204"
+                )
+                status = (
+                    f"gstatic={gstatic_status}, "
+                    f"cloudflare={cloudflare_status}"
+                )
 
                 # YouTube tests use the same running VLESS connection.
                 youtube_ok, youtube_reason = check_youtube(
