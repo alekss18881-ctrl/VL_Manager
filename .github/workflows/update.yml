@@ -26,27 +26,85 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Sing-Box 1.12.22
+      - name: Install QEMU and OpenWrt Sing-Box for MIPS emulation
         shell: bash
         run: |
-          VERSION="1.12.22"
-          FILE="sing-box-${VERSION}-linux-amd64.tar.gz"
-          URL="https://github.com/SagerNet/sing-box/releases/download/v${VERSION}/${FILE}"
+          set -euo pipefail
 
-          mkdir -p "$RUNNER_TEMP/singbox"
+          sudo apt-get update
+          sudo apt-get install -y qemu-user-static binutils
 
-          curl -fL --retry 3 "$URL" -o "$RUNNER_TEMP/$FILE"
+          BASE_URL="https://downloads.openwrt.org/releases/24.10.8"
+          TARGET_URL="${BASE_URL}/targets/ramips/mt76x8/packages"
+          SINGBOX_URL="${BASE_URL}/packages/mipsel_24kc/packages/sing-box-tiny_1.12.22-r1_mipsel_24kc.ipk"
 
-          tar -xzf "$RUNNER_TEMP/$FILE" -C "$RUNNER_TEMP/singbox"
+          ROOTFS="$RUNNER_TEMP/openwrt-mipsel"
+          DOWNLOADS="$RUNNER_TEMP/openwrt-ipk"
 
-          BIN=$(find "$RUNNER_TEMP/singbox" -type f -name sing-box | head -n 1)
+          mkdir -p "$ROOTFS" "$DOWNLOADS"
 
-          if [ -z "$BIN" ]; then
-            echo "Sing-Box binary not found"
+          download_ipk() {
+            local url="$1"
+            local name="$2"
+            curl -fL --retry 3 "$url" -o "$DOWNLOADS/$name"
+          }
+
+          # The Sing-Box IPK is the exact OpenWrt 24.10.8 MIPSel package.
+          download_ipk "$SINGBOX_URL" "sing-box-tiny.ipk"
+
+          # Runtime libraries required by the OpenWrt musl-linked binary.
+          download_ipk "$TARGET_URL/libc_1.2.5-r4_mipsel_24kc.ipk" "libc.ipk"
+          download_ipk "$TARGET_URL/libgcc1_13.3.0-r4_mipsel_24kc.ipk" "libgcc1.ipk"
+
+          extract_ipk() {
+            local package="$1"
+            local destination="$2"
+            local archive
+
+            mkdir -p "$destination"
+            archive=$(ar t "$package" | grep '^data.tar' | head -n 1)
+            if [ -z "$archive" ]; then
+              echo "No data archive found in $package"
+              exit 1
+            fi
+
+            ar p "$package" "$archive" | tar -xf - -C "$destination"
+          }
+
+          extract_ipk "$DOWNLOADS/libc.ipk" "$ROOTFS"
+          extract_ipk "$DOWNLOADS/libgcc1.ipk" "$ROOTFS"
+          extract_ipk "$DOWNLOADS/sing-box-tiny.ipk" "$ROOTFS"
+
+          SINGBOX_BIN="$ROOTFS/usr/bin/sing-box"
+          if [ ! -x "$SINGBOX_BIN" ]; then
+            echo "Sing-Box binary not found at $SINGBOX_BIN"
+            find "$ROOTFS" -type f -name '*sing*box*' -print
             exit 1
           fi
 
-          sudo install -m 755 "$BIN" /usr/local/bin/sing-box
+          echo "===== ELF HEADER ====="
+          readelf -h "$SINGBOX_BIN"
+
+          echo "===== QEMU VERSION TEST ====="
+          qemu-mipsel-static -L "$ROOTFS" "$SINGBOX_BIN" version
+
+          echo "===== QEMU CONFIG VALIDATION ====="
+          cat > "$RUNNER_TEMP/sing-box-test.json" <<'JSON'
+          {
+            "log": {"level": "error"},
+            "inbounds": [],
+            "outbounds": [{"type": "direct", "tag": "direct"}]
+          }
+          JSON
+
+          qemu-mipsel-static -L "$ROOTFS" "$SINGBOX_BIN" check -c "$RUNNER_TEMP/sing-box-test.json"
+
+          # Keep the existing Python checker interface unchanged.
+          sudo tee /usr/local/bin/sing-box >/dev/null <<EOF
+          #!/bin/sh
+          exec qemu-mipsel-static -L "$ROOTFS" "$SINGBOX_BIN" "\$@"
+          EOF
+          sudo chmod 755 /usr/local/bin/sing-box
 
           sing-box version
 
