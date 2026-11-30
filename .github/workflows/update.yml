@@ -62,9 +62,20 @@ jobs:
             local archive
 
             mkdir -p "$destination"
+            echo "Inspecting package: $package"
+            file "$package"
 
-            # OpenWrt 24.10 .ipk files use an outer tar archive, not Debian ar.
-            archive=$(tar -tf "$package" | grep -E '(^|/)data\.tar(\.(gz|xz|zst))?
+            # Support both ar-based and tar-based OpenWrt IPK containers.
+            if ar t "$package" >/dev/null 2>&1; then
+              archive=$(ar t "$package" | grep '^data.tar' | head -n 1 || true)
+              if [ -z "$archive" ]; then
+                echo "No data.tar member found in ar package: $package"
+                ar t "$package"
+                exit 1
+              fi
+              ar p "$package" "$archive" | tar -xf - -C "$destination"
+            else
+              archive=$(tar -tf "$package" | grep -E '(^|/)data\.tar(\.(gz|xz|zst))?
 
           extract_ipk "$DOWNLOADS/libc.ipk" "$ROOTFS"
           extract_ipk "$DOWNLOADS/libgcc1.ipk" "$ROOTFS"
@@ -204,17 +215,14 @@ jobs:
             git commit -m "Update VLESS subscription files"
             git push
           fi
- | head -n 1)
-            if [ -z "$archive" ]; then
-              echo "No data.tar archive found in $package"
-              echo "Package file type:"
-              file "$package"
-              echo "Package members:"
-              tar -tf "$package" || true
-              exit 1
+ | head -n 1 || true)
+              if [ -z "$archive" ]; then
+                echo "No data.tar member found in tar package: $package"
+                tar -tf "$package" || true
+                exit 1
+              fi
+              tar -xOf "$package" "$archive" | tar -xf - -C "$destination"
             fi
-
-            tar -xOf "$package" "$archive" | tar -xf - -C "$destination"
           }
 
           extract_ipk "$DOWNLOADS/libc.ipk" "$ROOTFS"
