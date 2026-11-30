@@ -1,9 +1,9 @@
 name: VL_Manager automatic update
 
-# Automatic schedule disabled. Manual runs remain available.
+# Scheduled hourly at minute 50 (UTC).
 on:
   schedule:
-    - cron: '40 * * * *'
+    - cron: '50 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -28,33 +28,29 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install native Linux Sing-Box 1.12.22
+      - name: Install Sing-Box 1.12.22
         shell: bash
         run: |
-          set -euo pipefail
-
           VERSION="1.12.22"
-          ARCH="amd64"
-          DOWNLOAD="$RUNNER_TEMP/sing-box"
-          mkdir -p "$DOWNLOAD"
+          FILE="sing-box-${VERSION}-linux-amd64.tar.gz"
+          URL="https://github.com/SagerNet/sing-box/releases/download/v${VERSION}/${FILE}"
 
-          URL="https://github.com/SagerNet/sing-box/releases/download/v${VERSION}/sing-box-${VERSION}-linux-${ARCH}.tar.gz"
-          curl -fL --retry 3 "$URL" -o "$DOWNLOAD/sing-box.tar.gz"
+          mkdir -p "$RUNNER_TEMP/singbox"
 
-          tar -xzf "$DOWNLOAD/sing-box.tar.gz" -C "$DOWNLOAD"
-          BINARY="$DOWNLOAD/sing-box-${VERSION}-linux-${ARCH}/sing-box"
+          curl -fL --retry 3 "$URL" -o "$RUNNER_TEMP/$FILE"
 
-          if [ ! -x "$BINARY" ]; then
-            echo "Native Linux Sing-Box binary not found: $BINARY"
-            find "$DOWNLOAD" -maxdepth 3 -type f -print
+          tar -xzf "$RUNNER_TEMP/$FILE" -C "$RUNNER_TEMP/singbox"
+
+          BIN=$(find "$RUNNER_TEMP/singbox" -type f -name sing-box | head -n 1)
+
+          if [ -z "$BIN" ]; then
+            echo "Sing-Box binary not found"
             exit 1
           fi
 
-          sudo install -m 0755 "$BINARY" /usr/local/bin/sing-box
+          sudo install -m 755 "$BIN" /usr/local/bin/sing-box
 
-          echo "===== NATIVE LINUX SING-BOX VERSION ====="
           sing-box version
-          file /usr/local/bin/sing-box
 
       - name: Run VL_Manager
         run: python scripts/update.py

@@ -1,6 +1,6 @@
 
-# Download all sources every 60 minutes
-SOURCE_UPDATE_MINUTES=60
+# Download all sources every 50 minutes
+SOURCE_UPDATE_MINUTES=50
 
 # Check all collected servers every cycle
 SERVER_CHECK_EVERY_UPDATE=true
