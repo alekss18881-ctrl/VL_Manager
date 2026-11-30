@@ -59,14 +59,14 @@ jobs:
           extract_ipk() {
             local package="$1"
             local destination="$2"
+            local staging="$RUNNER_TEMP/ipk-stage-$(basename "$package" .ipk)"
             local archive
-            local listing
 
-            mkdir -p "$destination"
+            mkdir -p "$destination" "$staging"
             echo "Inspecting package: $package"
             file "$package"
 
-            # Standard IPKs are ar containers with a compressed data.tar member.
+            # Standard ar-based IPK: extract its data.tar.* member first.
             if ar t "$package" >/dev/null 2>&1; then
               archive=$(ar t "$package" | grep '^data\\.tar' | head -n 1 || true)
               if [ -z "$archive" ]; then
@@ -74,51 +74,35 @@ jobs:
                 ar t "$package"
                 return 1
               fi
-              case "$archive" in
-                *.gz)  ar p "$package" "$archive" | tar -xzf - -C "$destination" ;;
-                *.xz)  ar p "$package" "$archive" | tar -xJf - -C "$destination" ;;
-                *.zst) ar p "$package" "$archive" | tar --zstd -xf - -C "$destination" ;;
-                *.bz2) ar p "$package" "$archive" | tar -xjf - -C "$destination" ;;
-                *)     ar p "$package" "$archive" | tar -xf - -C "$destination" ;;
-              esac
-              return
-            fi
-
-            # Some OpenWrt mirrors serve the outer IPK as a gzip-compressed
-            # tar stream rather than an ar archive. Detect and unpack it.
-            if gzip -t "$package" >/dev/null 2>&1; then
-              listing=$(tar -tzf "$package")
-              archive=$(printf '%s\\n' "$listing" | grep 'data\\.tar' | head -n 1 || true)
-              if [ -n "$archive" ]; then
-                case "$archive" in
-                  *.gz)  tar -xOzf "$package" "$archive" | tar -xzf - -C "$destination" ;;
-                  *.xz)  tar -xOzf "$package" "$archive" | tar -xJf - -C "$destination" ;;
-                  *.zst) tar -xOzf "$package" "$archive" | tar --zstd -xf - -C "$destination" ;;
-                  *.bz2) tar -xOzf "$package" "$archive" | tar -xjf - -C "$destination" ;;
-                  *)     tar -xOzf "$package" "$archive" | tar -xf - -C "$destination" ;;
-                esac
-              else
-                # A gzip-compressed tar may itself contain the filesystem.
-                tar -xzf "$package" -C "$destination"
+              ar p "$package" "$archive" > "$staging/$archive"
+              tar -xf "$staging/$archive" -C "$destination"
+            else
+              # This OpenWrt mirror serves these package files as gzip streams.
+              # First unpack the outer tar container, then unpack data.tar.*.
+              if ! tar -tf "$package" >/dev/null 2>&1; then
+                echo "Unsupported IPK container: $package"
+                file "$package"
+                return 1
               fi
-              return
-            fi
 
-            # Also accept an uncompressed tar container.
-            if tar -tf "$package" >/dev/null 2>&1; then
-              listing=$(tar -tf "$package")
-              archive=$(printf '%s\\n' "$listing" | grep 'data\\.tar' | head -n 1 || true)
+              tar -xf "$package" -C "$staging"
+              echo "Outer archive members:"
+              find "$staging" -maxdepth 2 -type f -print
+
+              archive=$(find "$staging" -type f -name 'data.tar*' -print -quit)
               if [ -n "$archive" ]; then
-                tar -xOf "$package" "$archive" | tar -xf - -C "$destination"
+                echo "Extracting payload: $archive"
+                tar -xf "$archive" -C "$destination"
               else
+                # Some feeds publish the payload tar directly, without an
+                # additional data.tar.* wrapper.
+                echo "No nested data.tar member; treating outer archive as payload."
                 tar -xf "$package" -C "$destination"
               fi
-              return
             fi
 
-            echo "Unsupported IPK container: $package"
-            file "$package"
-            exit 1
+            echo "Extracted files (sample):"
+            find "$destination" -maxdepth 5 -type f | head -n 40
           }
 
           extract_ipk "$DOWNLOADS/libc.ipk" "$ROOTFS"
