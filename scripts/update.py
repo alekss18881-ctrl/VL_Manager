@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 
 import concurrent.futures
-import json
 import re
 import shutil
 import socket
@@ -448,7 +447,6 @@ def build_output(
     info_text,
     update_time,
     update_time_moscow,
-    metadata,
 ):
     vless_dir = stage_dir / "vless"
     other_dir = stage_dir / "other_protocols"
@@ -499,11 +497,6 @@ def build_output(
     info_path = stage_dir / "INFO.txt"
     info_path.write_text(info_text, encoding="utf-8")
 
-    metadata_path = stage_dir / "metadata.json"
-    metadata_path.write_text(
-        json.dumps(metadata, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
 
 
 def publish_output(stage_dir):
@@ -775,37 +768,6 @@ def main():
         failed_count=len(failed),
     )
 
-    update_status = "SUCCESS - PARTIAL SOURCES" if source_errors else "SUCCESS"
-    metadata = {
-        "project": "VL_Manager",
-        "status": update_status,
-        "updated_at_utc": update_datetime.isoformat(timespec="seconds"),
-        "updated_at_moscow": update_datetime.astimezone(
-            ZoneInfo("Europe/Moscow")
-        ).isoformat(timespec="seconds"),
-        "timezone": "Europe/Moscow",
-        "timezone_label": "MSK",
-        "sources": {
-            "configured": len(sources),
-            "downloaded": sources_downloaded,
-            "failed": len(source_errors),
-        },
-        "vless": {
-            "collected": len(raw_vless),
-            "normalized": len(normalized),
-            "unique": len(unique),
-            "tcp_reachable": len(tcp_alive),
-            "tcp_failed": len(tcp_failed),
-            "singbox_https_working": singbox_alive_count,
-            "singbox_https_failed": singbox_failed_count,
-            "youtube_checked": youtube_checked_count,
-            "youtube_working": youtube_alive_count,
-            "youtube_failed": youtube_failed_count,
-            "final_working": len(alive),
-            "final_failed": len(failed),
-        },
-    }
-
     OUTPUT_DIR.parent.mkdir(parents=True, exist_ok=True)
 
     stage_dir = Path(
@@ -826,7 +788,6 @@ def main():
             info_text,
             update_time,
             update_time_moscow,
-            metadata,
         )
 
         publish_output(stage_dir)
