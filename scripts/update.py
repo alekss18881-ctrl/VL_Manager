@@ -10,7 +10,7 @@ import time
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import unquote, urlsplit
 import urllib.request
 
 
@@ -104,7 +104,19 @@ def extract_links(text):
 
 
 def get_query(parsed):
-    return parse_qs(parsed.query, keep_blank_values=True)
+    """Parse URI query values without treating a literal '+' as a space."""
+    query = {}
+
+    for item in parsed.query.split("&"):
+        if not item:
+            continue
+
+        key, separator, value = item.partition("=")
+        key = unquote(key)
+        value = unquote(value if separator else "")
+        query.setdefault(key, []).append(value)
+
+    return query
 
 
 def first(query, key):
