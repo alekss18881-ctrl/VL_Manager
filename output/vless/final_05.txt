@@ -1,3 +1,7 @@
+#profile-title: final_05
+#profile-update-interval: 1
+# Last update: 2026-11-29 23:32:43 UTC
+
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@72.56.238.135:443?encryption=none&security=tls&sni=mintleaf.moltex.click&fp=ios&alpn=http/1.1&type=ws&path=/api/de4/stream&host=mintleaf.moltex.click#..CIDR
 vless://666821a2-5c3d-0001-a56f-5a3a562d7324@136.148.83.69:443?encryption=none&security=tls&sni=szqbx-ru-77dc.my-fade.cloud&fp=chrome&type=tcp#AetrisVPNt.merjsxrd
 vless://0beec9ba-b59c-506d-ab9f-6a408cbc8972@45.93.201.119:12445?encryption=none&security=reality&sni=tia.kunisosi.bid&fp=edge&pbk=G4eNHGX_1QXsdr-GfxHBEscXmIYLncUW82i4FUFvY2k&sid=70a75d07aa1d1c04&flow=xtls-rprx-vision&type=tcp#AlbaniaCIDR
