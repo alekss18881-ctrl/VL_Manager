@@ -1,35 +1,20 @@
 #profile-title: youtube_alive_01
 #profile-update-interval: 1
-# Last update (UTC): 2026-11-30 18:12:06 UTC
-# Last update (Moscow): 2026-11-30 21:12:06 MSK
+# Last update (UTC): 2026-11-30 18:28:28 UTC
+# Last update (Moscow): 2026-11-30 21:28:28 MSK
 
-vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.21:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=chrome&type=ws&path=%2F&host=matrix.learnpodedu.com#SingaporeSingaporeOutramBL
-vless://783aaf61-33c6-4e9b-be63-db2dad0cd6db@154.197.64.252:443?encryption=none&security=tls&sni=worker3.fifed36752.workers.dev&fp=firefox&type=ws&path=%2FLOGZPldfDGZEtuMh&host=worker3.fifed36752.workers.dev#Anycast-IPBL
-vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.16.0.1:2052?encryption=none&security=none&type=ws&path=%2Frain1226&host=eu02.123450908.xyz#Anycast-IPBL
-vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.20:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=chrome&packetEncoding=xudp&type=ws&path=%2F&host=matrix.learnpodedu.com#SingaporeSingaporeOutramBL
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?encryption=none&security=tls&sni=farsnewsir.pages.dev&fp=firefox&packetEncoding=xudp&type=ws&path=%2F&host=farsnewsir.pages.dev#Anycast-IPBL
-vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.21:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=firefox&type=ws&host=matrix.learnpodedu.com#SingaporeSingaporeOutramBL
-vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@170.114.45.6:8080?encryption=none&security=none&type=ws&path=%2F&host=free.nadun.store#SriLankaBattaramullaBL
-vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.20:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=edge&allowInsecure=0&type=ws&path=%2F&host=matrix.learnpodedu.com#SingaporeSingaporeOutramBL
-vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.21:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=chrome&alpn=http%2F1.1&allowInsecure=0&type=ws&path=%2F&host=matrix.learnpodedu.com#SingaporeSingaporeOutramBL
-vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.21:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=chrome&alpn=h3&allowInsecure=0&type=ws&path=%2F&host=matrix.learnpodedu.com#SingaporeSingaporeOutramBL
-vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@141.193.213.20:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=chrome&alpn=h3&allowInsecure=0&type=ws&path=%2F&host=matrix.learnpodedu.com#SingaporeSingaporeOutramBL
-vless://96ebc166-565c-474f-9712-7990b55c368a@67.209.184.133:443?encryption=none&security=reality&sni=www.bing.com&fp=firefox&pbk=Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0&sid=ad09494d431b2b92&flow=xtls-rprx-vision&type=tcp#UnitedStatesLosAngelesDowntownLosAngelesBL
-vless://96ebc166-565c-474f-9712-7990b55c368a@67.209.184.133:443?encryption=none&security=reality&sni=www.bing.com&fp=chrome&pbk=Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0&sid=ad09494d431b2b92&flow=xtls-rprx-vision&type=tcp#UnitedStatesLosAngelesDowntownLosAngelesBL
-vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@news.zoom.us:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=chrome&type=ws&path=%2F&host=matrix.learnpodedu.com#SingaporeSingaporeOutramBL
-vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@news.zoom.us:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=firefox&type=ws&host=matrix.learnpodedu.com#SingaporeSingaporeOutramBL
-vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@news.zoom.us:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=edge&allowInsecure=0&type=ws&path=%2F&host=matrix.learnpodedu.com#SingaporeSingaporeOutramBL
-vless://4d8d9640-7cc7-4c55-ba54-6ce0d1709541@news.zoom.us:8443?encryption=none&security=tls&sni=matrix.learnpodedu.com&fp=chrome&alpn=http%2F1.1&packetEncoding=xudp&type=ws&path=%2F&host=matrix.learnpodedu.com#SingaporeSingaporeOutramBL
-vless://2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60@179.254.94.184:443?encryption=none&security=reality&sni=www.bing.com&fp=random&pbk=q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc&sid=e6052385636f0700&flow=xtls-rprx-vision&type=tcp#UnitedStatesLosAngelesBL
-vless://7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311@188.114.97.1:443?encryption=none&security=tls&sni=orc.a56.me&fp=chrome&type=ws&path=%2Fcdnws&host=orc.a56.me#VietnamHanoiBL
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?encryption=none&security=tls&sni=farsnewsir.pages.dev&fp=chrome&type=ws&path=%2F&host=farsnewsir.pages.dev#Anycast-IPBL
-vless://f2aeda2b-7da7-4a90-ad29-54c0e1d5ff7f@64.177.47.10:8443?encryption=none&security=tls&sni=diyichongdi.us.ci&fp=chrome&type=tcp#UnitedKingdomLondonBL
-vless://814bd064-544d-4255-a070-5705c03f6da9@67.220.73.204:16016?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0&sid=48050fab&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#UnitedStatesChicagoBL
-vless://814bd064-544d-4255-a070-5705c03f6da9@67.220.73.204:16016?encryption=none&security=reality&sni=www.apple.com&fp=random&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0&sid=48050fab&flow=xtls-rprx-vision&type=tcp#UnitedStatesChicagoBL
-vless://00144519-7e0d-476b-8d28-435576af9262@167.17.69.171:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=ALT8hIGeZEhi0sQFbXP_ntBg8Xo-v7i0YCLrqTnBxRk&sid=0990d22f&flow=xtls-rprx-vision&type=tcp#UnitedStatesNewYorkBL
-vless://b731fc0d-e9b4-4c37-afb5-6e8d26279216@144.31.174.2:2083?encryption=none&security=tls&sni=onecloudstream.com&fp=firefox&type=ws&path=%2Fvless-ws#CzechiaPragueBL
-vless://5f4052c9-180f-49a4-b99b-e8f2715e6fab@31.59.179.210:443?encryption=none&security=tls&sni=gr3.xt-game.top&fp=firefox&alpn=h2,http%2F1.1&flow=xtls-rprx-vision&type=tcp#GermanyFrankfurtamMainBL
 vless://a184841a-15ac-49c1-a8b2-43a3867cd202@185.126.67.30:443?encryption=none&security=tls&sni=de4.omgcloud.ru&fp=edge&alpn=http%2F1.1&type=grpc#GermanyFrankfurtamMainInnenstadtIBL
-vless://adcaa148-7c66-4282-a81a-99ec8afa029d@82.118.19.153:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE&sid=670ed9f350bd8ee0&flow=xtls-rprx-vision&type=tcp#GermanyDsseldorfBL
-vless://bb836d81-d0c5-4f01-a584-806cdf65e36a@116.213.43.43:11103?encryption=none&security=reality&sni=www.apple.com&fp=firefox&pbk=5NNdXPMTBLP-xeDKFwcG-j6u-c4DhXIfnlHMqMJZ4n4&sid=9564e1a7a1cf8b3a&flow=xtls-rprx-vision&type=tcp#HongKongHongKongBL
-vless://7933fe1d-c948-4bd5-87b7-b4ba530cf3c4@144.31.174.2:2083?encryption=none&security=tls&sni=onecloudstream.com&fp=firefox&type=ws&path=%2Fvless-ws#CzechiaPragueBL
+vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.87:23576?encryption=none&security=reality&sni=fuck.rkn&fp=random&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&flow=xtls-rprx-vision&type=tcp#VL1906t.merjsxrd
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?encryption=none&security=tls&sni=138-124-86-230.sslip.io&fp=firefox&type=grpc&serviceName=138-124-86-230-sslip-io#openproxylist.com
+vless://b6e5dc56-836f-48c1-9163-b0b0b43b647d@178.172.227.228:14430?encryption=none&security=none&type=ws&path=%2Fvless&host=178.172.227.228#openproxylist.com
+vless://1af36694-b548-4b18-89a0-bc076eab4ed7@178.172.227.124:10443?encryption=none&security=none&type=tcp#openproxylist.com
+vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@31.58.212.76:8443?encryption=none&security=reality&sni=frames.larchstatic.com&fp=chrome&pbk=wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM&sid=8c5d1aac44870976&flow=xtls-rprx-vision&type=tcp#EstoniaTallinnLasnamelinnaosaBL
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?encryption=none&security=tls&sni=xsru2.freeddns.org&fp=safari&type=ws&path=%2Fwsru&host=xsru2.freeddns.org#RussianFederationTGHardVpn_robott.merjsxrd
+vless://e5a80650-1c87-42c8-b10b-688475d05b84@201.34.129.176:443?encryption=none&security=tls&sni=v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com&fp=chrome&type=grpc&serviceName=v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com#openproxylist.com
+vless://f292f543-0e0c-4e36-9b38-970c50dac445@159.194.197.39:8443?encryption=none&security=tls&sni=v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com&fp=firefox&type=grpc&serviceName=v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com#TheNetherlandsAmsterdamBL
+vless://f292f543-0e0c-4e36-9b38-970c50dac445@159.194.197.39:8443?encryption=none&security=tls&sni=v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com&fp=safari&alpn=h2&type=grpc&serviceName=v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com#TheNetherlandsAmsterdamBL
+vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?encryption=none&security=none&type=ws&path=%2Fvless&host=13.140.56.100#openproxylist.com
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@45.92.143.2:443?encryption=none&security=reality&sni=f309e0t.fi24.h1clayd.shop&fp=firefox&pbk=tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU&sid=6fddab1e1e358290&flow=xtls-rprx-vision&type=tcp#RussianFederationTGHardVpn_robott.merjsxrd
+vless://8cef7621-c6f0-486e-b51d-59c30c5b0b25@95.128.71.79:14430?encryption=none&security=none&type=ws&path=%2Fvless&host=95.128.71.79#openproxylist.com
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?encryption=none&security=tls&sni=xssite.webredirect.org&fp=random&type=grpc&serviceName=grpc-ru#255ms
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson7.schoolpizorbz.xyz:443?encryption=none&security=reality&sni=lesson7.schoolpizorbz.xyz&fp=firefox&pbk=GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE&sid=2e3656d5425ca623&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#UnitedStatesOremBL
