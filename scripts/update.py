@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import concurrent.futures
+import os
 import re
 import shutil
 import socket
@@ -322,6 +323,12 @@ def build_info(
     singbox_enabled,
     singbox_alive_count,
     singbox_failed_count,
+    gstatic_pass_count,
+    cloudflare_204_count,
+    both_endpoints_pass_count,
+    gstatic_only_count,
+    cloudflare_only_count,
+    neither_endpoint_pass_count,
     youtube_checked_count,
     youtube_alive_count,
     youtube_failed_count,
@@ -386,6 +393,15 @@ def build_info(
         f"Sing-Box validation: {singbox_status}",
         f"Sing-Box HTTPS working: {singbox_alive_count}",
         f"Sing-Box HTTPS failed: {singbox_failed_count}",
+        "",
+        "ENDPOINT COMPARISON",
+        "-------------------",
+        f"gstatic passed (2xx): {gstatic_pass_count}",
+        f"Cloudflare returned HTTP 204: {cloudflare_204_count}",
+        f"Both endpoints passed: {both_endpoints_pass_count}",
+        f"Only gstatic passed: {gstatic_only_count}",
+        f"Only Cloudflare passed: {cloudflare_only_count}",
+        f"Neither endpoint passed: {neither_endpoint_pass_count}",
         "",
         "YOUTUBE CHECK",
         "-------------",
@@ -610,6 +626,13 @@ def main():
     singbox_alive_count = 0
     singbox_failed_count = 0
 
+    gstatic_pass_count = 0
+    cloudflare_204_count = 0
+    both_endpoints_pass_count = 0
+    gstatic_only_count = 0
+    cloudflare_only_count = 0
+    neither_endpoint_pass_count = 0
+
     youtube_checked_count = 0
     youtube_alive_count = 0
     youtube_failed_count = 0
@@ -636,6 +659,33 @@ def main():
 
         singbox_alive_count = len(singbox_alive)
         singbox_failed_count = len(singbox_failed)
+
+        # Endpoint comparison is derived from the probe details returned
+        # by check_singbox. Gstatic passes on any 2xx; Cloudflare on HTTP 204.
+        for result in singbox_results:
+            reason = result[3] or ""
+            gstatic_match = re.search(r"gstatic=(\d{3})", reason)
+            cloudflare_match = re.search(r"cloudflare=(\d{3}|ERROR)", reason)
+            gstatic_ok = bool(
+                gstatic_match and gstatic_match.group(1).startswith("2")
+            )
+            cloudflare_ok = bool(
+                cloudflare_match and cloudflare_match.group(1) == "204"
+            )
+            gstatic_pass_count += int(gstatic_ok)
+            cloudflare_204_count += int(cloudflare_ok)
+            both_endpoints_pass_count += int(gstatic_ok and cloudflare_ok)
+            gstatic_only_count += int(gstatic_ok and not cloudflare_ok)
+            cloudflare_only_count += int(cloudflare_ok and not gstatic_ok)
+            neither_endpoint_pass_count += int(not gstatic_ok and not cloudflare_ok)
+
+        print("Endpoint comparison:")
+        print(f"  gstatic passed (2xx): {gstatic_pass_count}")
+        print(f"  Cloudflare HTTP 204: {cloudflare_204_count}")
+        print(f"  Both passed: {both_endpoints_pass_count}")
+        print(f"  Only gstatic passed: {gstatic_only_count}")
+        print(f"  Only Cloudflare passed: {cloudflare_only_count}")
+        print(f"  Neither passed: {neither_endpoint_pass_count}")
 
         alive_results = []
 
@@ -735,6 +785,12 @@ def main():
         singbox_enabled=singbox_enabled,
         singbox_alive_count=singbox_alive_count,
         singbox_failed_count=singbox_failed_count,
+        gstatic_pass_count=gstatic_pass_count,
+        cloudflare_204_count=cloudflare_204_count,
+        both_endpoints_pass_count=both_endpoints_pass_count,
+        gstatic_only_count=gstatic_only_count,
+        cloudflare_only_count=cloudflare_only_count,
+        neither_endpoint_pass_count=neither_endpoint_pass_count,
         youtube_checked_count=youtube_checked_count,
         youtube_alive_count=youtube_alive_count,
         youtube_failed_count=youtube_failed_count,
@@ -774,6 +830,19 @@ def main():
     print(f"Working VLESS links: {len(alive)}")
     print(f"YouTube-capable VLESS links: {len(youtube_alive)}")
     print("Information file created: output/INFO.txt")
+
+    # GitHub Actions renders this Markdown in the workflow run Summary tab.
+    summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary_path:
+        with open(summary_path, "a", encoding="utf-8") as summary:
+            summary.write("## Google / Cloudflare endpoint comparison\\n\\n")
+            summary.write("| Metric | Links |\\n|---|---:|\\n")
+            summary.write(f"| gstatic passed (2xx) | {gstatic_pass_count} |\\n")
+            summary.write(f"| Cloudflare HTTP 204 | {cloudflare_204_count} |\\n")
+            summary.write(f"| Both passed | {both_endpoints_pass_count} |\\n")
+            summary.write(f"| Only gstatic passed | {gstatic_only_count} |\\n")
+            summary.write(f"| Only Cloudflare passed | {cloudflare_only_count} |\\n")
+            summary.write(f"| Neither passed | {neither_endpoint_pass_count} |\\n")
 
     if source_errors:
         print(
