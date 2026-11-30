@@ -1,3 +1,7 @@
+#profile-title: final_08
+#profile-update-interval: 1
+# Last update: 2026-11-29 23:32:43 UTC
+
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@sienna.merlano.monster:443?encryption=none&security=tls&sni=sienna.merlano.monster&fp=edge&alpn=http/1.1&type=ws&path=/api/de4/stream#GermanyCIDR
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@woodgrain.filnex.baby:443?encryption=none&security=tls&sni=larchbank.elvano.website&fp=safari&alpn=http/1.1&type=ws&path=/api/de2/stream&host=woodgrain.filnex.baby#GermanyCIDR
 vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@app-ss-95.deep-aispb-analytics.com:443?encryption=none&security=reality&sni=assets-ss-95.deep-aispb-analytics.com&fp=randomized&pbk=eeycGAotJ5KLZyv7lvWCl9iUcb1-nP51LieIRPRqs0Y&sid=d04a832fdfb2bc11&flow=xtls-rprx-vision&type=tcp#RussiaCIDR
