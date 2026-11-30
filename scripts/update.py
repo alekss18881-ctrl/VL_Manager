@@ -19,7 +19,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPT_DIR))
 
 from normalize import normalize_text
-from check_singbox import check_singbox
+from check_singbox import check_singbox, check_youtube_singbox
 
 
 ROOT = SCRIPT_DIR.parent
@@ -280,6 +280,29 @@ def check_all_singbox(links, timeout, binary):
     return results
 
 
+def check_all_youtube(links, timeout, binary):
+    results = []
+    workers = min(20, max(1, len(links)))
+    print(f"Starting YouTube checks from final_*.txt: {len(links)}")
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as executor:
+        futures = {
+            executor.submit(check_youtube_singbox, link, timeout, binary): link
+            for link in links
+        }
+        completed = 0
+        for future in concurrent.futures.as_completed(futures):
+            link = futures[future]
+            completed += 1
+            try:
+                ok, reason = future.result()
+            except Exception as error:
+                ok, reason = False, str(error)
+            results.append((link, ok, reason))
+            if completed % 10 == 0 or completed == len(links):
+                print(f"YouTube progress: {completed}/{len(links)}")
+    return results
+
+
 def youtube_failure_code(reason):
     """
     Convert detailed YouTube error text into a short statistics code.
@@ -366,6 +389,29 @@ def build_info(
     return "\n".join(lines)
 
 
+def write_final_files(vless_dir, alive, max_links, update_time):
+    vless_dir.mkdir(parents=True, exist_ok=True)
+    first_file_links = min(30, max_links)
+    write_subscription(vless_dir / "final_01.txt", alive[:first_file_links], update_time)
+    for index in range(first_file_links, len(alive), max_links):
+        part_number = 2 + (index - first_file_links) // max_links
+        write_subscription(
+            vless_dir / f"final_{part_number:02d}.txt",
+            alive[index:index + max_links],
+            update_time,
+        )
+
+
+def read_final_files(vless_dir):
+    links = []
+    for path in sorted(vless_dir.glob("final_*.txt")):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            value = line.strip()
+            if value and not value.startswith("#") and value.lower().startswith("vless://"):
+                links.append(value)
+    return links
+
+
 def build_output(
     stage_dir,
     alive,
@@ -386,19 +432,7 @@ def build_output(
     write_subscription(vless_dir / "alive.txt", alive, update_time)
     write_subscription(vless_dir / "failed.txt", failed, update_time)
 
-    # First regular VLESS file contains 30 links; following files contain max_links (50).
-    first_file_links = min(30, max_links)
-    write_subscription(
-        vless_dir / "final_01.txt",
-        alive[:first_file_links],
-        update_time,
-    )
-
-    for index in range(first_file_links, len(alive), max_links):
-        part_number = 2 + (index - first_file_links) // max_links
-        part = alive[index:index + max_links]
-        filename = f"final_{part_number:02d}.txt"
-        write_subscription(vless_dir / filename, part, update_time)
+    write_final_files(vless_dir, alive, max_links, update_time)
 
     # YouTube-capable VLESS files follow the same 30-then-50 layout.
     write_subscription(
@@ -645,18 +679,6 @@ def main():
                 (link, True, tcp_latency.get(link), item[3])
             )
 
-            if item[4] is not None:
-                youtube_checked_count += 1
-
-                if item[4]:
-                    youtube_alive.append(link)
-                    youtube_alive_count += 1
-                else:
-                    youtube_failed_count += 1
-
-                    reason_code = youtube_failure_code(item[5])
-                    youtube_failure_reasons[reason_code] += 1
-
         failed.extend(
             f"{item[0]}  # SINGBOX_FAILED: {item[3]}"
             for item in singbox_failed
@@ -664,18 +686,6 @@ def main():
 
         print(f"Sing-Box HTTPS working: {singbox_alive_count}")
         print(f"Sing-Box HTTPS failed: {singbox_failed_count}")
-        print(f"YouTube checks performed: {youtube_checked_count}")
-        print(f"YouTube working: {youtube_alive_count}")
-        print(f"YouTube failed: {youtube_failed_count}")
-
-        if youtube_failure_reasons:
-            print("")
-            print("YouTube failure reasons:")
-
-            for reason, count in youtube_failure_reasons.most_common():
-                print(f"  {reason}: {count}")
-
-            print("")
 
     else:
         print(
@@ -695,14 +705,7 @@ def main():
 
     alive = [item[0] for item in alive_results]
 
-    # Keep the YouTube list in the same TCP-latency order as alive.txt.
-    youtube_set = set(youtube_alive)
-    youtube_alive = [
-        link for link in alive if link in youtube_set
-    ]
-
     print(f"Final working VLESS links: {len(alive)}")
-    print(f"YouTube-capable VLESS links: {len(youtube_alive)}")
     print(f"Total failed VLESS links: {len(failed)}")
 
     if not alive:
@@ -715,34 +718,6 @@ def main():
         timezone(timedelta(hours=3))
     ).strftime("%Y-%m-%d %H:%M:%S МСК")
 
-    info_text = build_info(
-        update_time=update_time,
-        sources_total=len(sources),
-        sources_downloaded=sources_downloaded,
-        source_errors=source_errors,
-        raw_vless_count=len(raw_vless),
-        other_count=len(other_links),
-        normalized_count=len(normalized),
-        unique_count=len(unique),
-        tcp_alive_count=len(tcp_alive),
-        tcp_failed_count=len(tcp_failed),
-        singbox_enabled=singbox_enabled,
-        singbox_alive_count=singbox_alive_count,
-        singbox_failed_count=singbox_failed_count,
-        gstatic_pass_count=gstatic_pass_count,
-        cloudflare_204_count=cloudflare_204_count,
-        both_endpoints_pass_count=both_endpoints_pass_count,
-        gstatic_only_count=gstatic_only_count,
-        cloudflare_only_count=cloudflare_only_count,
-        neither_endpoint_pass_count=neither_endpoint_pass_count,
-        youtube_checked_count=youtube_checked_count,
-        youtube_alive_count=youtube_alive_count,
-        youtube_failed_count=youtube_failed_count,
-        youtube_failure_reasons=youtube_failure_reasons,
-        alive_count=len(alive),
-        failed_count=len(failed),
-    )
-
     OUTPUT_DIR.parent.mkdir(parents=True, exist_ok=True)
 
     stage_dir = Path(
@@ -753,6 +728,67 @@ def main():
     )
 
     try:
+        vless_stage_dir = stage_dir / "vless"
+        write_subscription(vless_stage_dir / "all.txt", alive, update_time)
+        write_subscription(vless_stage_dir / "alive.txt", alive, update_time)
+        write_subscription(vless_stage_dir / "failed.txt", failed, update_time)
+        write_final_files(vless_stage_dir, alive, max_links, update_time)
+
+        # Read actual VLESS links back from final_*.txt; no other list feeds YouTube.
+        final_links = read_final_files(vless_stage_dir)
+        if singbox_enabled and final_links:
+            youtube_results = check_all_youtube(
+                final_links, singbox_timeout, singbox_binary
+            )
+            youtube_checked_count = len(youtube_results)
+            for link, youtube_ok, youtube_reason in youtube_results:
+                if youtube_ok:
+                    youtube_alive.append(link)
+                else:
+                    youtube_failure_reasons[
+                        youtube_failure_code(youtube_reason)
+                    ] += 1
+            youtube_set = set(youtube_alive)
+            youtube_alive = [link for link in final_links if link in youtube_set]
+            youtube_alive_count = len(youtube_alive)
+            youtube_failed_count = youtube_checked_count - youtube_alive_count
+
+        print(f"YouTube checks performed from final files: {youtube_checked_count}")
+        print(f"YouTube working: {youtube_alive_count}")
+        print(f"YouTube failed: {youtube_failed_count}")
+        if youtube_failure_reasons:
+            print("YouTube failure reasons:")
+            for reason, count in youtube_failure_reasons.most_common():
+                print(f"  {reason}: {count}")
+
+        info_text = build_info(
+            update_time=update_time,
+            sources_total=len(sources),
+            sources_downloaded=sources_downloaded,
+            source_errors=source_errors,
+            raw_vless_count=len(raw_vless),
+            other_count=len(other_links),
+            normalized_count=len(normalized),
+            unique_count=len(unique),
+            tcp_alive_count=len(tcp_alive),
+            tcp_failed_count=len(tcp_failed),
+            singbox_enabled=singbox_enabled,
+            singbox_alive_count=singbox_alive_count,
+            singbox_failed_count=singbox_failed_count,
+            gstatic_pass_count=gstatic_pass_count,
+            cloudflare_204_count=cloudflare_204_count,
+            both_endpoints_pass_count=both_endpoints_pass_count,
+            gstatic_only_count=gstatic_only_count,
+            cloudflare_only_count=cloudflare_only_count,
+            neither_endpoint_pass_count=neither_endpoint_pass_count,
+            youtube_checked_count=youtube_checked_count,
+            youtube_alive_count=youtube_alive_count,
+            youtube_failed_count=youtube_failed_count,
+            youtube_failure_reasons=youtube_failure_reasons,
+            alive_count=len(alive),
+            failed_count=len(failed),
+        )
+
         build_output(
             stage_dir,
             alive,
@@ -763,7 +799,6 @@ def main():
             info_text,
             update_time,
         )
-
         publish_output(stage_dir)
 
     finally:
