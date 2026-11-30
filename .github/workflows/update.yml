@@ -28,105 +28,33 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install QEMU and OpenWrt Sing-Box for MIPS emulation
+      - name: Install native Linux Sing-Box 1.12.22
         shell: bash
         run: |
           set -euo pipefail
 
-          sudo apt-get update
-          sudo apt-get install -y qemu-user binutils
+          VERSION="1.12.22"
+          ARCH="amd64"
+          DOWNLOAD="$RUNNER_TEMP/sing-box"
+          mkdir -p "$DOWNLOAD"
 
-          BASE_URL="https://downloads.openwrt.org/releases/24.10.8"
-          TARGET_URL="${BASE_URL}/targets/ramips/mt76x8/packages"
-          SINGBOX_URL="${BASE_URL}/packages/mipsel_24kc/packages/sing-box-tiny_1.12.22-r1_mipsel_24kc.ipk"
+          URL="https://github.com/SagerNet/sing-box/releases/download/v${VERSION}/sing-box-${VERSION}-linux-${ARCH}.tar.gz"
+          curl -fL --retry 3 "$URL" -o "$DOWNLOAD/sing-box.tar.gz"
 
-          ROOTFS="$RUNNER_TEMP/openwrt-mipsel"
-          DOWNLOADS="$RUNNER_TEMP/openwrt-ipk"
+          tar -xzf "$DOWNLOAD/sing-box.tar.gz" -C "$DOWNLOAD"
+          BINARY="$DOWNLOAD/sing-box-${VERSION}-linux-${ARCH}/sing-box"
 
-          mkdir -p "$ROOTFS" "$DOWNLOADS"
-
-          download_ipk() {
-            local url="$1"
-            local name="$2"
-            curl -fL --retry 3 "$url" -o "$DOWNLOADS/$name"
-          }
-
-          # The Sing-Box IPK is the exact OpenWrt 24.10.8 MIPSel package.
-          download_ipk "$SINGBOX_URL" "sing-box-tiny.ipk"
-
-          # Runtime libraries required by the OpenWrt musl-linked binary.
-          download_ipk "$TARGET_URL/libc_1.2.5-r4_mipsel_24kc.ipk" "libc.ipk"
-          download_ipk "$TARGET_URL/libgcc1_13.3.0-r4_mipsel_24kc.ipk" "libgcc1.ipk"
-
-          extract_ipk() {
-            local package="$1"
-            local destination="$2"
-            local staging="$RUNNER_TEMP/ipk-stage-$(basename "$package" .ipk)"
-            local outer="$staging/outer"
-            local payload="$staging/payload"
-            local archive
-            local source
-
-            mkdir -p "$destination" "$outer" "$payload"
-            echo "Inspecting package: $package"
-            file "$package"
-
-            # Standard ar-based IPK: unpack the data.tar.* member.
-            if ar t "$package" >/dev/null 2>&1; then
-              archive=$(ar t "$package" | grep '^data\\.tar' | head -n 1 || true)
-              if [ -z "$archive" ]; then
-                echo "No data.tar member in ar package: $package"
-                ar t "$package"
-                return 1
-              fi
-              ar p "$package" "$archive" > "$staging/$archive"
-              tar -xf "$staging/$archive" -C "$payload"
-            else
-              # This feed may expose the outer gzip/tar container directly.
-              tar -xf "$package" -C "$outer"
-              archive=$(find "$outer" -type f -name 'data.tar*' -print -quit)
-              if [ -n "$archive" ]; then
-                echo "Extracting nested payload: $archive"
-                tar -xf "$archive" -C "$payload"
-              elif [ -d "$outer/data" ]; then
-                # Some archive tools expose the package payload as data/... .
-                cp -a "$outer/data/." "$payload/"
-              else
-                echo "No nested data.tar or data/ directory; using outer contents."
-                cp -a "$outer/." "$payload/"
-              fi
-            fi
-
-            # Normalize packages whose extracted tree is rooted at data/.
-            if [ -d "$payload/data" ]; then
-              source="$payload/data"
-            else
-              source="$payload"
-            fi
-            cp -a "$source/." "$destination/"
-
-            echo "Extracted files (sample):"
-            find "$destination" -maxdepth 6 -type f | head -n 40
-          }
-
-          extract_ipk "$DOWNLOADS/libc.ipk" "$ROOTFS"
-          extract_ipk "$DOWNLOADS/libgcc1.ipk" "$ROOTFS"
-          extract_ipk "$DOWNLOADS/sing-box-tiny.ipk" "$ROOTFS"
-
-          SINGBOX_BIN="$ROOTFS/usr/bin/sing-box"
-          if [ ! -x "$SINGBOX_BIN" ]; then
-            echo "Sing-Box binary not found at $SINGBOX_BIN"
-            find "$ROOTFS" -type f -name '*sing*box*' -print
+          if [ ! -x "$BINARY" ]; then
+            echo "Native Linux Sing-Box binary not found: $BINARY"
+            find "$DOWNLOAD" -maxdepth 3 -type f -print
             exit 1
           fi
 
-          # Keep the existing Python checker interface unchanged.
-          sudo tee /usr/local/bin/sing-box >/dev/null <<EOF
-          #!/bin/sh
-          exec qemu-mipsel -L "$ROOTFS" "$SINGBOX_BIN" "\$@"
-          EOF
-          sudo chmod 755 /usr/local/bin/sing-box
+          sudo install -m 0755 "$BINARY" /usr/local/bin/sing-box
 
+          echo "===== NATIVE LINUX SING-BOX VERSION ====="
+          sing-box version
+          file /usr/local/bin/sing-box
 
       - name: Run VL_Manager
         run: python scripts/update.py
