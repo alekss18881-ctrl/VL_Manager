@@ -627,57 +627,74 @@ def check_singbox(link, timeout=15, binary="sing-box"):
                         "NOT_TESTED",
                     )
 
-                request = subprocess.run(
-                    [
-                        "curl",
-                        "--silent",
-                        "--show-error",
-                        "--output",
-                        "/dev/null",
-                        "--write-out",
-                        "%{http_code}",
-                        "--connect-timeout",
-                        str(min(timeout, 10)),
-                        "--max-time",
-                        str(timeout),
-                        "--socks5-hostname",
-                        f"127.0.0.1:{socks_port}",
-                        "https://www.gstatic.com/generate_204",
-                    ],
-                    stdout=subprocess.PIPE,
-                    stderr=subprocess.PIPE,
-                    text=True,
-                    timeout=timeout + 5,
+                # Every probe is mandatory and is repeated to reduce
+                # the chance that a transient response admits an unstable node.
+                probes = (
+                    ("gstatic", "https://www.gstatic.com/generate_204", "204"),
+                    ("google", "https://www.google.com/generate_204", "204"),
+                    ("cloudflare", "https://www.cloudflare.com/cdn-cgi/trace", "200"),
                 )
+                attempts_per_probe = 2
+                probe_results = []
 
-                if request.returncode != 0:
-                    reason = request.stderr.strip()
+                for probe_name, probe_url, expected_status in probes:
+                    for attempt in range(1, attempts_per_probe + 1):
+                        request = subprocess.run(
+                            [
+                                "curl",
+                                "--silent",
+                                "--show-error",
+                                "--output",
+                                "/dev/null",
+                                "--write-out",
+                                "%{http_code}",
+                                "--connect-timeout",
+                                str(min(timeout, 10)),
+                                "--max-time",
+                                str(timeout),
+                                "--socks5-hostname",
+                                f"127.0.0.1:{socks_port}",
+                                probe_url,
+                            ],
+                            stdout=subprocess.PIPE,
+                            stderr=subprocess.PIPE,
+                            text=True,
+                            timeout=timeout + 5,
+                        )
 
-                    return (
-                        False,
-                        None,
-                        f"HTTPS_FAILED: {reason[:300]}",
-                        None,
-                        "NOT_TESTED",
-                    )
+                        if request.returncode != 0:
+                            reason = request.stderr.strip()
+                            return (
+                                False,
+                                None,
+                                f"HTTPS_FAILED_{probe_name.upper()}_"
+                                f"{attempt}: {reason[:250]}",
+                                None,
+                                "NOT_TESTED",
+                            )
 
-                status = request.stdout.strip()
+                        status = request.stdout.strip()
+                        if status != expected_status:
+                            return (
+                                False,
+                                None,
+                                f"HTTP_STATUS_{probe_name.upper()}_"
+                                f"{attempt}: expected {expected_status}, "
+                                f"got {status or 'EMPTY'}",
+                                None,
+                                "NOT_TESTED",
+                            )
 
-                if not status.startswith("2"):
-                    return (
-                        False,
-                        None,
-                        f"HTTP_STATUS: {status}",
-                        None,
-                        "NOT_TESTED",
-                    )
+                        probe_results.append(
+                            f"{probe_name}={status}({attempt}/{attempts_per_probe})"
+                        )
 
         latency = (time.perf_counter() - started) * 1000
 
         return (
             True,
             latency,
-            f"HTTPS_OK: HTTP {status}",
+            "HTTPS_OK: " + ", ".join(probe_results),
             None,
             "NOT_TESTED",
         )
