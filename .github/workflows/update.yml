@@ -60,13 +60,16 @@ jobs:
             local package="$1"
             local destination="$2"
             local staging="$RUNNER_TEMP/ipk-stage-$(basename "$package" .ipk)"
+            local outer="$staging/outer"
+            local payload="$staging/payload"
             local archive
+            local source
 
-            mkdir -p "$destination" "$staging"
+            mkdir -p "$destination" "$outer" "$payload"
             echo "Inspecting package: $package"
             file "$package"
 
-            # Standard ar-based IPK: extract its data.tar.* member first.
+            # Standard ar-based IPK: unpack the data.tar.* member.
             if ar t "$package" >/dev/null 2>&1; then
               archive=$(ar t "$package" | grep '^data\\.tar' | head -n 1 || true)
               if [ -z "$archive" ]; then
@@ -75,34 +78,33 @@ jobs:
                 return 1
               fi
               ar p "$package" "$archive" > "$staging/$archive"
-              tar -xf "$staging/$archive" -C "$destination"
+              tar -xf "$staging/$archive" -C "$payload"
             else
-              # This OpenWrt mirror serves these package files as gzip streams.
-              # First unpack the outer tar container, then unpack data.tar.*.
-              if ! tar -tf "$package" >/dev/null 2>&1; then
-                echo "Unsupported IPK container: $package"
-                file "$package"
-                return 1
-              fi
-
-              tar -xf "$package" -C "$staging"
-              echo "Outer archive members:"
-              find "$staging" -maxdepth 2 -type f -print
-
-              archive=$(find "$staging" -type f -name 'data.tar*' -print -quit)
+              # This feed may expose the outer gzip/tar container directly.
+              tar -xf "$package" -C "$outer"
+              archive=$(find "$outer" -type f -name 'data.tar*' -print -quit)
               if [ -n "$archive" ]; then
-                echo "Extracting payload: $archive"
-                tar -xf "$archive" -C "$destination"
+                echo "Extracting nested payload: $archive"
+                tar -xf "$archive" -C "$payload"
+              elif [ -d "$outer/data" ]; then
+                # Some archive tools expose the package payload as data/... .
+                cp -a "$outer/data/." "$payload/"
               else
-                # Some feeds publish the payload tar directly, without an
-                # additional data.tar.* wrapper.
-                echo "No nested data.tar member; treating outer archive as payload."
-                tar -xf "$package" -C "$destination"
+                echo "No nested data.tar or data/ directory; using outer contents."
+                cp -a "$outer/." "$payload/"
               fi
             fi
 
+            # Normalize packages whose extracted tree is rooted at data/.
+            if [ -d "$payload/data" ]; then
+              source="$payload/data"
+            else
+              source="$payload"
+            fi
+            cp -a "$source/." "$destination/"
+
             echo "Extracted files (sample):"
-            find "$destination" -maxdepth 5 -type f | head -n 40
+            find "$destination" -maxdepth 6 -type f | head -n 40
           }
 
           extract_ipk "$DOWNLOADS/libc.ipk" "$ROOTFS"
