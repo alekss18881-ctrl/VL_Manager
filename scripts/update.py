@@ -19,7 +19,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPT_DIR))
 
 from normalize import normalize_text
-from check_singbox import check_singbox
+from check_singbox import check_singbox, check_youtube_link
 
 
 ROOT = SCRIPT_DIR.parent
@@ -236,9 +236,7 @@ def check_all_singbox(links, timeout, binary):
 
     workers = min(20, max(1, len(links)))
 
-    print(
-        f"Starting Sing-Box HTTPS and YouTube checks: {len(links)}"
-    )
+    print(f"Starting Sing-Box HTTPS checks: {len(links)}")
 
     with concurrent.futures.ThreadPoolExecutor(
         max_workers=workers
@@ -288,6 +286,37 @@ def check_all_singbox(links, timeout, binary):
                 print(
                     f"Sing-Box progress: {completed}/{len(links)}"
                 )
+
+    return results
+
+
+
+def check_all_youtube(links, timeout, binary):
+    results = []
+    workers = min(20, max(1, len(links)))
+
+    print(f"Starting YouTube checks after final list formation: {len(links)}")
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as executor:
+        futures = {
+            executor.submit(check_youtube_link, link, timeout, binary): link
+            for link in links
+        }
+
+        completed = 0
+        for future in concurrent.futures.as_completed(futures):
+            link = futures[future]
+            completed += 1
+
+            try:
+                ok, reason = future.result()
+            except Exception as error:
+                ok, reason = False, f"YOUTUBE_CHECK_ERROR: {error}"
+
+            results.append((link, ok, reason))
+
+            if completed % 10 == 0 or completed == len(links):
+                print(f"YouTube progress: {completed}/{len(links)}")
 
     return results
 
@@ -597,29 +626,15 @@ def main():
     print(f"VLESS links found: {len(raw_vless)}")
     print(f"Trojan/Hysteria links found: {len(other_links)}")
 
-    normalized = []
-
-    for link in raw_vless:
-        result = normalize_text(link)
-
-        if result:
-            normalized.extend(result)
-
-    print(f"VLESS links normalized: {len(normalized)}")
-
-    unique = remove_duplicates(normalized)
-    print(f"Unique VLESS links: {len(unique)}")
+    # Deduplicate source links before any network checks.
+    unique_raw = remove_duplicates(raw_vless)
+    print(f"Unique raw VLESS links: {len(unique_raw)}")
 
     print("Starting TCP checks...")
-    checked = check_all(unique, timeout)
+    checked = check_all(unique_raw, timeout)
 
-    tcp_alive = [
-        item for item in checked if item[1]
-    ]
-
-    tcp_failed = [
-        item for item in checked if not item[1]
-    ]
+    tcp_alive = [item for item in checked if item[1]]
+    tcp_failed = [item for item in checked if not item[1]]
 
     print(f"TCP reachable: {len(tcp_alive)}")
     print(f"TCP failed: {len(tcp_failed)}")
@@ -628,6 +643,29 @@ def main():
         f"{item[0]}  # TCP_FAILED: {item[3]}"
         for item in tcp_failed
     ]
+
+    # Normalize only links that passed the TCP check.
+    normalized = []
+    normalized_latency = {}
+
+    for item in tcp_alive:
+        raw_link, _, tcp_ms, _ = item
+        result = normalize_text(raw_link)
+
+        if result:
+            for normalized_link in result:
+                normalized.append(normalized_link)
+                normalized_latency.setdefault(normalized_link, tcp_ms)
+
+    print(f"VLESS links normalized after TCP: {len(normalized)}")
+
+    # A second deduplication removes variants that become identical after normalization.
+    unique = remove_duplicates(normalized)
+    normalized_latency = {
+        link: normalized_latency.get(link)
+        for link in unique
+    }
+    print(f"Unique normalized VLESS links: {len(unique)}")
 
     singbox_alive_count = 0
     singbox_failed_count = 0
@@ -640,50 +678,22 @@ def main():
     youtube_failure_reasons = Counter()
 
     if singbox_enabled:
-        tcp_links = [item[0] for item in tcp_alive]
-
         singbox_results = check_all_singbox(
-            tcp_links,
+            unique,
             singbox_timeout,
             singbox_binary,
         )
 
-        singbox_alive = [
-            item for item in singbox_results if item[1]
-        ]
-
-        singbox_failed = [
-            item for item in singbox_results if not item[1]
-        ]
+        singbox_alive = [item for item in singbox_results if item[1]]
+        singbox_failed = [item for item in singbox_results if not item[1]]
 
         singbox_alive_count = len(singbox_alive)
         singbox_failed_count = len(singbox_failed)
 
-        alive_results = []
-
-        tcp_latency = {
-            item[0]: item[2]
-            for item in tcp_alive
-        }
-
-        for item in singbox_alive:
-            link = item[0]
-
-            alive_results.append(
-                (link, True, tcp_latency.get(link), item[3])
-            )
-
-            if item[4] is not None:
-                youtube_checked_count += 1
-
-                if item[4]:
-                    youtube_alive.append(link)
-                    youtube_alive_count += 1
-                else:
-                    youtube_failed_count += 1
-
-                    reason_code = youtube_failure_code(item[5])
-                    youtube_failure_reasons[reason_code] += 1
+        alive_results = [
+            (item[0], True, normalized_latency.get(item[0]), item[3])
+            for item in singbox_alive
+        ]
 
         failed.extend(
             f"{item[0]}  # SINGBOX_FAILED: {item[3]}"
@@ -692,26 +702,16 @@ def main():
 
         print(f"Sing-Box HTTPS working: {singbox_alive_count}")
         print(f"Sing-Box HTTPS failed: {singbox_failed_count}")
-        print(f"YouTube checks performed: {youtube_checked_count}")
-        print(f"YouTube working: {youtube_alive_count}")
-        print(f"YouTube failed: {youtube_failed_count}")
-
-        if youtube_failure_reasons:
-            print("")
-            print("YouTube failure reasons:")
-
-            for reason, count in youtube_failure_reasons.most_common():
-                print(f"  {reason}: {count}")
-
-            print("")
 
     else:
         print(
             "WARNING: Sing-Box validation is disabled. "
-            "Only TCP checks will be used."
+            "Only TCP checks will be used; YouTube checks are skipped."
         )
-
-        alive_results = tcp_alive
+        alive_results = [
+            (link, True, normalized_latency.get(link), "TCP reachable")
+            for link in unique
+        ]
 
     if sort_by_latency:
         alive_results.sort(
@@ -721,13 +721,41 @@ def main():
             )
         )
 
+    # This is the primary final list. YouTube is checked only after it exists.
     alive = [item[0] for item in alive_results]
 
-    # Keep the YouTube list in the same TCP-latency order as alive.txt.
-    youtube_set = set(youtube_alive)
-    youtube_alive = [
-        link for link in alive if link in youtube_set
-    ]
+    if singbox_enabled and alive:
+        youtube_results = check_all_youtube(
+            alive,
+            singbox_timeout,
+            singbox_binary,
+        )
+        youtube_checked_count = len(youtube_results)
+
+        youtube_set = set()
+        for link, ok, reason in youtube_results:
+            if ok:
+                youtube_set.add(link)
+            else:
+                youtube_failed_count += 1
+                reason_code = youtube_failure_code(reason)
+                youtube_failure_reasons[reason_code] += 1
+
+        youtube_alive = [link for link in alive if link in youtube_set]
+        youtube_alive_count = len(youtube_alive)
+
+        print(f"YouTube checks performed: {youtube_checked_count}")
+        print(f"YouTube working: {youtube_alive_count}")
+        print(f"YouTube failed: {youtube_failed_count}")
+
+        if youtube_failure_reasons:
+            print("")
+            print("YouTube failure reasons:")
+            for reason, count in youtube_failure_reasons.most_common():
+                print(f"  {reason}: {count}")
+            print("")
+    elif not singbox_enabled:
+        print("YouTube checks skipped because Sing-Box validation is disabled.")
 
     print(f"Final working VLESS links: {len(alive)}")
     print(f"YouTube-capable VLESS links: {len(youtube_alive)}")
