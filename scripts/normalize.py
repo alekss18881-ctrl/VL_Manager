@@ -13,6 +13,7 @@ import re
 import sys
 from urllib.parse import (
     quote,
+    quote_plus,
     urlencode,
     urlsplit,
     unquote,
@@ -235,7 +236,7 @@ def normalize_link(link):
 
         # Encode path slashes as %2F, literal plus signs as %2B,
         # and spaces as %20 without converting plus signs to spaces.
-        normalized_query = urlencode(params, doseq=False, safe=",:", quote_via=quote)
+        normalized_query = urlencode(params, doseq=False, quote_via=quote_plus)
         result = f"vless://{authority}?{normalized_query}"
 
         tag = clean_tag(unquote(parsed.fragment))
