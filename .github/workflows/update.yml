@@ -1,9 +1,7 @@
 name: VL_Manager automatic update
 
-# Scheduled hourly at minute 50 (UTC).
+# Automatic schedule disabled. Manual runs remain available.
 on:
-  schedule:
-    - cron: '50 * * * *'
   workflow_dispatch:
 
 permissions:
