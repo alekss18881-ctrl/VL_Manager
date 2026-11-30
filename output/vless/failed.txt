@@ -1,3 +1,7 @@
+#profile-title: failed
+#profile-update-interval: 1
+# Last update: 2026-11-29 23:32:43 UTC
+
 vless://7174e769-b7e0-006e-860c-c3230a2d3eb6@37.228.91.218:443?encryption=none&security=reality&sni=mst18.salesmarketmsk.ru&fp=chrome&pbk=Aj6Lfc0JKKROX46eHAQHlzrNpOTY9CKp7BcVj9cw8Ag&sid=75f8575e5396a2fe&flow=xtls-rprx-vision&type=tcp#RussianFederationTGHardVpn_robott.merjsxrd  # TCP_FAILED: [Errno 111] Connection refused
 vless://7174e769-b7e0-006e-860c-c3230a2d3eb6@37.228.91.218:443?encryption=none&security=reality&sni=mst18.salesmarketmsk.ru&fp=firefox&pbk=Aj6Lfc0JKKROX46eHAQHlzrNpOTY9CKp7BcVj9cw8Ag&sid=75f8575e5396a2fe&flow=xtls-rprx-vision&type=tcp#RussianFederationTGHardVpn_robott.merjsxrd  # TCP_FAILED: [Errno 111] Connection refused
 vless://9da605d3-f5f7-4135-f806-450f036f9351@155.248.175.201:23169?encryption=none&security=tls&sni=djj.zjlo.top&fp=chrome&flow=xtls-rprx-vision&type=tcp#JapanInzaiOtsukaBL  # TCP_FAILED: timed out
