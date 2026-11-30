@@ -108,6 +108,81 @@ jobs:
 
           sing-box version
 
+      - name: Validate published YouTube VLESS keys with MIPS Sing-Box
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          python - <<'PY'
+          import json
+          import subprocess
+          import sys
+          import tempfile
+          from pathlib import Path
+
+          sys.path.insert(0, "scripts")
+          from check_singbox import make_config
+
+          source = Path("output/vless/youtube_alive_01.txt")
+          if not source.is_file():
+              raise SystemExit(f"Published subscription not found: {source}")
+
+          links = [
+              line.strip()
+              for line in source.read_text(encoding="utf-8").splitlines()
+              if line.strip() and not line.lstrip().startswith("#")
+          ]
+          if not links:
+              raise SystemExit("Published YouTube subscription contains no VLESS links")
+
+          target_uuid = "5b716e51-489e-4e97-b5c8-dd10803eff93"
+          target_found = False
+
+          with tempfile.TemporaryDirectory(prefix="vl-published-check-") as temp:
+              temp = Path(temp)
+              for index, link in enumerate(links, 1):
+                  config = make_config(link, 10990 + index)
+                  outbound = config["outbounds"][0]
+
+                  if outbound.get("uuid") == target_uuid:
+                      target_found = True
+                      expected_path = "Telegram+channel+:+@pandavpntc"
+                      expected_host = "snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.Dev"
+                      assert outbound["transport"]["path"] == expected_path, (
+                          "Regression: WebSocket path was altered: "
+                          + repr(outbound["transport"]["path"])
+                      )
+                      assert outbound["tls"]["server_name"] == expected_host
+                      assert outbound["transport"]["headers"]["Host"] == expected_host
+
+                  config_path = temp / f"config-{index:02d}.json"
+                  config_path.write_text(
+                      json.dumps(config, ensure_ascii=False),
+                      encoding="utf-8",
+                  )
+                  result = subprocess.run(
+                      ["sing-box", "check", "-c", str(config_path)],
+                      capture_output=True,
+                      text=True,
+                  )
+                  if result.returncode:
+                      raise SystemExit(
+                          f"Sing-Box rejected published key #{index}: "
+                          f"{result.stderr.strip() or result.stdout.strip()}"
+                      )
+                  print(f"Sing-Box config OK: {index}/{len(links)}")
+
+          if not target_found:
+              raise SystemExit(
+                  f"Regression key {target_uuid} is missing from {source}"
+              )
+
+          print(
+              "Regression key OK: decoded WebSocket path, SNI and Host "
+              "match the manual converter."
+          )
+          PY
+
       - name: Run VL_Manager
         run: python scripts/update.py
 
