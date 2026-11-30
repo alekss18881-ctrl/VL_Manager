@@ -188,8 +188,8 @@ jobs:
           if normalized != expected_normalized:
               raise SystemExit(
                   "Normalizer regression: target VLESS link differs from "
-                  "expected canonical form.\\n"
-                  f"Expected: {expected_normalized}\\n"
+                  "expected canonical form.\n"
+                  f"Expected: {expected_normalized}\n"
                   f"Actual:   {normalized}"
               )
 
@@ -206,9 +206,27 @@ jobs:
           )
           assert target_outbound["transport"]["headers"]["Host"] == target_sni
 
+          with tempfile.TemporaryDirectory(prefix="vl-target-regression-") as temp:
+              target_config_path = Path(temp) / "target.json"
+              target_config_path.write_text(
+                  json.dumps(target_config, ensure_ascii=False),
+                  encoding="utf-8",
+              )
+              target_result = subprocess.run(
+                  ["sing-box", "check", "-c", str(target_config_path)],
+                  capture_output=True,
+                  text=True,
+              )
+              if target_result.returncode:
+                  raise SystemExit(
+                      "MIPS Sing-Box rejected normalized target server: "
+                      + (target_result.stderr.strip() or target_result.stdout.strip())
+                  )
+
           print(
               "Normalizer regression OK: target VLESS URI is canonical; "
-              "WebSocket '+' characters, SNI and Host are preserved."
+              "WebSocket '+' characters, SNI and Host are preserved; "
+              "MIPS Sing-Box accepts its config."
           )
 
           # Validate every published YouTube shard. The target fixture above
