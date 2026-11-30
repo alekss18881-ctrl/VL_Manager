@@ -297,10 +297,10 @@ def write_lines(path, lines):
         for line in lines:
             file.write(line + "\n")
 
-def write_youtube_subscription(path, lines, update_time):
-    """Write a YouTube subscription with metadata understood by Happ and Throne."""
+def write_subscription(path, lines, update_time):
+    """Write a subscription whose displayed title matches its filename."""
     metadata = [
-        "#profile-title: YouTube Alive",
+        f"#profile-title: {path.stem}",
         "#profile-update-interval: 1",
         f"# Last update: {update_time}",
         "",
@@ -436,9 +436,9 @@ def build_output(
     vless_dir.mkdir(parents=True, exist_ok=True)
     other_dir.mkdir(parents=True, exist_ok=True)
 
-    write_lines(vless_dir / "all.txt", alive)
-    write_lines(vless_dir / "alive.txt", alive)
-    write_lines(vless_dir / "failed.txt", failed)
+    write_subscription(vless_dir / "all.txt", alive, update_time)
+    write_subscription(vless_dir / "alive.txt", alive, update_time)
+    write_subscription(vless_dir / "failed.txt", failed, update_time)
 
     # Regular VLESS files.
     for index in range(0, len(alive), max_links):
@@ -446,10 +446,10 @@ def build_output(
         part = alive[index:index + max_links]
 
         filename = f"final_{part_number:02d}.txt"
-        write_lines(vless_dir / filename, part)
+        write_subscription(vless_dir / filename, part, update_time)
 
     # Separate YouTube-capable VLESS files.
-    write_youtube_subscription(
+    write_subscription(
         vless_dir / "youtube_alive.txt",
         youtube_alive[:max_links],
         update_time,
@@ -460,11 +460,12 @@ def build_output(
         part = youtube_alive[index:index + max_links]
 
         filename = f"youtube_alive_{part_number:02d}.txt"
-        write_youtube_subscription(vless_dir / filename, part, update_time)
+        write_subscription(vless_dir / filename, part, update_time)
 
-    write_lines(
+    write_subscription(
         other_dir / "trojan_hysteria.txt",
         other_links,
+        update_time,
     )
 
     info_path = stage_dir / "INFO.txt"
