@@ -12,7 +12,6 @@ import argparse
 import re
 import sys
 from urllib.parse import (
-    parse_qs,
     quote,
     urlencode,
     urlsplit,
@@ -35,6 +34,22 @@ ALLOWED_FP = {
 }
 
 ALLOWED_ALPN = {"h2", "http/1.1", "h3"}
+
+
+def parse_uri_query(query_string):
+    """Parse URI query values while preserving literal '+' characters."""
+    query = {}
+
+    for item in query_string.split("&"):
+        if not item:
+            continue
+
+        key, separator, value = item.partition("=")
+        key = unquote(key)
+        value = unquote(value if separator else "")
+        query.setdefault(key, []).append(value)
+
+    return query
 
 
 def first(query, key, default=""):
@@ -113,11 +128,7 @@ def normalize_link(link):
         if not 1 <= port <= 65535:
             return ""
 
-        query = parse_qs(
-            parsed.query,
-            keep_blank_values=True,
-            strict_parsing=False,
-        )
+        query = parse_uri_query(parsed.query)
 
         security_original = first(query, "security", "none").lower()
         security = security_original or "none"
