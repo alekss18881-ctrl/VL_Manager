@@ -638,7 +638,13 @@ def check_singbox(link, timeout=15, binary="sing-box"):
                 # Keep the existing gstatic result as the acceptance
                 # criterion; Cloudflare is measured alongside it for comparison.
                 gstatic = probe("https://www.gstatic.com/generate_204")
-                cloudflare = probe("https://cp.cloudflare.com/generate_204")
+
+                try:
+                    cloudflare = probe(
+                        "https://cp.cloudflare.com/generate_204"
+                    )
+                except subprocess.TimeoutExpired:
+                    cloudflare = None
 
                 if gstatic.returncode != 0:
                     reason = gstatic.stderr.strip()
@@ -664,13 +670,10 @@ def check_singbox(link, timeout=15, binary="sing-box"):
 
                 cloudflare_status = (
                     cloudflare.stdout.strip()
-                    if cloudflare.returncode == 0
+                    if cloudflare is not None and cloudflare.returncode == 0
                     else "ERROR"
                 )
-                cloudflare_ok = (
-                    cloudflare.returncode == 0
-                    and cloudflare_status == "204"
-                )
+                cloudflare_ok = cloudflare_status == "204"
                 status = (
                     f"gstatic={gstatic_status}, "
                     f"cloudflare={cloudflare_status}"
