@@ -1,8 +1,8 @@
 VL_Manager - UPDATE INFORMATION
 ================================
 
-Last successful update: 2026-11-30 20:15:49 UTC
-Last server check: 2026-11-30 20:15:49 UTC
+Last successful update: 2026-11-30 20:35:52 UTC
+Last server check: 2026-11-30 20:35:52 UTC
 
 SOURCES
 -------
@@ -19,41 +19,41 @@ Other protocol links: 6
 
 TCP CHECK
 ---------
-TCP reachable: 1010
-TCP failed: 64
+TCP reachable: 1017
+TCP failed: 57
 
 SING-BOX HTTPS CHECK
 --------------------
 Sing-Box validation: Enabled
-Sing-Box HTTPS working: 590
-Sing-Box HTTPS failed: 420
+Sing-Box HTTPS working: 559
+Sing-Box HTTPS failed: 458
 
 ENDPOINT COMPARISON
 -------------------
-gstatic passed (2xx): 625
-Cloudflare returned HTTP 204: 632
-Both endpoints passed: 590
-Only gstatic passed: 35
-Only Cloudflare passed: 42
-Neither endpoint passed: 343
+gstatic passed (2xx): 599
+Cloudflare returned HTTP 204: 593
+Both endpoints passed: 559
+Only gstatic passed: 40
+Only Cloudflare passed: 34
+Neither endpoint passed: 384
 
 YOUTUBE CHECK
 -------------
-YouTube checks performed: 590
-YouTube working: 342
-YouTube failed: 248
+YouTube checks performed: 559
+YouTube working: 327
+YouTube failed: 232
 
 YOUTUBE FAILURE REASONS
 -----------------------
-YOUTUBE_DIRECT_VIDEO_URL_NOT_FOUND: 169
-YOUTUBE_ENDPOINT_FAILED: 65
-YOUTUBE_VIDEO_DOWNLOAD_FAILED: 11
-YOUTUBE_VIDEO_HTTP: 3
+YOUTUBE_DIRECT_VIDEO_URL_NOT_FOUND: 168
+YOUTUBE_ENDPOINT_FAILED: 56
+YOUTUBE_VIDEO_DOWNLOAD_FAILED: 7
+YOUTUBE_VIDEO_HTTP: 1
 
 FINAL RESULTS
 -------------
-Final working VLESS links: 590
-Total failed VLESS links: 484
+Final working VLESS links: 559
+Total failed VLESS links: 515
 
 Validation method: TCP + Sing-Box HTTPS
 Status: SUCCESS

@@ -1,6 +1,6 @@
 #profile-title: trojan_hysteria
 #profile-update-interval: 1
-# Last update: 2026-11-30 20:15:49 UTC
+# Last update: 2026-11-30 20:35:52 UTC
 
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=103.88.243.142#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
