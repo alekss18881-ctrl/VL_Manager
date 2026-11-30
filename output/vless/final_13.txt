@@ -1,0 +1,14 @@
+#profile-title: final_13
+#profile-update-interval: 1
+# Last update: 2026-11-30 20:15:49 UTC
+
+vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY&sid=19253fae84102271&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#SwitzerlandGenevaBL
+vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@2.26.89.19:443?encryption=none&security=reality&sni=assets-ms-38.ecom-ai-solutions.com&fp=edge&pbk=nW0lYcH6WQFuN_CAOP4LKdZvIdxbuPWMLKxq-18KQBA&sid=7ad73ab960ab7556&flow=xtls-rprx-vision&type=tcp#FinlandHelsinkiBL
+vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@app-ms-38.ecom-ai-solutions.com:443?encryption=none&security=reality&sni=assets-ms-38.ecom-ai-solutions.com&fp=safari&pbk=nW0lYcH6WQFuN_CAOP4LKdZvIdxbuPWMLKxq-18KQBA&sid=7ad73ab960ab7556&flow=xtls-rprx-vision&type=tcp#FinlandCIDR
+vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?encryption=none&security=reality&sni=tradingview.com&fp=chrome&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&sid=8f3c6e2a1b5d4f09&flow=xtls-rprx-vision&type=tcp#GermanyFrankfurtamMainBL
+vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de01.dynv6.net:443?encryption=none&security=reality&sni=tradingview.com&fp=chrome&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&sid=8f3c6e2a1b5d4f09&flow=xtls-rprx-vision&type=tcp#UnitedStatesOremBL
+vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de01.dynv6.net:443?encryption=none&security=reality&sni=tradingview.com&fp=firefox&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&sid=8f3c6e2a1b5d4f09&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#UnitedStatesOremBL
+vless://8f704ed6-9a1a-4d04-94dd-1bff501716de@85.90.197.220:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4&sid=94acb54627612d43&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#GreeceThessalonikiBL
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson2.schoolpizorbz.xyz:443?encryption=none&security=reality&sni=lesson2.schoolpizorbz.xyz&fp=firefox&pbk=S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo&sid=fd417540c0fab072&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#UnitedStatesOremBL
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson7.schoolpizorbz.xyz:443?encryption=none&security=reality&sni=lesson7.schoolpizorbz.xyz&fp=firefox&pbk=GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE&sid=2e3656d5425ca623&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#UnitedStatesOremBL
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson3.schoolpizorbz.xyz:443?encryption=none&security=reality&sni=lesson3.schoolpizorbz.xyz&fp=firefox&pbk=U67AbvM_nYpujvh-oLUAr1uBWOCiAMc_gQ6kcI7Lw1M&sid=fda0df7561508080&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#UnitedStatesOremBL

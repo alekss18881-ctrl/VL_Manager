@@ -1,58 +1,59 @@
 VL_Manager - UPDATE INFORMATION
 ================================
 
-Last successful update: 2026-11-30 19:53:43 UTC
-Last server check: 2026-11-30 19:53:43 UTC
+Last successful update: 2026-11-30 20:15:49 UTC
+Last server check: 2026-11-30 20:15:49 UTC
 
 SOURCES
 -------
-Sources configured: 3
-Sources downloaded: 3
+Sources configured: 2
+Sources downloaded: 2
 Sources failed: 0
 
 VLESS STATISTICS
 ----------------
-VLESS links collected: 321
-VLESS links normalized: 314
-Unique VLESS links: 256
-Other protocol links: 0
+VLESS links collected: 1821
+VLESS links normalized: 1621
+Unique VLESS links: 1074
+Other protocol links: 6
 
 TCP CHECK
 ---------
-TCP reachable: 232
-TCP failed: 24
+TCP reachable: 1010
+TCP failed: 64
 
 SING-BOX HTTPS CHECK
 --------------------
 Sing-Box validation: Enabled
-Sing-Box HTTPS working: 34
-Sing-Box HTTPS failed: 198
+Sing-Box HTTPS working: 590
+Sing-Box HTTPS failed: 420
 
 ENDPOINT COMPARISON
 -------------------
-gstatic passed (2xx): 34
-Cloudflare returned HTTP 204: 25
-Both endpoints passed: 25
-Only gstatic passed: 9
-Only Cloudflare passed: 0
-Neither endpoint passed: 198
+gstatic passed (2xx): 625
+Cloudflare returned HTTP 204: 632
+Both endpoints passed: 590
+Only gstatic passed: 35
+Only Cloudflare passed: 42
+Neither endpoint passed: 343
 
 YOUTUBE CHECK
 -------------
-YouTube checks performed: 34
-YouTube working: 20
-YouTube failed: 14
+YouTube checks performed: 590
+YouTube working: 342
+YouTube failed: 248
 
 YOUTUBE FAILURE REASONS
 -----------------------
-YOUTUBE_DIRECT_VIDEO_URL_NOT_FOUND: 7
-YOUTUBE_ENDPOINT_FAILED: 4
-YOUTUBE_VIDEO_DOWNLOAD_FAILED: 3
+YOUTUBE_DIRECT_VIDEO_URL_NOT_FOUND: 169
+YOUTUBE_ENDPOINT_FAILED: 65
+YOUTUBE_VIDEO_DOWNLOAD_FAILED: 11
+YOUTUBE_VIDEO_HTTP: 3
 
 FINAL RESULTS
 -------------
-Final working VLESS links: 34
-Total failed VLESS links: 222
+Final working VLESS links: 590
+Total failed VLESS links: 484
 
 Validation method: TCP + Sing-Box HTTPS
 Status: SUCCESS
