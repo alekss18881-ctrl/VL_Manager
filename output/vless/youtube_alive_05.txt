@@ -1,0 +1,8 @@
+#profile-title: youtube_alive_05
+#profile-update-interval: 1
+# Last update (UTC): 2026-11-30 16:10:18 UTC
+# Last update (Moscow): 2026-11-30 19:10:18 MSK
+
+vless://dc2259c4-388e-4285-ba18-df619b6672b6@82.118.16.187:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=random&pbk=R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU&sid=cd6065902eea7a02&flow=xtls-rprx-vision&type=tcp#ItalyMilanBL
+vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?encryption=none&security=tls&sni=packs.plumstatic.com&fp=edge&type=ws&path=%2Fws#BulgariaSofiaBL
+vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@2.26.89.19:443?encryption=none&security=reality&sni=assets-ms-38.ecom-ai-solutions.com&fp=firefox&pbk=nW0lYcH6WQFuN_CAOP4LKdZvIdxbuPWMLKxq-18KQBA&sid=7ad73ab960ab7556&flow=xtls-rprx-vision&type=tcp#FinlandHelsinkiBL

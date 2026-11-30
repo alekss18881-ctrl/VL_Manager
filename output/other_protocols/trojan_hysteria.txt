@@ -1,10 +1,14 @@
 #profile-title: trojan_hysteria
 #profile-update-interval: 1
-# Last update (UTC): 2026-11-30 14:26:28 UTC
-# Last update (Moscow): 2026-11-30 17:26:28 MSK
+# Last update (UTC): 2026-11-30 16:10:18 UTC
+# Last update (Moscow): 2026-11-30 19:10:18 MSK
 
-hysteria2://dd1a7540-e0b7-43b1-bf33-64650bcf19df@189.74.106.176:54183?sni=outh.yandex-cloud.org#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D
-trojan://G7YD13HhpbAdrL89PMAMXJK50u_314s-@185.147.27.132:443?security=tls&sni=w95.way-net.ru&type=ws&path=%2Ftrws&fp=edge#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%20%7C%20%5B%2ACIDR%5D
-trojan://G7YD13HhpbAdrL89PMAMXJK50u_314s-@185.147.27.132:443?security=tls&sni=w95.way-net.ru&type=ws&path=%2Ftrws&fp=firefox#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%20%7C%20%5B%2ACIDR%5D
-trojan://oek2a4E9bAqSgomASXFryor2TREFgVt3@185.86.147.171:2223?security=tls&sni=vkc9.secured-by-tenzo.sbs&alpn=http%2F1.1&fp=edge#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%5B%2ACIDR%5D%20VK
-trojan://oek2a4E9bAqSgomASXFryor2TREFgVt3@185.86.147.171:2223?security=tls&sni=vkc9.secured-by-tenzo.sbs&alpn=http%2F1.1&fp=safari#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%7C%20%5B%2ACIDR%5D%20VK
+hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=103.88.243.142#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124.21freedom.net#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+hysteria2://6260affa-b5c5-4bf5-9968-a172032ffd5d@84.54.44.219:9447?security=tls&alpn=h3&insecure=0&sni=hy-chi.velo-vpn.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
+hysteria2://6260affa-b5c5-4bf5-9968-a172032ffd5d@84.54.44.219:9447?sni=hy-chi.velo-vpn.org&security=tls#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
+trojan://G7YD13HhpbAdrL89PMAMXJK50u_314s-@170.168.5.149:8228?security=tls&sni=msl-fl-100.marshonet.store&alpn=h2&fp=edge&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
+trojan://gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB@170.168.5.149:8228?security=tls&sni=msl-fl-100.marshonet.store&alpn=h2&fp=edge&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc&mode=gun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
+trojan://gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB@170.168.5.149:8228?security=tls&sni=msl-fl-100.marshonet.store&fp=edge&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
+trojan://gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB@msl-fl-100.marshonet.store:8228?type=grpc&headerType=none&security=tls&encryption=none&sni=msl-fl-100.marshonet.store&fp=edge&alpn=h2&serviceName=trgrpc&mode=gun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
