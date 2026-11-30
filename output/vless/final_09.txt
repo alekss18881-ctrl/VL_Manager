@@ -1,3 +1,7 @@
+#profile-title: final_09
+#profile-update-interval: 1
+# Last update: 2026-11-29 23:32:43 UTC
+
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@bookend.filnex.baby:443?encryption=none&security=tls&sni=ferncrest.gerqix.online&fp=ios&alpn=http/1.1&type=ws&path=/api/de1/stream#GermanyCIDR
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@bookend.filnex.baby:443?encryption=none&security=tls&sni=ferncrest.gerqix.online&fp=edge&alpn=http/1.1&type=ws&path=/api/de1/stream#GermanyCIDR
 vless://749b1c56-e658-4bf5-94bd-5c3286a4aed1@bookend.filnex.baby:443?encryption=none&security=tls&sni=ferncrest.gerqix.online&fp=edge&alpn=http/1.1&type=ws&path=/api/de1/stream&host=bookend.filnex.baby#GermanyCIDR
