@@ -60,29 +60,65 @@ jobs:
             local package="$1"
             local destination="$2"
             local archive
+            local listing
 
             mkdir -p "$destination"
             echo "Inspecting package: $package"
             file "$package"
 
-            # OpenWrt package containers may be ar or tar; support both.
+            # Standard IPKs are ar containers with a compressed data.tar member.
             if ar t "$package" >/dev/null 2>&1; then
-              archive=$(ar t "$package" | grep '^data.tar' | head -n 1 || true)
+              archive=$(ar t "$package" | grep '^data\\.tar' | head -n 1 || true)
               if [ -z "$archive" ]; then
                 echo "No data.tar member in ar package: $package"
                 ar t "$package"
-                exit 1
+                return 1
               fi
-              ar p "$package" "$archive" | tar -xf - -C "$destination"
-            else
-              archive=$(tar -tf "$package" | grep 'data.tar' | head -n 1 || true)
-              if [ -z "$archive" ]; then
-                echo "No data.tar member in tar package: $package"
-                tar -tf "$package" || true
-                exit 1
-              fi
-              tar -xOf "$package" "$archive" | tar -xf - -C "$destination"
+              case "$archive" in
+                *.gz)  ar p "$package" "$archive" | tar -xzf - -C "$destination" ;;
+                *.xz)  ar p "$package" "$archive" | tar -xJf - -C "$destination" ;;
+                *.zst) ar p "$package" "$archive" | tar --zstd -xf - -C "$destination" ;;
+                *.bz2) ar p "$package" "$archive" | tar -xjf - -C "$destination" ;;
+                *)     ar p "$package" "$archive" | tar -xf - -C "$destination" ;;
+              esac
+              return
             fi
+
+            # Some OpenWrt mirrors serve the outer IPK as a gzip-compressed
+            # tar stream rather than an ar archive. Detect and unpack it.
+            if gzip -t "$package" >/dev/null 2>&1; then
+              listing=$(tar -tzf "$package")
+              archive=$(printf '%s\\n' "$listing" | grep 'data\\.tar' | head -n 1 || true)
+              if [ -n "$archive" ]; then
+                case "$archive" in
+                  *.gz)  tar -xOzf "$package" "$archive" | tar -xzf - -C "$destination" ;;
+                  *.xz)  tar -xOzf "$package" "$archive" | tar -xJf - -C "$destination" ;;
+                  *.zst) tar -xOzf "$package" "$archive" | tar --zstd -xf - -C "$destination" ;;
+                  *.bz2) tar -xOzf "$package" "$archive" | tar -xjf - -C "$destination" ;;
+                  *)     tar -xOzf "$package" "$archive" | tar -xf - -C "$destination" ;;
+                esac
+              else
+                # A gzip-compressed tar may itself contain the filesystem.
+                tar -xzf "$package" -C "$destination"
+              fi
+              return
+            fi
+
+            # Also accept an uncompressed tar container.
+            if tar -tf "$package" >/dev/null 2>&1; then
+              listing=$(tar -tf "$package")
+              archive=$(printf '%s\\n' "$listing" | grep 'data\\.tar' | head -n 1 || true)
+              if [ -n "$archive" ]; then
+                tar -xOf "$package" "$archive" | tar -xf - -C "$destination"
+              else
+                tar -xf "$package" -C "$destination"
+              fi
+              return
+            fi
+
+            echo "Unsupported IPK container: $package"
+            file "$package"
+            exit 1
           }
 
           extract_ipk "$DOWNLOADS/libc.ipk" "$ROOTFS"
