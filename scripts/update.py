@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import concurrent.futures
+import json
 import re
 import shutil
 import socket
@@ -10,6 +11,7 @@ import time
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 from urllib.parse import unquote, urlsplit
 import urllib.request
 
@@ -309,12 +311,13 @@ def write_lines(path, lines):
         for line in lines:
             file.write(line + "\n")
 
-def write_subscription(path, lines, update_time):
+def write_subscription(path, lines, update_time, update_time_moscow):
     """Write a subscription whose displayed title matches its filename."""
     metadata = [
         f"#profile-title: {path.stem}",
         "#profile-update-interval: 1",
-        f"# Last update: {update_time}",
+        f"# Last update (UTC): {update_time}",
+        f"# Last update (Moscow): {update_time_moscow}",
         "",
     ]
     write_lines(path, metadata + lines)
@@ -322,6 +325,7 @@ def write_subscription(path, lines, update_time):
 
 def build_info(
     update_time,
+    update_time_moscow,
     sources_total,
     sources_downloaded,
     source_errors,
@@ -357,8 +361,10 @@ def build_info(
         "VL_Manager - UPDATE INFORMATION",
         "================================",
         "",
-        f"Last successful update: {update_time}",
-        f"Last server check: {update_time}",
+        f"Last successful update (UTC): {update_time}",
+        f"Last successful update (Moscow): {update_time_moscow}",
+        f"Last server check (UTC): {update_time}",
+        f"Last server check (Moscow): {update_time_moscow}",
         "",
         "SOURCES",
         "-------",
@@ -441,6 +447,8 @@ def build_output(
     max_links,
     info_text,
     update_time,
+    update_time_moscow,
+    metadata,
 ):
     vless_dir = stage_dir / "vless"
     other_dir = stage_dir / "other_protocols"
@@ -448,9 +456,9 @@ def build_output(
     vless_dir.mkdir(parents=True, exist_ok=True)
     other_dir.mkdir(parents=True, exist_ok=True)
 
-    write_subscription(vless_dir / "all.txt", alive, update_time)
-    write_subscription(vless_dir / "alive.txt", alive, update_time)
-    write_subscription(vless_dir / "failed.txt", failed, update_time)
+    write_subscription(vless_dir / "all.txt", alive, update_time, update_time_moscow)
+    write_subscription(vless_dir / "alive.txt", alive, update_time, update_time_moscow)
+    write_subscription(vless_dir / "failed.txt", failed, update_time, update_time_moscow)
 
     # First regular VLESS file contains 30 links; following files contain max_links (50).
     first_file_links = min(30, max_links)
@@ -458,6 +466,7 @@ def build_output(
         vless_dir / "final_01.txt",
         alive[:first_file_links],
         update_time,
+        update_time_moscow,
     )
 
     for index in range(first_file_links, len(alive), max_links):
@@ -471,6 +480,7 @@ def build_output(
         vless_dir / "youtube_alive_01.txt",
         youtube_alive[:first_file_links],
         update_time,
+        update_time_moscow,
     )
 
     for index in range(first_file_links, len(youtube_alive), max_links):
@@ -483,10 +493,17 @@ def build_output(
         other_dir / "trojan_hysteria.txt",
         other_links,
         update_time,
+        update_time_moscow,
     )
 
     info_path = stage_dir / "INFO.txt"
     info_path.write_text(info_text, encoding="utf-8")
+
+    metadata_path = stage_dir / "metadata.json"
+    metadata_path.write_text(
+        json.dumps(metadata, ensure_ascii=False, indent=2) + "\\n",
+        encoding="utf-8",
+    )
 
 
 def publish_output(stage_dir):
@@ -729,12 +746,15 @@ def main():
             "Previous output files will be preserved."
         )
 
-    update_time = datetime.now(timezone.utc).strftime(
-        "%Y-%m-%d %H:%M:%S UTC"
-    )
+    update_datetime = datetime.now(timezone.utc)
+    update_time = update_datetime.strftime("%Y-%m-%d %H:%M:%S UTC")
+    update_time_moscow = update_datetime.astimezone(
+        ZoneInfo("Europe/Moscow")
+    ).strftime("%Y-%m-%d %H:%M:%S MSK")
 
     info_text = build_info(
         update_time=update_time,
+        update_time_moscow=update_time_moscow,
         sources_total=len(sources),
         sources_downloaded=sources_downloaded,
         source_errors=source_errors,
@@ -755,6 +775,37 @@ def main():
         failed_count=len(failed),
     )
 
+    update_status = "SUCCESS - PARTIAL SOURCES" if source_errors else "SUCCESS"
+    metadata = {
+        "project": "VL_Manager",
+        "status": update_status,
+        "updated_at_utc": update_datetime.isoformat(timespec="seconds"),
+        "updated_at_moscow": update_datetime.astimezone(
+            ZoneInfo("Europe/Moscow")
+        ).isoformat(timespec="seconds"),
+        "timezone": "Europe/Moscow",
+        "timezone_label": "MSK",
+        "sources": {
+            "configured": len(sources),
+            "downloaded": sources_downloaded,
+            "failed": len(source_errors),
+        },
+        "vless": {
+            "collected": len(raw_vless),
+            "normalized": len(normalized),
+            "unique": len(unique),
+            "tcp_reachable": len(tcp_alive),
+            "tcp_failed": len(tcp_failed),
+            "singbox_https_working": singbox_alive_count,
+            "singbox_https_failed": singbox_failed_count,
+            "youtube_checked": youtube_checked_count,
+            "youtube_working": youtube_alive_count,
+            "youtube_failed": youtube_failed_count,
+            "final_working": len(alive),
+            "final_failed": len(failed),
+        },
+    }
+
     OUTPUT_DIR.parent.mkdir(parents=True, exist_ok=True)
 
     stage_dir = Path(
@@ -774,6 +825,8 @@ def main():
             max_links,
             info_text,
             update_time,
+            update_time_moscow,
+            metadata,
         )
 
         publish_output(stage_dir)
