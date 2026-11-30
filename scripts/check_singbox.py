@@ -7,7 +7,7 @@ import subprocess
 import tempfile
 import time
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import unquote, urlsplit
 
 
 YOUTUBE_TEST_VIDEO = "aqz-KE-bpKQ"
@@ -17,6 +17,22 @@ YOUTUBE_WATCH_URL = (
 )
 
 
+def parse_uri_query(query_string):
+    """Parse URI query values while preserving literal '+' characters."""
+    query = {}
+
+    for item in query_string.split("&"):
+        if not item:
+            continue
+
+        key, separator, value = item.partition("=")
+        key = unquote(key)
+        value = unquote(value if separator else "")
+        query.setdefault(key, []).append(value)
+
+    return query
+
+
 def first(query, key, default=""):
     values = query.get(key, [])
     return values[0] if values else default
@@ -24,7 +40,7 @@ def first(query, key, default=""):
 
 def make_config(link, socks_port):
     parsed = urlsplit(link)
-    query = parse_qs(parsed.query, keep_blank_values=True)
+    query = parse_uri_query(parsed.query)
 
     host = parsed.hostname
     port = parsed.port or 443
