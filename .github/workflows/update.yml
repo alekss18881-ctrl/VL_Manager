@@ -62,13 +62,159 @@ jobs:
             local archive
 
             mkdir -p "$destination"
-            archive=$(ar t "$package" | grep '^data.tar' | head -n 1)
+
+            # OpenWrt 24.10 .ipk files use an outer tar archive, not Debian ar.
+            archive=$(tar -tf "$package" | grep -E '(^|/)data\.tar(\.(gz|xz|zst))?
+
+          extract_ipk "$DOWNLOADS/libc.ipk" "$ROOTFS"
+          extract_ipk "$DOWNLOADS/libgcc1.ipk" "$ROOTFS"
+          extract_ipk "$DOWNLOADS/sing-box-tiny.ipk" "$ROOTFS"
+
+          SINGBOX_BIN="$ROOTFS/usr/bin/sing-box"
+          if [ ! -x "$SINGBOX_BIN" ]; then
+            echo "Sing-Box binary not found at $SINGBOX_BIN"
+            find "$ROOTFS" -type f -name '*sing*box*' -print
+            exit 1
+          fi
+
+          echo "===== ELF HEADER ====="
+          readelf -h "$SINGBOX_BIN"
+
+          echo "===== QEMU VERSION TEST ====="
+          qemu-mipsel -L "$ROOTFS" "$SINGBOX_BIN" version
+
+          echo "===== QEMU CONFIG VALIDATION ====="
+          cat > "$RUNNER_TEMP/sing-box-test.json" <<'JSON'
+          {
+            "log": {"level": "error"},
+            "inbounds": [],
+            "outbounds": [{"type": "direct", "tag": "direct"}]
+          }
+          JSON
+
+          qemu-mipsel -L "$ROOTFS" "$SINGBOX_BIN" check -c "$RUNNER_TEMP/sing-box-test.json"
+
+          # Keep the existing Python checker interface unchanged.
+          sudo tee /usr/local/bin/sing-box >/dev/null <<EOF
+          #!/bin/sh
+          exec qemu-mipsel -L "$ROOTFS" "$SINGBOX_BIN" "\$@"
+          EOF
+          sudo chmod 755 /usr/local/bin/sing-box
+
+          sing-box version
+
+      - name: Run VL_Manager
+        run: python scripts/update.py
+
+      - name: Validate published YouTube VLESS keys with MIPS Sing-Box
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          python - <<'PY'
+          import json
+          import subprocess
+          import sys
+          import tempfile
+          from pathlib import Path
+
+          sys.path.insert(0, "scripts")
+          from check_singbox import make_config
+
+          source = Path("output/vless/youtube_alive_01.txt")
+          if not source.is_file():
+              raise SystemExit(f"Published subscription not found: {source}")
+
+          links = [
+              line.strip()
+              for line in source.read_text(encoding="utf-8").splitlines()
+              if line.strip() and not line.lstrip().startswith("#")
+          ]
+          if not links:
+              raise SystemExit("Published YouTube subscription contains no VLESS links")
+
+          target_uuid = "5b716e51-489e-4e97-b5c8-dd10803eff93"
+          target_found = False
+
+          with tempfile.TemporaryDirectory(prefix="vl-published-check-") as temp:
+              temp = Path(temp)
+              for index, link in enumerate(links, 1):
+                  config = make_config(link, 10990 + index)
+                  outbound = config["outbounds"][0]
+
+                  if outbound.get("uuid") == target_uuid:
+                      target_found = True
+                      expected_path = "Telegram+channel+:+@pandavpntc"
+                      expected_host = "snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.Dev"
+                      assert outbound["transport"]["path"] == expected_path, (
+                          "Regression: WebSocket path was altered: "
+                          + repr(outbound["transport"]["path"])
+                      )
+                      assert outbound["tls"]["server_name"] == expected_host
+                      assert outbound["transport"]["headers"]["Host"] == expected_host
+
+                  config_path = temp / f"config-{index:02d}.json"
+                  config_path.write_text(
+                      json.dumps(config, ensure_ascii=False),
+                      encoding="utf-8",
+                  )
+                  result = subprocess.run(
+                      ["sing-box", "check", "-c", str(config_path)],
+                      capture_output=True,
+                      text=True,
+                  )
+                  if result.returncode:
+                      raise SystemExit(
+                          f"Sing-Box rejected published key #{index}: "
+                          f"{result.stderr.strip() or result.stdout.strip()}"
+                      )
+                  print(f"Sing-Box config OK: {index}/{len(links)}")
+
+          if not target_found:
+              raise SystemExit(
+                  f"Regression key {target_uuid} is missing from {source}"
+              )
+
+          print(
+              "Regression key OK: decoded WebSocket path, SNI and Host "
+              "match the manual converter."
+          )
+          PY
+
+      - name: Save output files as artifact
+        uses: actions/upload-artifact@v6
+        with:
+          name: VL_Manager-results
+          path: output/
+          retention-days: 7
+
+      - name: Publish output files to repository
+        shell: bash
+        run: |
+          date +%s > state/last_successful_update.txt
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add state/last_successful_update.txt output/
+
+          if git diff --cached --quiet; then
+            echo "No changes to publish."
+          else
+            git commit -m "Update VLESS subscription files"
+            git push
+          fi
+ | head -n 1)
             if [ -z "$archive" ]; then
-              echo "No data archive found in $package"
+              echo "No data.tar archive found in $package"
+              echo "Package file type:"
+              file "$package"
+              echo "Package members:"
+              tar -tf "$package" || true
               exit 1
             fi
 
-            ar p "$package" "$archive" | tar -xf - -C "$destination"
+            tar -xOf "$package" "$archive" | tar -xf - -C "$destination"
           }
 
           extract_ipk "$DOWNLOADS/libc.ipk" "$ROOTFS"
