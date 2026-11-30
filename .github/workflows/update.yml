@@ -162,39 +162,77 @@ jobs:
           sys.path.insert(0, "scripts")
           from check_singbox import make_config
 
-          source = Path("output/vless/youtube_alive_01.txt")
-          if not source.is_file():
-              raise SystemExit(f"Published subscription not found: {source}")
-
-          links = [
-              line.strip()
-              for line in source.read_text(encoding="utf-8").splitlines()
-              if line.strip() and not line.lstrip().startswith("#")
-          ]
-          if not links:
-              raise SystemExit("Published YouTube subscription contains no VLESS links")
+          from normalize import normalize_link
 
           target_uuid = "5b716e51-489e-4e97-b5c8-dd10803eff93"
-          target_found = False
+          target_sni = (
+              "snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss."
+              "n0xp4ed8mc.workers.Dev"
+          )
+          target_input = (
+              "vless://5b716e51-489e-4e97-b5c8-dd10803eff93@188.114.96.3:443"
+              "?encryption=none&security=tls&sni=" + target_sni
+              + "&fp=chrome&type=ws"
+              "&path=Telegram%2Bchannel%2B:%2B%40pandavpntc"
+              "&host=" + target_sni + "#na-"
+          )
+          expected_normalized = (
+              "vless://5b716e51-489e-4e97-b5c8-dd10803eff93@188.114.96.3:443"
+              "?encryption=none&security=tls&sni=" + target_sni
+              + "&fp=chrome&type=ws"
+              "&path=Telegram%2Bchannel%2B:%2B%40pandavpntc"
+              "&host=" + target_sni + "#na-"
+          )
+
+          normalized = normalize_link(target_input)
+          if normalized != expected_normalized:
+              raise SystemExit(
+                  "Normalizer regression: target VLESS link differs from "
+                  "expected canonical form.\\n"
+                  f"Expected: {expected_normalized}\\n"
+                  f"Actual:   {normalized}"
+              )
+
+          target_config = make_config(normalized, 10990)
+          target_outbound = target_config["outbounds"][0]
+          expected_path = "Telegram+channel+:+@pandavpntc"
+          assert target_outbound["uuid"] == target_uuid
+          assert target_outbound["server"] == "188.114.96.3"
+          assert target_outbound["server_port"] == 443
+          assert target_outbound["tls"]["server_name"] == target_sni
+          assert target_outbound["transport"]["path"] == expected_path, (
+              "Regression: WebSocket path was altered: "
+              + repr(target_outbound["transport"]["path"])
+          )
+          assert target_outbound["transport"]["headers"]["Host"] == target_sni
+
+          print(
+              "Normalizer regression OK: target VLESS URI is canonical; "
+              "WebSocket '+' characters, SNI and Host are preserved."
+          )
+
+          # Validate every published YouTube shard. The target fixture above
+          # is intentionally independent of YouTube reachability and sorting.
+          sources = sorted(Path("output/vless").glob("youtube_alive_*.txt"))
+          if not sources:
+              raise SystemExit("No published youtube_alive_*.txt subscriptions found")
+
+          links = []
+          for source in sources:
+              links.extend(
+                  line.strip()
+                  for line in source.read_text(encoding="utf-8").splitlines()
+                  if line.strip() and not line.lstrip().startswith("#")
+              )
+
+          if not links:
+              raise SystemExit("Published YouTube subscriptions contain no VLESS links")
 
           with tempfile.TemporaryDirectory(prefix="vl-published-check-") as temp:
               temp = Path(temp)
               for index, link in enumerate(links, 1):
                   config = make_config(link, 10990 + index)
-                  outbound = config["outbounds"][0]
-
-                  if outbound.get("uuid") == target_uuid:
-                      target_found = True
-                      expected_path = "Telegram+channel+:+@pandavpntc"
-                      expected_host = "snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.Dev"
-                      assert outbound["transport"]["path"] == expected_path, (
-                          "Regression: WebSocket path was altered: "
-                          + repr(outbound["transport"]["path"])
-                      )
-                      assert outbound["tls"]["server_name"] == expected_host
-                      assert outbound["transport"]["headers"]["Host"] == expected_host
-
-                  config_path = temp / f"config-{index:02d}.json"
+                  config_path = temp / f"config-{index:03d}.json"
                   config_path.write_text(
                       json.dumps(config, ensure_ascii=False),
                       encoding="utf-8",
@@ -211,14 +249,9 @@ jobs:
                       )
                   print(f"Sing-Box config OK: {index}/{len(links)}")
 
-          if not target_found:
-              raise SystemExit(
-                  f"Regression key {target_uuid} is missing from {source}"
-              )
-
           print(
-              "Regression key OK: decoded WebSocket path, SNI and Host "
-              "match the manual converter."
+              f"Published Sing-Box regression OK: {len(links)} keys "
+              f"across {len(sources)} YouTube subscription file(s)."
           )
           PY
 
