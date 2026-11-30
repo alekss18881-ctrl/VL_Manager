@@ -2,6 +2,8 @@ name: VL_Manager automatic update
 
 # Automatic schedule disabled. Manual runs remain available.
 on:
+  schedule:
+    - cron: '40 * * * *'
   workflow_dispatch:
 
 permissions:
