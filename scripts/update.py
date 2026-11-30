@@ -473,7 +473,7 @@ def build_output(
         part_number = 2 + (index - first_file_links) // max_links
         part = alive[index:index + max_links]
         filename = f"final_{part_number:02d}.txt"
-        write_subscription(vless_dir / filename, part, update_time)
+        write_subscription(vless_dir / filename, part, update_time, update_time_moscow)
 
     # YouTube-capable VLESS files follow the same 30-then-50 layout.
     write_subscription(
@@ -501,7 +501,7 @@ def build_output(
 
     metadata_path = stage_dir / "metadata.json"
     metadata_path.write_text(
-        json.dumps(metadata, ensure_ascii=False, indent=2) + "\\n",
+        json.dumps(metadata, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
 
