@@ -1,55 +1,31 @@
 #profile-title: youtube_alive_04
 #profile-update-interval: 1
-# Last update (UTC): 2026-11-30 18:00:48 UTC
-# Last update (Moscow): 2026-11-30 21:00:48 MSK
+# Last update (UTC): 2026-11-30 18:12:06 UTC
+# Last update (Moscow): 2026-11-30 21:12:06 MSK
 
-vless://3710fcb0-c186-48dc-a75f-08b39a50579a@45.80.69.225:443?encryption=none&security=tls&sni=v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com&fp=firefox&type=grpc&serviceName=v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com#TheNetherlandsCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?encryption=none&security=tls&sni=xsru2.freeddns.org&fp=firefox&type=ws&path=%2Fwsru&host=xsru2.freeddns.org#RussiaCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?encryption=none&security=tls&sni=xsru1.ddnsfree.com&fp=firefox&type=grpc&serviceName=grpc-ru#RussiaCIDR
-vless://e5a80650-1c87-42c8-b10b-688475d05b84@201.34.129.176:443?encryption=none&security=tls&sni=v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com&fp=chrome&type=grpc&serviceName=v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com#Anycast-IPCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?encryption=none&security=tls&sni=xsru1.ddnsfree.com&fp=ios&type=ws&path=%2Fwsru&host=xsru1.ddnsfree.com#RussiaCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?encryption=none&security=tls&sni=xsru2.freeddns.org&fp=chrome&allowInsecure=0&type=ws&path=%2Fwsru&host=xsru2.freeddns.org#RussiaCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?encryption=none&security=tls&sni=xsru1.ddnsfree.com&fp=safari&type=grpc&serviceName=grpc-ru#RussiaCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?encryption=none&security=tls&sni=xsru2.freeddns.org&fp=ios&type=ws&path=%2Fwsru&host=xsru2.freeddns.org#RussiaCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?encryption=none&security=tls&sni=xssite.webredirect.org&fp=chrome&type=grpc&serviceName=grpc-ru#RussiaCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@147.45.175.81:443?encryption=none&security=tls&sni=xsru1.ddnsfree.com&fp=random&type=ws&path=%2Fwsru&host=xsru1.ddnsfree.com#RussiaCIDR
-vless://e5a80650-1c87-42c8-b10b-688475d05b84@201.34.129.176:443?encryption=none&security=tls&sni=v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com&fp=firefox&alpn=h2&type=grpc&serviceName=v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com#Anycast-IPCIDR
-vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@185.244.163.140:443?encryption=none&security=reality&sni=assets-ss-95.deep-aispb-analytics.com&fp=edge&pbk=eeycGAotJ5KLZyv7lvWCl9iUcb1-nP51LieIRPRqs0Y&sid=d04a832fdfb2bc11&flow=xtls-rprx-vision&type=tcp#RussiaCIDR
-vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@app-ss-95.deep-aispb-analytics.com:443?encryption=none&security=reality&sni=assets-ss-95.deep-aispb-analytics.com&fp=safari&pbk=eeycGAotJ5KLZyv7lvWCl9iUcb1-nP51LieIRPRqs0Y&sid=d04a832fdfb2bc11&flow=xtls-rprx-vision&type=tcp#RussiaCIDR
-vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@app-ss-95.deep-aispb-analytics.com:443?encryption=none&security=reality&sni=assets-ss-95.deep-aispb-analytics.com&fp=ios&pbk=eeycGAotJ5KLZyv7lvWCl9iUcb1-nP51LieIRPRqs0Y&sid=d04a832fdfb2bc11&flow=xtls-rprx-vision&type=tcp#RussiaCIDR
-vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@app-ss-95.deep-aispb-analytics.com:443?encryption=none&security=reality&sni=assets-ss-95.deep-aispb-analytics.com&fp=edge&pbk=eeycGAotJ5KLZyv7lvWCl9iUcb1-nP51LieIRPRqs0Y&sid=d04a832fdfb2bc11&flow=xtls-rprx-vision&type=tcp#RussiaCIDR
-vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@app-ss-95.deep-aispb-analytics.com:443?encryption=none&security=reality&sni=assets-ss-95.deep-aispb-analytics.com&fp=firefox&pbk=eeycGAotJ5KLZyv7lvWCl9iUcb1-nP51LieIRPRqs0Y&sid=d04a832fdfb2bc11&flow=xtls-rprx-vision&type=tcp#RussiaCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?encryption=none&security=tls&sni=xssite.webredirect.org&fp=safari&type=grpc&serviceName=grpc-ru#RussiaCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?encryption=none&security=tls&sni=xssite.webredirect.org&fp=random&type=grpc&serviceName=grpc-ru#RussiaCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?encryption=none&security=tls&sni=xssite.webredirect.org&fp=chrome&type=grpc&serviceName=grpc-ru#RussiaCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?encryption=none&security=tls&sni=xssite.webredirect.org&fp=ios&type=grpc&serviceName=grpc-ru#RussiaCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?encryption=none&security=tls&sni=xssite.webredirect.org&fp=firefox&type=grpc&serviceName=grpc-ru#RussiaCIDR
-vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?encryption=none&security=tls&sni=packs.plumstatic.com&fp=chrome&type=ws&path=%2Fws#BulgariaCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?encryption=none&security=tls&sni=xssite.webredirect.org&fp=edge&type=grpc&serviceName=grpc-ru#RussiaCIDR
-vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@178.212.35.198:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=random&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&sid=6bdc8320&type=tcp#FranceMarseilleBL
-vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@178.212.35.198:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&sid=6bdc8320&packetEncoding=xudp&type=tcp#FranceMarseilleBL
-vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?encryption=none&security=tls&sni=packs.plumstatic.com&fp=ios&type=ws&path=%2Fws#BulgariaSofiaBL
-vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?encryption=none&security=tls&sni=packs.plumstatic.com&fp=chrome&type=ws&path=%2Fws&host=packs.plumstatic.com#BulgariaCIDR
 vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?encryption=none&security=tls&sni=packs.plumstatic.com&fp=firefox&type=ws&path=%2Fws#BulgariaCIDR
-vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?encryption=none&security=tls&sni=packs.plumstatic.com&fp=android&type=ws&path=%2Fws#BulgariaCIDR
-vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.45.22:8565?encryption=none&security=reality&sni=www.mozilla.org&fp=firefox&pbk=zYInNWfdberQjmXg79-wQj4xy58QA-7d3bglSNq0nE0&sid=82721ffd&type=tcp#BulgariaCIDR
-vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@in.smrtai.top:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&sid=6bdc8320&packetEncoding=xudp&type=tcp#FranceMarseilleBL
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru1.ddnsfree.com:443?encryption=none&security=tls&sni=xsru1.ddnsfree.com&fp=random&type=grpc&serviceName=grpc-ru#RussiaCIDR
-vless://bb836d81-d0c5-4f01-a584-806cdf65e36a@116.213.43.43:11103?encryption=none&security=reality&sni=www.apple.com&fp=firefox&pbk=5NNdXPMTBLP-xeDKFwcG-j6u-c4DhXIfnlHMqMJZ4n4&sid=9564e1a7a1cf8b3a&flow=xtls-rprx-vision&type=tcp#HongKongHongKongBL
-vless://530d31fc-2690-49e4-bfc9-3f991e145008@116.213.43.43:11102?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=oW6HMjniDmBJdjGKwhBAIS2zMS1VvHORubh9vdazqQ0&sid=ed571d022f7bc3bf&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#TaiwanBL
-vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@6583f4t.ge2.h1clayd.shop:443?encryption=none&security=reality&sni=6583f4t.ge2.h1clayd.shop&fp=firefox&pbk=xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM&sid=83c407fc48bbc706&flow=xtls-rprx-vision&type=tcp#GeorgiaTbilisiBL
-vless://2e7bd251-52be-4ffa-b79e-108e1fe07185@116.213.43.43:11106?encryption=none&security=reality&sni=www.apple.com&fp=random&pbk=-13uTSuqk44pCU0x6yvldaskzyRIlO2ihmDvM0FsBns&sid=da12e31124830d42&flow=xtls-rprx-vision&type=tcp#HongKongHongKongBL
-vless://e3f0c894-0f76-4683-a751-6a93da8fd14d@206.206.78.36:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=random&pbk=UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ&sid=133a3f10a1581047&flow=xtls-rprx-vision&type=tcp#SingaporeSingaporeBL
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru1.ddnsfree.com:443?encryption=none&security=tls&sni=xsru1.ddnsfree.com&fp=firefox&type=grpc&serviceName=grpc-ru#RussiaCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru1.ddnsfree.com:443?encryption=none&security=tls&sni=xsru1.ddnsfree.com&fp=ios&type=grpc&serviceName=grpc-ru#RussiaCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru1.ddnsfree.com:443?encryption=none&security=tls&sni=xsru1.ddnsfree.com&fp=edge&type=grpc&serviceName=grpc-ru#RussiaCIDR
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru1.ddnsfree.com:443?encryption=none&security=tls&sni=xsru1.ddnsfree.com&fp=chrome&type=grpc&serviceName=grpc-ru#RussiaCIDR
-vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?encryption=none&security=tls&sni=packs.plumstatic.com&fp=edge&type=ws&path=%2Fws#BulgariaSofiaBL
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@185.67.126.88:443?encryption=none&security=tls&sni=kuruish.org&fp=chrome&allowInsecure=0&type=tcp#IndiaNaviMumbaiRabaleBL
 vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.45.22:8553?encryption=none&security=reality&sni=www.samsung.com&fp=firefox&pbk=puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI&sid=0c519095&type=tcp#ItalyCIDR
-vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?encryption=none&security=tls&sni=packs.plumstatic.com&fp=safari&type=ws&path=%2Fws#BulgariaCIDR
-vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@in.smrtai.top:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&sid=6bdc8320&type=tcp#FranceMarseilleBL
-vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?encryption=none&security=tls&sni=baza221.wba-pn.ru&fp=firefox&alpn=http%2F1.1&type=ws&path=%2F#TheNetherlandsCIDR
+vless://d235ad20-8f30-441e-871e-ee2695e4c430@vl-x2.qz10086.top:37998?encryption=none&security=reality&sni=www.apple.com&fp=firefox&pbk=j7lihAdLvNKWg67WMGQsRSM8WFbaUK5dAi7D2R7iXHM&sid=d5a01375&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#SingaporeSingaporeDowntownCoreBL
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson7.schoolpizorbz.xyz:443?encryption=none&security=reality&sni=lesson7.schoolpizorbz.xyz&fp=firefox&pbk=GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE&sid=2e3656d5425ca623&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#UnitedStatesOremBL
+vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?encryption=none&security=tls&sni=baza221.wba-pn.ru&fp=ios&alpn=http%2F1.1&type=ws&path=%2F#TheNetherlandsCIDR
 vless://62713f49-9138-410b-b249-7a53c843c5d2@baza221.wba-pn.ru:443?encryption=none&security=tls&sni=baza221.wba-pn.ru&fp=safari&alpn=http%2F1.1&type=ws&path=%2F#TheNetherlandsCIDR
-vless://b6e5dc56-836f-48c1-9163-b0b0b43b647d@178.172.227.228:10444?encryption=none&security=reality&sni=ads.x5.ru&fp=chrome&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff&flow=xtls-rprx-vision&type=tcp#BelarusBolshoyeStiklevoBL
-vless://b6e5dc56-836f-48c1-9163-b0b0b43b647d@178.172.227.228:10444?encryption=none&security=reality&sni=ads.x5.ru&fp=edge&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff&flow=xtls-rprx-vision&type=tcp#BelarusBolshoyeStiklevoBL
+vless://67952583-8572-42e1-943d-0602794f885b@510.150333.xyz:21003?encryption=none&security=reality&sni=www.cloudflare.com&fp=random&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&sid=f3602a3a1cf928b7&type=tcp#SingaporeSingaporeCentralAreaBL
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?encryption=none&security=reality&sni=76574ct.nl8.h1clayd.click&fp=chrome&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&sid=2ca59bdc5121f921&type=tcp#SingaporeCIDR
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?encryption=none&security=reality&sni=717252g.nl8.h1clayd.click&fp=chrome&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&type=grpc&serviceName=204adda7e3da#SingaporeCIDR
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@717252g.nl8.h1clayd.click:443?encryption=none&security=reality&sni=717252g.nl8.h1clayd.click&fp=safari&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&sid=d3bd772514c87d28&type=grpc&serviceName=204adda7e3da#SingaporeCIDR
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@76574ct.nl8.h1clayd.click:443?encryption=none&security=reality&sni=76574ct.nl8.h1clayd.click&fp=firefox&pbk=9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc&sid=2ca59bdc5121f921&packetEncoding=xudp&type=tcp#SingaporeCIDR
+vless://ae908ff5-f749-402c-af25-e6e9aef4d6bb@45.138.100.248:10443?encryption=none&security=none&packetEncoding=xudp&type=tcp#UnitedStatesSecaucusBL
+vless://3710fcb0-c186-48dc-a75f-08b39a50579a@45.80.69.225:443?encryption=none&security=tls&sni=v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com&fp=edge&type=grpc&serviceName=v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com#TheNetherlandsAmsterdamBL
+vless://3710fcb0-c186-48dc-a75f-08b39a50579a@45.80.69.225:443?encryption=none&security=tls&sni=v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com&fp=firefox&type=grpc&serviceName=v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com#TheNetherlandsCIDR
+vless://3710fcb0-c186-48dc-a75f-08b39a50579a@45.80.69.225:443?encryption=none&security=tls&sni=v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com&fp=firefox&alpn=h2&type=grpc&serviceName=v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com#TheNetherlandsCIDR
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru2.freeddns.org:443?encryption=none&security=tls&sni=xsru2.freeddns.org&fp=safari&type=ws&path=%2Fwsru#RussiaCIDR
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru2.freeddns.org:443?encryption=none&security=tls&sni=xsru2.freeddns.org&fp=chrome&type=ws&path=%2Fwsru#RussiaCIDR
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru2.freeddns.org:443?encryption=none&security=tls&sni=xsru2.freeddns.org&fp=ios&type=ws&path=%2Fwsru#RussiaCIDR
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru2.freeddns.org:443?encryption=none&security=tls&sni=xsru2.freeddns.org&fp=firefox&type=ws&path=%2Fwsru#RussiaCIDR
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru2.freeddns.org:443?encryption=none&security=tls&sni=xsru2.freeddns.org&fp=safari&type=ws&path=%2Fwsru&host=xsru2.freeddns.org#RussiaCIDR
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru2.freeddns.org:443?encryption=none&security=tls&sni=xsru2.freeddns.org&fp=random&type=ws&path=%2Fwsru&host=xsru2.freeddns.org#RussiaCIDR
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru2.freeddns.org:443?encryption=none&security=tls&sni=xsru2.freeddns.org&fp=random&type=ws&path=%2Fwsru#RussiaCIDR
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru2.freeddns.org:443?encryption=none&security=tls&sni=xsru2.freeddns.org&fp=edge&type=ws&path=%2Fwsru&host=xsru2.freeddns.org#RussiaCIDR
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru2.freeddns.org:443?encryption=none&security=tls&sni=xsru2.freeddns.org&fp=firefox&type=ws&path=%2Fwsru&host=xsru2.freeddns.org#RussiaCIDR
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru2.freeddns.org:443?encryption=none&security=tls&sni=xsru2.freeddns.org&fp=chrome&type=ws&path=%2Fwsru&host=xsru2.freeddns.org#RussiaCIDR
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xsru2.freeddns.org:443?encryption=none&security=tls&sni=xsru2.freeddns.org&fp=ios&type=ws&path=%2Fwsru&host=xsru2.freeddns.org#RussiaCIDR
