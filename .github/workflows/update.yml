@@ -32,7 +32,7 @@ jobs:
           set -euo pipefail
 
           sudo apt-get update
-          sudo apt-get install -y qemu-user-static binutils
+          sudo apt-get install -y qemu-user binutils
 
           BASE_URL="https://downloads.openwrt.org/releases/24.10.8"
           TARGET_URL="${BASE_URL}/targets/ramips/mt76x8/packages"
@@ -86,7 +86,7 @@ jobs:
           readelf -h "$SINGBOX_BIN"
 
           echo "===== QEMU VERSION TEST ====="
-          qemu-mipsel-static -L "$ROOTFS" "$SINGBOX_BIN" version
+          qemu-mipsel -L "$ROOTFS" "$SINGBOX_BIN" version
 
           echo "===== QEMU CONFIG VALIDATION ====="
           cat > "$RUNNER_TEMP/sing-box-test.json" <<'JSON'
@@ -97,12 +97,12 @@ jobs:
           }
           JSON
 
-          qemu-mipsel-static -L "$ROOTFS" "$SINGBOX_BIN" check -c "$RUNNER_TEMP/sing-box-test.json"
+          qemu-mipsel -L "$ROOTFS" "$SINGBOX_BIN" check -c "$RUNNER_TEMP/sing-box-test.json"
 
           # Keep the existing Python checker interface unchanged.
           sudo tee /usr/local/bin/sing-box >/dev/null <<EOF
           #!/bin/sh
-          exec qemu-mipsel-static -L "$ROOTFS" "$SINGBOX_BIN" "\$@"
+          exec qemu-mipsel -L "$ROOTFS" "$SINGBOX_BIN" "\$@"
           EOF
           sudo chmod 755 /usr/local/bin/sing-box
 
