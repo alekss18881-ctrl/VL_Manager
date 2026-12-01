@@ -25,4 +25,3 @@ vless://d4fb9d35-6ae7-422a-8ac1-8903d12f8962@151.101.1.242:443?encryption=none&s
 vless://71748931-046a-4b26-a61f-81f87950fda5@66.81.247.149:2087?encryption=none&security=tls&sni=vpn.parsvisit.org&fp=chrome&type=ws&path=%2F&host=vpn.parsvisit.org#UnitedStatesBL
 vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.26.0.1:2052?encryption=none&security=none&packetEncoding=xudp&type=ws&path=%2Frain1226&host=eu02.123450908.xyz#Anycast-IPBL
 vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?encryption=none&security=tls&sni=farsnewsir.pages.dev&fp=edge&type=ws&path=%2F&host=farsnewsir.pages.dev#Anycast-IPBL
-vless://55b3fd10-3658-40a2-8951-ec90932d1d30@172.64.155.209:443?encryption=none&security=tls&sni=sinavm2.soft10.ir&fp=safari&type=ws&path=%2FSiNAVM-SiNAVM-SiNAVM-SiNAVM&host=sinavm2.soft10.ir#Anycast-IPBL
