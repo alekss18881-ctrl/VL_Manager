@@ -2,9 +2,9 @@
 #profile-update-interval: 1
 #support-url: https://t.me/ПУСТО
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: t.me/ПУСТО · 3 configs · last update: 00:48 02/12/2026
+#announce: t.me/ПУСТО · 3 configs · last update: 00:59 02/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
+vless://cfa7fab8-9aef-4291-b4a2-9b0fd464457a@185.134.203.106:443?encryption=none&security=reality&sni=1.3.3.7&fp=ios&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&type=tcp#TheNetherlands74
 vless://cfa7fab8-9aef-4291-b4a2-9b0fd464457a@185.134.203.106:443?encryption=none&security=reality&sni=1.3.3.7&fp=edge&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&type=tcp#TheNetherlands75
 vless://cfa7fab8-9aef-4291-b4a2-9b0fd464457a@185.134.203.106:443?encryption=none&security=reality&sni=1.3.3.7&fp=firefox&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&type=tcp#TheNetherlands76
-vless://cfa7fab8-9aef-4291-b4a2-9b0fd464457a@185.134.203.106:443?encryption=none&security=reality&sni=1.3.3.7&fp=ios&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&type=tcp#TheNetherlands74
