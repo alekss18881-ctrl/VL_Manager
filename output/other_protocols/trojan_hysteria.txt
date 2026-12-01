@@ -1,10 +1,11 @@
 #profile-title: trojan_hysteria
 #profile-update-interval: 1
-# Last update: 2026-12-01 06:46:28 МСК
+# Last update: 2026-12-01 09:00:49 МСК
 
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=171.22.183.158&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=103.88.243.142#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124.21freedom.net#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://55f3f429-0b7d-489e-b2c4-3a735ac5a405@37.18.15.116:5555?sni=wl11.white-dns.cloud#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%5B%2ACIDR%5D%20CDN
@@ -22,8 +23,7 @@ hysteria2://6260affa-b5c5-4bf5-9968-a172032ffd5d@84.54.44.219:9447?security=tls&
 hysteria2://6260affa-b5c5-4bf5-9968-a172032ffd5d@84.54.44.219:9447?sni=hy-chi.velo-vpn.org&security=tls#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
 hysteria2://89a4df1a-9b59-42e9-8dea-f859b0161d29@node.codyplus.app:443?headerType=none&encryption=none&sni=node.unlocknet.store#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%28Innenstadt%20I%29%20%7C%20%5BBL%5D
 hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D
-hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@5.35.89.180:443?headerType=none&encryption=none&sni=5-35-89-180.sslip.io#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D
+hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@5.35.89.180:443?sni=5-35-89-180.sslip.io#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D
 hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@5.35.89.180:443?sni=5-35-89-180.sslip.io&fp=firefox&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D
-trojan://66-cPfP23AsbzRHKHQSjhXL2sqP8qMg-@177.28.7.230:8228?security=tls&sni=msk-sw100.marshonet.com&alpn=h2&fp=edge&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
 trojan://7e9facb8-b5e1-4a00-8295-2bf6e2e60a70@de01.node.qixi.best:443?path=%2Fdownload&security=tls&insecure=0&host=de01.node.qixi.best&fp=firefox&type=ws&allowInsecure=0&sni=de01.node.qixi.best#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
 trojan://gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB@msl-fl-100.marshonet.store:8228?type=grpc&headerType=none&security=tls&encryption=none&sni=msl-fl-100.marshonet.store&fp=edge&alpn=h2&serviceName=trgrpc&mode=gun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
