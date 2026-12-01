@@ -1,6 +1,6 @@
 name: VL_Manager automatic update
 
-# Scheduled hourly at minute 50 (UTC).
+# Scheduled hourly at minute 40 (UTC).
 on:
   schedule:
     - cron: '40 * * * *'
