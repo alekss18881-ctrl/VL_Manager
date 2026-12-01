@@ -1,1 +1,2 @@
-
+trojan://e7TTceggMwUMg+aFN%3AF4@172.66.47.18:443?security=tls&sni=APkD964o1oghlTghHt0L0Of.pAgeS.Dev&alpn=http/1.1&fp=chrome&type=ws&host=apkd964o1oghltghht0l0of.pages.dev&path=/tr/SIeRkg2QvR2Zcpu0SeEMow&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20[BL]
+trojan://e7TTceggMwUMg+aFN%3AF4@172.66.47.18:443?security=tls&sni=APkD964o1oghlTghHt0L0Of.pAgeS.Dev&fp=chrome&type=ws&path=/tr/SIeRkg2QvR2Zcpu0SeEMow&max_early_data=2560&early_data_header_name=Sec-WebSocket-Protocol#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20[BL]
