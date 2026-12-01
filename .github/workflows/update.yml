@@ -3,7 +3,7 @@ name: VL_Manager automatic update
 # Scheduled hourly at minute 50 (UTC).
 on:
   schedule:
-    - cron: '45 * * * *'
+    - cron: '40 * * * *'
   workflow_dispatch:
 
 permissions:
