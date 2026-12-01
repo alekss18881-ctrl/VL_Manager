@@ -1,4 +1,4 @@
 #profile-title: trojan_hysteria
 #profile-update-interval: 1
-# Last update: 2026-12-02 00:39:13 МСК
+# Last update: 2026-12-02 00:48:16 МСК
 
