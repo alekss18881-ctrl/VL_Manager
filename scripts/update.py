@@ -424,6 +424,38 @@ def write_final_files(vless_dir, alive, max_links, update_time):
         )
 
 
+def write_russian_final_files(russia_dir, alive, max_links, update_time):
+    """Write Russian subscription files with the requested client metadata."""
+    russia_dir.mkdir(parents=True, exist_ok=True)
+    first_file_links = min(30, max_links)
+    update_label = datetime.strptime(
+        update_time, "%Y-%m-%d %H:%M:%S МСК"
+    ).strftime("%H:%M %d/%m/%Y")
+
+    def write_russian_subscription(path, links):
+        metadata = [
+            f"#profile-title: {path.stem} t.me/ПУСТО",
+            "#profile-update-interval: 1",
+            "#support-url: https://t.me/ПУСТО",
+            "#profile-web-page-url: https://github.com/ПУСТО",
+            f"#announce: t.me/ПУСТО · {len(links)} configs · last update: {update_label}",
+            "#subscription-userinfo: upload=0; download=0; total=0; expire=0",
+            "",
+        ]
+        write_lines(path, metadata + links)
+
+    write_russian_subscription(
+        russia_dir / "rus_final_01.txt",
+        alive[:first_file_links],
+    )
+    for index in range(first_file_links, len(alive), max_links):
+        part_number = 2 + (index - first_file_links) // max_links
+        write_russian_subscription(
+            russia_dir / f"rus_final_{part_number:02d}.txt",
+            alive[index:index + max_links],
+        )
+
+
 def read_final_files(vless_dir):
     links = []
     for path in sorted(vless_dir.glob("final_*.txt")):
@@ -476,7 +508,7 @@ def build_output(
 
     write_subscription(russia_dir / "alive.txt", russian_alive, update_time)
     write_subscription(russia_dir / "failed.txt", russian_failed, update_time)
-    write_final_files(russia_dir, russian_alive, max_links, update_time)
+    write_russian_final_files(russia_dir, russian_alive, max_links, update_time)
 
     write_subscription(
         other_dir / "trojan_hysteria.txt",
