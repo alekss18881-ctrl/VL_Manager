@@ -1,0 +1,7 @@
+#profile-title: rus_final_01 t.me/ПУСТО
+#profile-update-interval: 1
+#support-url: https://t.me/ПУСТО
+#profile-web-page-url: https://github.com/ПУСТО
+#announce: t.me/ПУСТО · 0 configs · last update: 00:39 02/12/2026
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+

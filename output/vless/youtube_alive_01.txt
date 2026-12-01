@@ -1,34 +1,8 @@
 #profile-title: youtube_alive_01
 #profile-update-interval: 1
-# Last update: 2026-12-02 00:04:35 МСК
+# Last update: 2026-12-02 00:39:13 МСК
 
-vless://51a8d623-0d6d-4018-82f4-84b76d5bd015@151.101.193.242:443?encryption=none&security=tls&sni=adheres-scruple.quick-cdn.net&fp=chrome&type=ws&path=%2Fws&host=adheres-scruple.quick-cdn.net#UnitedStatesBL
-vless://33e18914-c072-4d57-899b-ec37f08e5529@151.101.193.242:443?encryption=none&security=tls&sni=barbered-mattocks.video-streams.org&fp=firefox&type=ws&path=%2Fws&host=barbered-mattocks.video-streams.org#UnitedStatesBL
-vless://7e8d6cdc-794e-4bfb-bda7-6d9be6a71435@151.101.129.242:443?encryption=none&security=tls&sni=barbered-mattocks.video-streams.org&fp=firefox&type=ws&path=%2Fws&host=barbered-mattocks.video-streams.org#UnitedStatesBL
-vless://9b733a43-cf91-4ba0-bd76-6ca8b42e827a@151.101.193.242:443?encryption=none&security=tls&sni=piracy-android.video-streams.org&fp=firefox&allowInsecure=0&type=ws&path=%2Fws&host=piracy-android.video-streams.org#UnitedStatesBL
-vless://ecbc4229-e8d3-4607-8f02-fd592c9a0743@151.101.129.242:443?encryption=none&security=tls&sni=piracy-android.video-streams.org&fp=firefox&allowInsecure=0&type=ws&path=%2Fws&host=piracy-android.video-streams.org#UnitedStatesBL
-vless://51a8d623-0d6d-4018-82f4-84b76d5bd015@151.101.193.242:443?encryption=none&security=tls&sni=adheres-scruple.quick-cdn.net&fp=firefox&packetEncoding=xudp&type=ws&path=%2Fws&host=adheres-scruple.quick-cdn.net#UnitedStatesBL
-vless://9aac1860-5ac5-425b-8deb-3ac7c5828b44@151.101.193.242:443?encryption=none&security=tls&sni=piracy-android.video-streams.org&fp=firefox&packetEncoding=xudp&type=ws&path=%2Fws&host=piracy-android.video-streams.org#UnitedStatesBL
-vless://943bbd69-e076-4113-9953-349ab535b6ef@151.101.193.242:443?encryption=none&security=tls&sni=fearfully-tilt.cdn-content.com&fp=firefox&type=ws&path=%2Fws&host=fearfully-tilt.cdn-content.com#UnitedStatesBL
-vless://484d6ef7-e018-4ca3-bb9d-ce05f47f4c7a@151.101.1.242:443?encryption=none&security=tls&sni=barbered-mattocks.video-streams.org&fp=firefox&type=ws&path=%2Fws&host=barbered-mattocks.video-streams.org#UnitedStatesBL
-vless://916e4382-273b-4935-b0bc-ca7cc8eabea7@adheres-scruple.quick-cdn.net:443?encryption=none&security=tls&sni=adheres-scruple.quick-cdn.net&fp=chrome&allowInsecure=0&type=ws&path=%2Fws&host=adheres-scruple.quick-cdn.net#UnitedStatesBL
-vless://b0cf4078-96b8-4e11-80a8-0f9352565a16@151.101.193.242:443?encryption=none&security=tls&sni=adheres-scruple.quick-cdn.net&fp=chrome&type=ws&path=%2Fws&host=adheres-scruple.quick-cdn.net#UnitedStatesBL
-vless://63fcd1af-02c5-4048-bc03-def26ebe949a@151.101.1.242:443?encryption=none&security=tls&sni=piracy-android.video-streams.org&fp=chrome&alpn=http%2F1.1&allowInsecure=0&type=ws&path=%2Fws&host=piracy-android.video-streams.org#UnitedStatesBL
-vless://976bc224-0519-4b1e-859d-a487eb442508@151.101.1.242:443?encryption=none&security=tls&sni=barbered-mattocks.video-streams.org&fp=firefox&type=ws&path=%2Fws&host=barbered-mattocks.video-streams.org#UnitedStatesBL
-vless://b0cf4078-96b8-4e11-80a8-0f9352565a16@151.101.1.242:443?encryption=none&security=tls&sni=minimize-evenness.cdn-content.com&fp=chrome&type=ws&path=%2Fws&host=minimize-evenness.cdn-content.com#UnitedStatesBL
-vless://2957d7ed-4697-4dda-8939-0caf7a0e93af@bounded-crammed.video-streams.org:443?encryption=none&security=tls&sni=bounded-crammed.video-streams.org&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Fws&host=bounded-crammed.video-streams.org#UnitedStatesBL
-vless://85ab5d03-5d67-4a95-b1f5-3f1f62d64625@grimness-backlogs.cdn-content.com:443?encryption=none&security=tls&sni=grimness-backlogs.cdn-content.com&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Fws&host=grimness-backlogs.cdn-content.com#UnitedStatesBL
-vless://eb199167-16d6-45d0-aadb-314cab5a4e72@grimness-backlogs.cdn-content.com:443?encryption=none&security=tls&sni=grimness-backlogs.cdn-content.com&fp=chrome&alpn=http%2F1.1&packetEncoding=xudp&type=ws&path=%2Fws#UnitedStatesBL
-vless://4f46eb95-a57f-457f-895f-f50e6ad9f164@adheres-scruple.quick-cdn.net:443?encryption=none&security=tls&sni=adheres-scruple.quick-cdn.net&fp=chrome&alpn=http%2F1.1&allowInsecure=0&type=ws&path=%2Fws&host=adheres-scruple.quick-cdn.net#UnitedStatesBL
-vless://ecbc4229-e8d3-4607-8f02-fd592c9a0743@adheres-scruple.quick-cdn.net:443?encryption=none&security=tls&sni=adheres-scruple.quick-cdn.net&fp=chrome&alpn=http%2F1.1&allowInsecure=0&type=ws&path=%2Fws&host=adheres-scruple.quick-cdn.net#UnitedStatesBL
-vless://51a8d623-0d6d-4018-82f4-84b76d5bd015@adheres-scruple.quick-cdn.net:443?encryption=none&security=tls&sni=adheres-scruple.quick-cdn.net&fp=chrome&type=ws&path=%2Fws&host=adheres-scruple.quick-cdn.net#UnitedStatesBL
-vless://71748931-046a-4b26-a61f-81f87950fda5@94.247.142.218:2087?encryption=none&security=tls&sni=vpn.parsvisit.org&fp=chrome&type=ws&path=%2F&host=vpn.parsvisit.org#UnitedStatesBL
-vless://71748931-046a-4b26-a61f-81f87950fda5@89.116.161.228:2087?encryption=none&security=tls&sni=vpn.parsvisit.org&fp=ios&type=ws&path=%2F&host=vpn.parsvisit.org#UnitedStatesBL
-vless://484af701-34a8-4957-bf61-0f7bc3891e59@grimness-backlogs.cdn-content.com:443?encryption=none&security=tls&sni=grimness-backlogs.cdn-content.com&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Fws&host=grimness-backlogs.cdn-content.com#UnitedStatesBL
-vless://abd924f4-132d-4ad3-ac2a-3aa01b8e5923@piracy-android.video-streams.org:443?encryption=none&security=tls&sni=piracy-android.video-streams.org&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Fws&host=piracy-android.video-streams.org#UnitedStatesBL
-vless://eb199167-16d6-45d0-aadb-314cab5a4e72@bounded-crammed.video-streams.org:443?encryption=none&security=tls&sni=bounded-crammed.video-streams.org&fp=chrome&alpn=http%2F1.1&packetEncoding=xudp&type=ws&path=%2Fws#UnitedStatesBL
-vless://18b91bec-1abf-45c0-bd06-f2c6ed22a125@bounded-crammed.video-streams.org:443?encryption=none&security=tls&sni=bounded-crammed.video-streams.org&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Fws&host=bounded-crammed.video-streams.org#UnitedStatesBL
-vless://5db320bf-0092-4871-9062-83f5cd00cbe4@bounded-crammed.video-streams.org:443?encryption=none&security=tls&sni=bounded-crammed.video-streams.org&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Fws&host=bounded-crammed.video-streams.org#UnitedStatesBL
-vless://8a9b898d-5658-4f77-9fe9-5ff5b61fa107@adheres-scruple.quick-cdn.net:443?encryption=none&security=tls&sni=adheres-scruple.quick-cdn.net&fp=chrome&type=ws&path=%2Fws#UnitedStatesBL
-vless://72a258a9-281d-41ae-a9d9-2247064923e0@adheres-scruple.quick-cdn.net:443?encryption=none&security=tls&sni=adheres-scruple.quick-cdn.net&fp=chrome&alpn=http%2F1.1&packetEncoding=xudp&type=ws&path=%2Fws&host=adheres-scruple.quick-cdn.net#UnitedStatesBL
-vless://9760fa51-423f-4000-9dd8-15eccf811982@minimize-evenness.cdn-content.com:443?encryption=none&security=tls&sni=minimize-evenness.cdn-content.com&fp=chrome&alpn=http%2F1.1&type=ws&path=%2Fws&host=minimize-evenness.cdn-content.com#UnitedStatesBL
+vless://cfa7fab8-9aef-4291-b4a2-9b0fd464457a@185.134.203.106:443?encryption=none&security=reality&sni=1.3.3.7&fp=firefox&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&type=tcp#TheNetherlands76
+vless://cfa7fab8-9aef-4291-b4a2-9b0fd464457a@185.134.203.106:443?encryption=none&security=reality&sni=1.3.3.7&fp=edge&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&type=tcp#TheNetherlands75
+vless://cfa7fab8-9aef-4291-b4a2-9b0fd464457a@185.134.203.106:443?encryption=none&security=reality&sni=1.3.3.7&fp=ios&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&type=tcp#TheNetherlands74
+vless://5cf0f564-03d8-46d1-86bd-827a838362dd@185.86.145.43:443?encryption=none&security=tls&sni=mama.beryi.pro&fp=edge&alpn=http%2F1.1&type=ws&path=%2Fitws&host=mama.beryi.pro#Germany15
