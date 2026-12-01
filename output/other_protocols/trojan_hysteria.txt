@@ -1,17 +1,25 @@
 #profile-title: trojan_hysteria
 #profile-update-interval: 1
-# Last update: 2026-12-01 01:57:24 МСК
+# Last update: 2026-12-01 03:52:05 МСК
 
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=103.88.243.142#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124.21freedom.net#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://55f3f429-0b7d-489e-b2c4-3a735ac5a405@37.18.15.116:5555?sni=wl11.white-dns.cloud#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%5B%2ACIDR%5D%20CDN
 hysteria2://55f3f429-0b7d-489e-b2c4-3a735ac5a405@37.18.15.116:5555?sni=wl11.white-dns.cloud&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%5B%2ACIDR%5D%20CDN
+hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@136.234.38.2:8444?sni=edge-ru3.dataload-cdn.ru#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
 hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@136.234.38.2:8444?sni=edge-ru3.dataload-cdn.ru&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
+hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@136.234.38.2:8450?sni=edge-ru3.dataload-cdn.ru#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@136.234.38.2:8450?sni=edge-ru3.dataload-cdn.ru&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@136.234.38.2:8451?sni=edge-ru3.dataload-cdn.ru#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@136.234.38.2:8451?sni=edge-ru3.dataload-cdn.ru&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@136.234.38.2:8454?sni=edge-ru3.dataload-cdn.ru#%F0%9F%87%A6%F0%9F%87%B2%20Armenia%20%5B%2ACIDR%5D
 hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@136.234.38.2:8454?sni=edge-ru3.dataload-cdn.ru&alpn=h3#%F0%9F%87%A6%F0%9F%87%B2%20Armenia%20%5B%2ACIDR%5D
 hysteria2://6260affa-b5c5-4bf5-9968-a172032ffd5d@84.54.44.219:9447?security=tls&alpn=h3&insecure=0&sni=hy-chi.velo-vpn.org#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
 hysteria2://6260affa-b5c5-4bf5-9968-a172032ffd5d@84.54.44.219:9447?sni=hy-chi.velo-vpn.org&security=tls#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
+hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@5.35.89.180:443?headerType=none&encryption=none&sni=5-35-89-180.sslip.io#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D
 hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@5.35.89.180:443?sni=5-35-89-180.sslip.io&fp=firefox&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D
 trojan://66-cPfP23AsbzRHKHQSjhXL2sqP8qMg-@177.28.7.230:8228?security=tls&sni=msk-sw100.marshonet.com&alpn=h2&fp=edge&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
+trojan://oek2a4E9bAqSgomASXFryor2TREFgVt3@185.86.147.171:2223?security=tls&sni=vkc9.secured-by-tenzo.sbs&alpn=http%2F1.1&fp=edge#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%5B%2ACIDR%5D%20VK
+trojan://oek2a4E9bAqSgomASXFryor2TREFgVt3@185.86.147.171:2223?security=tls&sni=vkc9.secured-by-tenzo.sbs&alpn=http%2F1.1&fp=safari#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%5B%2ACIDR%5D%20VK
