@@ -496,7 +496,7 @@ def build_output(
     update_time,
 ):
     vless_dir = stage_dir / "vless"
-    other_dir = stage_dir / "other_protocols"
+    other_dir = stage_dir / "trojan_hysteria"
     russia_dir = stage_dir / "russia"
 
     vless_dir.mkdir(parents=True, exist_ok=True)
@@ -527,8 +527,8 @@ def build_output(
     write_subscription(russia_dir / "failed.txt", russian_failed, update_time)
     write_russian_final_files(russia_dir, russian_alive, max_links, update_time)
 
-    write_subscription(
-        other_dir / "trojan_hysteria.txt",
+    write_profile_subscription(
+        other_dir / "trojan_hysteria_01.txt",
         other_links,
         update_time,
     )
@@ -549,8 +549,8 @@ def build_output(
         f"  failed.txt: {len(russian_failed)} не прошедших проверку",
         f"  final_*.txt: {len(russian_alive)} российских ссылок",
         "  YouTube: проверка не выполняется",
-        f"output/other_protocols/: файлов {len(other_files)}",
-        f"  trojan_hysteria.txt: {len(other_links)} ссылок",
+        f"output/trojan_hysteria/: файлов {len(other_files)}",
+        f"  trojan_hysteria_01.txt: {len(other_links)} ссылок",
         "",
     ]
     info_path = stage_dir / "INFO.txt"
