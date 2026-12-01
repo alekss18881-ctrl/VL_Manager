@@ -148,6 +148,28 @@ def dedup_key(link):
     return fields
 
 
+def is_russian_server(link):
+    """Classify Russian-labelled VLESS nodes using URI metadata."""
+    from urllib.parse import unquote
+    parsed = urlsplit(link)
+    query = get_query(parsed)
+    metadata = " ".join([
+        unquote(parsed.fragment or ""), unquote(parsed.netloc or ""),
+        unquote(parsed.path or ""),
+        " ".join(unquote(value) for values in query.values() for value in values),
+    ]).casefold()
+    patterns = (
+        r"(?<![a-z0-9])vk(?![a-z0-9])",
+        r"(?<![a-z0-9])beeline(?![a-z0-9])",
+        r"(?<![a-z0-9])ya(?![a-z0-9])",
+        r"yandex|яндекс|russia|russian|россия|российск|росс|рф|🇷🇺",
+        r"(?<![a-z0-9])ru(?![a-z0-9])",
+        r"москва|санкт.?петербург|спб|казань|екатеринбург|новосибирск",
+        r"мтс|мегафон|ростелеком|теле2|tele2|tinkoff|тинькофф",
+    )
+    return any(re.search(pattern, metadata, re.IGNORECASE) for pattern in patterns)
+
+
 def remove_duplicates(links):
     seen = set()
     unique = []
@@ -417,6 +439,8 @@ def build_output(
     alive,
     youtube_alive,
     failed,
+    russian_alive,
+    russian_failed,
     other_links,
     max_links,
     info_text,
@@ -424,9 +448,11 @@ def build_output(
 ):
     vless_dir = stage_dir / "vless"
     other_dir = stage_dir / "other_protocols"
+    russia_dir = stage_dir / "russia"
 
     vless_dir.mkdir(parents=True, exist_ok=True)
     other_dir.mkdir(parents=True, exist_ok=True)
+    russia_dir.mkdir(parents=True, exist_ok=True)
 
     write_subscription(vless_dir / "all.txt", alive, update_time)
     write_subscription(vless_dir / "alive.txt", alive, update_time)
@@ -448,6 +474,10 @@ def build_output(
         filename = f"youtube_alive_{part_number:02d}.txt"
         write_subscription(vless_dir / filename, part, update_time)
 
+    write_subscription(russia_dir / "alive.txt", russian_alive, update_time)
+    write_subscription(russia_dir / "failed.txt", russian_failed, update_time)
+    write_final_files(russia_dir, russian_alive, max_links, update_time)
+
     write_subscription(
         other_dir / "trojan_hysteria.txt",
         other_links,
@@ -456,6 +486,7 @@ def build_output(
 
     vless_files = sorted(vless_dir.glob("*.txt"))
     other_files = sorted(other_dir.glob("*.txt"))
+    russia_files = sorted(russia_dir.glob("*.txt"))
     folder_lines = [
         "",
         "СОДЕРЖИМОЕ ПАПОК OUTPUT",
@@ -464,6 +495,11 @@ def build_output(
         f"  failed.txt: {len(failed)} нерабочих ссылок",
         f"  final_*.txt: {len(alive)} ссылок в разбивке для подписки",
         f"  youtube_alive_*.txt: {len(youtube_alive)} ссылок с доступом к YouTube",
+        f"output/russia/: файлов {len(russia_files)}",
+        f"  alive.txt: {len(russian_alive)} рабочих российских ссылок",
+        f"  failed.txt: {len(russian_failed)} не прошедших проверку",
+        f"  final_*.txt: {len(russian_alive)} российских ссылок",
+        "  YouTube: проверка не выполняется",
         f"output/other_protocols/: файлов {len(other_files)}",
         f"  trojan_hysteria.txt: {len(other_links)} ссылок",
         "",
@@ -581,10 +617,14 @@ def main():
     print(f"VLESS links normalized: {len(normalized)}")
 
     unique = remove_duplicates(normalized)
+    russian_unique = [link for link in unique if is_russian_server(link)]
+    regular_unique = [link for link in unique if not is_russian_server(link)]
     print(f"Unique VLESS links: {len(unique)}")
+    print(f"Russian-labelled VLESS links separated: {len(russian_unique)}")
+    print(f"Regular VLESS links: {len(regular_unique)}")
 
-    print("Starting TCP checks...")
-    checked = check_all(unique, timeout)
+    print("Starting TCP checks for regular VLESS...")
+    checked = check_all(regular_unique, timeout)
 
     tcp_alive = [
         item for item in checked if item[1]
@@ -709,7 +749,27 @@ def main():
     print(f"Final working VLESS links: {len(alive)}")
     print(f"Total failed VLESS links: {len(failed)}")
 
-    if not alive:
+    # Russian servers are validated separately; YouTube is never run for them.
+    russian_checked = check_all(russian_unique, timeout)
+    russian_tcp_alive = [item for item in russian_checked if item[1]]
+    russian_failed = [f"{item[0]}  # TCP_FAILED: {item[3]}" for item in russian_checked if not item[1]]
+    russian_alive_results = []
+    if singbox_enabled and russian_tcp_alive:
+        russian_singbox_results = check_all_singbox([item[0] for item in russian_tcp_alive], singbox_timeout, singbox_binary)
+        russian_latency = {item[0]: item[2] for item in russian_tcp_alive}
+        for item in russian_singbox_results:
+            if item[1]:
+                russian_alive_results.append((item[0], True, russian_latency.get(item[0]), item[3]))
+            else:
+                russian_failed.append(f"{item[0]}  # SINGBOX_FAILED: {item[3]}")
+    elif not singbox_enabled:
+        russian_alive_results = russian_tcp_alive
+    if sort_by_latency:
+        russian_alive_results.sort(key=lambda item: (item[2] is None, item[2] if item[2] is not None else float("inf")))
+    russian_alive = [item[0] for item in russian_alive_results]
+    print(f"Russian servers: {len(russian_unique)} found, {len(russian_alive)} working, {len(russian_failed)} failed")
+
+    if not alive and not russian_alive:
         raise RuntimeError(
             "No working VLESS servers found. "
             "Previous output files will be preserved."
@@ -790,11 +850,20 @@ def main():
             failed_count=len(failed),
         )
 
+        info_text += (
+            "\nРОССИЙСКИЕ VLESS (ОТДЕЛЬНАЯ КАТЕГОРИЯ)\n"
+            f"Найдено: {len(russian_unique)} | TCP доступно: {len(russian_tcp_alive)} | "
+            f"рабочих после Sing-Box: {len(russian_alive)} | не прошло: {len(russian_failed)}\n"
+            "YouTube: проверка не выполняется\n"
+        )
+
         build_output(
             stage_dir,
             alive,
             youtube_alive,
             failed,
+            russian_alive,
+            russian_failed,
             sorted(set(other_links)),
             max_links,
             info_text,
@@ -809,6 +878,7 @@ def main():
     print("Output successfully updated.")
     print(f"Working VLESS links: {len(alive)}")
     print(f"YouTube-capable VLESS links: {len(youtube_alive)}")
+    print(f"Russian VLESS links (YouTube not tested): {len(russian_alive)}")
     print("Information file created: output/INFO.txt")
 
     # GitHub Actions renders this Markdown in the workflow run Summary tab.
