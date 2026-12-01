@@ -343,6 +343,23 @@ def write_lines(path, lines):
         for line in lines:
             file.write(line + "\n")
 
+def write_profile_subscription(path, lines, update_time):
+    """Write a client-ready subscription with standard profile metadata."""
+    update_label = datetime.strptime(
+        update_time, "%Y-%m-%d %H:%M:%S МСК"
+    ).strftime("%H:%M %d/%m/%Y")
+    metadata = [
+        f"#profile-title: {path.stem} t.me/ПУСТО",
+        "#profile-update-interval: 1",
+        "#support-url: https://t.me/ПУСТО",
+        "#profile-web-page-url: https://github.com/ПУСТО",
+        f"#announce: t.me/ПУСТО · {len(lines)} configs · last update: {update_label}",
+        "#subscription-userinfo: upload=0; download=0; total=0; expire=0",
+        "",
+    ]
+    write_lines(path, metadata + lines)
+
+
 def write_subscription(path, lines, update_time):
     """Write a subscription whose displayed title matches its filename."""
     metadata = [
@@ -414,10 +431,10 @@ def build_info(
 def write_final_files(vless_dir, alive, max_links, update_time):
     vless_dir.mkdir(parents=True, exist_ok=True)
     first_file_links = min(30, max_links)
-    write_subscription(vless_dir / "final_01.txt", alive[:first_file_links], update_time)
+    write_profile_subscription(vless_dir / "final_01.txt", alive[:first_file_links], update_time)
     for index in range(first_file_links, len(alive), max_links):
         part_number = 2 + (index - first_file_links) // max_links
-        write_subscription(
+        write_profile_subscription(
             vless_dir / f"final_{part_number:02d}.txt",
             alive[index:index + max_links],
             update_time,
@@ -494,7 +511,7 @@ def build_output(
 
     # YouTube-capable VLESS files follow the same 30-then-50 layout.
     first_file_links = min(30, max_links)
-    write_subscription(
+    write_profile_subscription(
         vless_dir / "youtube_alive_01.txt",
         youtube_alive[:first_file_links],
         update_time,
@@ -504,7 +521,7 @@ def build_output(
         part_number = 2 + (index - first_file_links) // max_links
         part = youtube_alive[index:index + max_links]
         filename = f"youtube_alive_{part_number:02d}.txt"
-        write_subscription(vless_dir / filename, part, update_time)
+        write_profile_subscription(vless_dir / filename, part, update_time)
 
     write_subscription(russia_dir / "alive.txt", russian_alive, update_time)
     write_subscription(russia_dir / "failed.txt", russian_failed, update_time)
