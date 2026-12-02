@@ -7,4 +7,4 @@
 
 vless://98483328-76cf-4c1e-bd36-3a57d88727a9@151.101.193.242:443?encryption=none&security=tls&sni=barbered-mattocks.video-streams.org&fp=firefox&type=ws&path=/ws&host=barbered-mattocks.video-streams.org#UnitedStatesBL
 vless://e43b6051-ee86-43c0-a073-3601f8d3e248@ghosts-spasm.quick-cdn.net:443?encryption=none&security=tls&sni=ghosts-spasm.quick-cdn.net&fp=chrome&alpn=http%2F1.1&type=ws&path=/ws&host=ghosts-spasm.quick-cdn.net#UnitedStatesBL
-vless://63fcd1af-02c5-4048-bc03-def26ebe949a@151.101.1.242:443?encryption=none&security=tl
+vless://63fcd1af-02c5-4048-bc03-def26ebe949a@151.101.1.242:443?encryption=none&security=tl3
