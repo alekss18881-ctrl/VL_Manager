@@ -231,11 +231,13 @@ def check_all(links, timeout):
             link = futures[future]
 
             try:
-                ok, latency, reason = future.result()
+                result = future.result()
+                ok, latency, reason = result[:3]
+                quality = result[3] if len(result) > 3 else None
             except Exception as error:
-                ok, latency, reason = False, None, str(error)
+                ok, latency, reason, quality = False, None, str(error), None
 
-            results.append((link, ok, latency, reason))
+            results.append((link, ok, latency, reason, quality))
 
     return results
 
@@ -342,6 +344,7 @@ def build_info(
     neither_endpoint_pass_count,
     alive_count,
     failed_count,
+    slow_count=0,
 ):
     lines = [
         "VL_Manager — КРАТКАЯ СТАТИСТИКА",
@@ -366,7 +369,8 @@ def build_info(
         f"Только Google: {gstatic_only_count} | только Cloudflare: {cloudflare_only_count} | оба не прошли: {neither_endpoint_pass_count}",
         "",
         "ИТОГ",
-        f"Рабочих VLESS: {alive_count} | нерабочих: {failed_count}",
+        f"Быстрых VLESS: {alive_count} | медленных: {slow_count} | нерабочих: {failed_count}",
+        "Медленные серверы остаются доступными в отдельной подписке Slow_Final.txt.",
         "",
     ]
     return "\n".join(lines)
@@ -420,6 +424,7 @@ def write_russian_final_files(russia_dir, alive, max_links, update_time):
 def build_output(
     stage_dir,
     alive,
+    slow,
     failed,
     russian_alive,
     russian_failed,
@@ -436,9 +441,10 @@ def build_output(
     other_dir.mkdir(parents=True, exist_ok=True)
     russia_dir.mkdir(parents=True, exist_ok=True)
 
-    write_subscription(vless_dir / "all.txt", alive, update_time)
+    write_subscription(vless_dir / "all.txt", alive + slow, update_time)
     write_subscription(vless_dir / "alive.txt", alive, update_time)
     write_subscription(vless_dir / "failed.txt", failed, update_time)
+    write_profile_subscription(vless_dir / "Slow_Final.txt", slow, update_time)
 
     write_final_files(vless_dir, alive, max_links, update_time)
 
@@ -459,9 +465,10 @@ def build_output(
         "",
         "СОДЕРЖИМОЕ ПАПОК OUTPUT",
         f"output/vless/: файлов {len(vless_files)}",
-        f"  alive.txt: {len(alive)} рабочих ссылок",
+        f"  alive.txt: {len(alive)} быстрых ссылок",
+        f"  Slow_Final.txt: {len(slow)} рабочих, но медленных ссылок",
         f"  failed.txt: {len(failed)} нерабочих ссылок",
-        f"  All_Final_*.txt: {len(alive)} ссылок в разбивке для подписки",
+        f"  All_Final_*.txt: {len(alive)} быстрых ссылок в разбивке для подписки",
         f"output/russia/: файлов {len(russia_files)}",
         f"  alive.txt: {len(russian_alive)} рабочих российских ссылок",
         f"  failed.txt: {len(russian_failed)} не прошедших проверку",
@@ -666,6 +673,7 @@ def main():
         print(f"  Neither passed: {neither_endpoint_pass_count}")
 
         alive_results = []
+        slow_results = []
 
         tcp_latency = {
             item[0]: item[2]
@@ -674,10 +682,23 @@ def main():
 
         for item in singbox_alive:
             link = item[0]
-
-            alive_results.append(
-                (link, True, tcp_latency.get(link), item[3])
+            quality = item[4] if len(item) > 4 else None
+            is_slow = (
+                not quality
+                or quality.get("speed_mbps") is None
+                or quality.get("speed_mbps", 0) < 5.0
+                or quality.get("http_avg_ms") is None
+                or quality.get("http_avg_ms", 999999) > 2000
+                or quality.get("stability_success", 0) < quality.get("stability_total", 5)
+                or quality.get("jitter_ms") is None
+                or quality.get("jitter_ms", 999999) > 1500
+                or quality.get("dns_success", 0) < quality.get("dns_total", 3)
             )
+            record = (link, True, tcp_latency.get(link), item[3], quality)
+            if is_slow:
+                slow_results.append(record)
+            else:
+                alive_results.append(record)
 
         failed.extend(
             f"{item[0]}  # SINGBOX_FAILED: {item[3]}"
@@ -694,6 +715,7 @@ def main():
         )
 
         alive_results = tcp_alive
+        slow_results = []
 
     if sort_by_latency:
         alive_results.sort(
@@ -704,8 +726,10 @@ def main():
         )
 
     alive = [item[0] for item in alive_results]
+    slow = [item[0] for item in slow_results]
 
-    print(f"Final working VLESS links: {len(alive)}")
+    print(f"Final fast VLESS links: {len(alive)}")
+    print(f"Working but slow VLESS links: {len(slow)}")
     print(f"Total failed VLESS links: {len(failed)}")
 
     # Russian servers are validated separately.
@@ -776,6 +800,7 @@ def main():
             neither_endpoint_pass_count=neither_endpoint_pass_count,
             alive_count=len(alive),
             failed_count=len(failed),
+            slow_count=len(slow),
         )
 
         info_text += (
@@ -787,6 +812,7 @@ def main():
         build_output(
             stage_dir,
             alive,
+            slow,
             failed,
             russian_alive,
             russian_failed,
@@ -811,7 +837,8 @@ def main():
     if summary_path:
         with open(summary_path, "a", encoding="utf-8") as summary:
             summary.write(f"## Результаты обновления — {update_time}\n\n")
-            summary.write(f"Рабочих VLESS: **{len(alive)}** | нерабочих: **{len(failed)}**\n\n")
+            summary.write(f"Быстрых VLESS: **{len(alive)}** | медленных: **{len(slow)}** | нерабочих: **{len(failed)}**\n\n")
+            summary.write("Медленные серверы: `output/vless/Slow_Final.txt`\n\n")
             summary.write("## Google / Cloudflare\n\n")
             summary.write("| Показатель | Количество |\n|---|---:|\n")
             summary.write(f"| Google gstatic (2xx) | {gstatic_pass_count} |\n")
