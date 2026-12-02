@@ -1,14 +1,14 @@
-#profile-title: trojan_hysteria_01 t.me/ПУСТО
+#profile-title: Hysteria_Trojan__01 https://t.me/vpnrouter1_bot
 #profile-update-interval: 1
-#support-url: https://t.me/ПУСТО
+#support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: t.me/ПУСТО · 7 configs · last update: 13:10 02/12/2026
+#announce: t.me/ПУСТО · 7 configs · last update: 14:21 02/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=103.88.243.142#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124.21freedom.net#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@141.133.207.67:443?sni=141-133-207-67.sslip.io&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D
 hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@141.133.207.67:443?sni=141-133-207-67.sslip.io&fp=firefox&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D
 hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@5.35.89.180:443?sni=5-35-89-180.sslip.io#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D
 hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@5.35.89.180:443?sni=5-35-89-180.sslip.io&fp=firefox&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D
+trojan://zhs000666@104.17.187.57:443?security=tls&sni=666-4sd.pages.dev&type=ws&host=666-4sd.pages.dev&path=%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
