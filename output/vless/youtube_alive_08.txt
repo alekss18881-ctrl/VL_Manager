@@ -1,0 +1,22 @@
+#profile-title: youtube_alive_08 t.me/ПУСТО
+#profile-update-interval: 1
+#support-url: https://t.me/ПУСТО
+#profile-web-page-url: https://github.com/ПУСТО
+#announce: t.me/ПУСТО · 15 configs · last update: 04:18 02/12/2026
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+
+vless://74821d64-581c-4461-b92d-d61827ab7452@185.71.216.177:2088?encryption=none&security=reality&sni=www.apple.com&fp=random&pbk=bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo&sid=66d62ef550107695&flow=xtls-rprx-vision&type=tcp#UnitedStatesRedondoBeachBL
+vless://74821d64-581c-4461-b92d-d61827ab7452@185.71.216.177:2088?encryption=none&security=reality&sni=www.apple.com&fp=firefox&pbk=bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo&sid=66d62ef550107695&flow=xtls-rprx-vision&type=tcp#UnitedStatesRedondoBeachBL
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?encryption=none&security=reality&sni=5d0319t.nl7.h1clayd.click&fp=chrome&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&type=tcp#TheNetherlandsAmsterdamBL
+vless://74821d64-581c-4461-b92d-d61827ab7452@185.71.216.95:2088?encryption=none&security=reality&sni=www.apple.com&fp=firefox&pbk=bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo&sid=66d62ef550107695&flow=xtls-rprx-vision&type=tcp#UnitedStatesRedondoBeachBL
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@6d0d3ct.se1.h1clayd.click:443?encryption=none&security=reality&sni=6d0d3ct.se1.h1clayd.click&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&sid=5d790b096b251cd7&type=tcp#SwedenCIDR
+vless://74821d64-581c-4461-b92d-d61827ab7452@185.71.216.95:2088?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo&sid=66d62ef550107695&flow=xtls-rprx-vision&type=tcp#UnitedStatesRedondoBeachBL
+vless://74821d64-581c-4461-b92d-d61827ab7452@185.71.216.94:2088?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo&sid=66d62ef550107695&flow=xtls-rprx-vision&type=tcp#UnitedStatesRedondoBeachBL
+vless://67952583-8572-42e1-943d-0602794f885b@510.150333.xyz:21004?encryption=none&security=reality&sni=www.cloudflare.com&fp=random&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&sid=4e0418d648f86141&type=tcp#SingaporeSingaporeCentralAreaBL
+vless://67952583-8572-42e1-943d-0602794f885b@510.150333.xyz:21003?encryption=none&security=reality&sni=www.cloudflare.com&fp=random&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&sid=f3602a3a1cf928b7&type=tcp#SingaporeSingaporeCentralAreaBL
+vless://67952583-8572-42e1-943d-0602794f885b@510.150333.xyz:21003?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&sid=f3602a3a1cf928b7&type=tcp#SingaporeSingaporeCentralAreaBL
+vless://67952583-8572-42e1-943d-0602794f885b@510.150333.xyz:21004?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&sid=4e0418d648f86141&type=tcp#SingaporeSingaporeCentralAreaBL
+vless://67952583-8572-42e1-943d-0602794f885b@510.150333.xyz:21002?encryption=none&security=reality&sni=www.cloudflare.com&fp=random&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&sid=d9a6b52e98121db2&type=tcp#SingaporeSingaporeCentralAreaBL
+vless://67952583-8572-42e1-943d-0602794f885b@510.150333.xyz:21002?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&sid=d9a6b52e98121db2&type=tcp#SingaporeSingaporeCentralAreaBL
+vless://67952583-8572-42e1-943d-0602794f885b@510.150333.xyz:21001?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&sid=a51c3ccb2320024a&type=tcp#SingaporeSingaporeCentralAreaBL
+vless://67952583-8572-42e1-943d-0602794f885b@510.150333.xyz:21001?encryption=none&security=reality&sni=www.cloudflare.com&fp=random&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&sid=a51c3ccb2320024a&type=tcp#SingaporeSingaporeCentralAreaBL
