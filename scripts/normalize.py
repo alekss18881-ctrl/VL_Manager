@@ -76,7 +76,8 @@ def normalize_path(path):
     if "?" in path or "=" in path or "%3f" in lowered or "%3d" in lowered:
         return "/"
 
-    return path
+    # Keep exactly one leading slash for WS/HTTP upgrade paths.
+    return "/" + path.lstrip("/")
 
 def normalize_alpn(value):
     """Keep only supported ALPN values, in their original order."""
