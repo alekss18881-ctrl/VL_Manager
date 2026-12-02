@@ -271,18 +271,18 @@ def check_all_singbox(links, timeout, binary):
             completed += 1
 
             try:
-                ok, latency, reason = future.result()
-
+                result = future.result()
+                ok, latency, reason = result[:3]
+                quality = result[3] if len(result) > 3 else None
             except Exception as error:
-                ok = False
-                latency = None
-                reason = str(error)
+                ok, latency, reason, quality = False, None, str(error), None
 
             results.append((
                 link,
                 ok,
                 latency,
                 reason,
+                quality,
             ))
 
             if completed % 10 == 0 or completed == len(links):
