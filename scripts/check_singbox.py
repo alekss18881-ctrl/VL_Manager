@@ -219,82 +219,142 @@ def check_singbox(link, timeout=15, binary="sing-box"):
                         f"PROXY_START_FAILED: {details}"
                     )
 
-                def probe(url):
+                def probe(url, extra_args=None, max_time=None):
+                    command = [
+                        "curl", "--silent", "--show-error",
+                        "--output", "/dev/null",
+                        "--write-out", "%{http_code}|%{time_total}|%{size_download}",
+                        "--connect-timeout", str(min(timeout, 8)),
+                        "--max-time", str(max_time or min(timeout, 12)),
+                        "--socks5-hostname", f"127.0.0.1:{socks_port}",
+                    ]
+                    if extra_args:
+                        command.extend(extra_args)
+                    command.append(url)
                     return subprocess.run(
-                        [
-                            "curl",
-                            "--silent",
-                            "--show-error",
-                            "--output",
-                            "/dev/null",
-                            "--write-out",
-                            "%{http_code}",
-                            "--connect-timeout",
-                            str(min(timeout, 10)),
-                            "--max-time",
-                            str(timeout),
-                            "--socks5-hostname",
-                            f"127.0.0.1:{socks_port}",
-                            url,
-                        ],
-                        stdout=subprocess.PIPE,
-                        stderr=subprocess.PIPE,
-                        text=True,
-                        timeout=timeout + 5,
+                        command, stdout=subprocess.PIPE,
+                        stderr=subprocess.PIPE, text=True,
+                        timeout=(max_time or min(timeout, 12)) + 5,
                     )
 
-                # Both endpoints are required for a VLESS link to be accepted.
+                def parse_probe(result):
+                    if result is None or result.returncode != 0:
+                        return "ERROR", None, 0
+                    parts = result.stdout.strip().split("|")
+                    if len(parts) != 3:
+                        return "ERROR", None, 0
+                    try:
+                        return parts[0], float(parts[1]) * 1000, int(float(parts[2]))
+                    except (TypeError, ValueError):
+                        return "ERROR", None, 0
+
+                # Required baseline checks: both endpoints must pass.
                 gstatic = probe("https://www.gstatic.com/generate_204")
-
                 try:
-                    cloudflare = probe(
-                        "https://cp.cloudflare.com/generate_204"
-                    )
+                    cloudflare = probe("https://cp.cloudflare.com/generate_204")
                 except subprocess.TimeoutExpired:
                     cloudflare = None
 
-                gstatic_status = (
-                    gstatic.stdout.strip()
-                    if gstatic.returncode == 0
-                    else "ERROR"
-                )
-                cloudflare_status = (
-                    cloudflare.stdout.strip()
-                    if cloudflare is not None and cloudflare.returncode == 0
-                    else "ERROR"
-                )
-
-                gstatic_ok = (
-                    gstatic.returncode == 0
-                    and gstatic_status.startswith("2")
-                )
+                gstatic_status, _, _ = parse_probe(gstatic)
+                cloudflare_status, _, _ = parse_probe(cloudflare)
+                gstatic_ok = gstatic.returncode == 0 and gstatic_status.startswith("2")
                 cloudflare_ok = cloudflare_status == "204"
-                status = (
-                    f"gstatic={gstatic_status}, "
-                    f"cloudflare={cloudflare_status}"
-                )
+                status = f"gstatic={gstatic_status}, cloudflare={cloudflare_status}"
 
                 if not gstatic_ok or not cloudflare_ok:
                     return (
-                        False,
-                        None,
+                        False, None,
                         f"ENDPOINT_CHECK_FAILED: {status}; "
-                        f"cloudflare_204={'yes' if cloudflare_ok else 'no'}"
+                        f"cloudflare_204={'yes' if cloudflare_ok else 'no'}",
+                        None,
                     )
+
+                # Quality checks are diagnostic: failures move a working node
+                # to Slow_Final instead of deleting it from subscriptions.
+                http_samples = []
+                for url in (
+                    "https://www.gstatic.com/generate_204",
+                    "https://cp.cloudflare.com/generate_204",
+                    "https://www.google.com/generate_204",
+                ):
+                    try:
+                        result = probe(url)
+                        code, elapsed_ms, _ = parse_probe(result)
+                        http_samples.append(elapsed_ms if code.startswith("2") and elapsed_ms is not None else None)
+                    except (subprocess.TimeoutExpired, OSError):
+                        http_samples.append(None)
+
+                stability_samples = []
+                for _ in range(5):
+                    try:
+                        result = probe("https://www.gstatic.com/generate_204", max_time=min(timeout, 8))
+                        code, elapsed_ms, _ = parse_probe(result)
+                        stability_samples.append(elapsed_ms if code.startswith("2") and elapsed_ms is not None else None)
+                    except (subprocess.TimeoutExpired, OSError):
+                        stability_samples.append(None)
+
+                dns_samples = []
+                for domain in ("google.com", "cloudflare.com", "github.com"):
+                    try:
+                        dns_url = f"https://cloudflare-dns.com/dns-query?name={domain}&type=A"
+                        result = probe(
+                            dns_url,
+                            extra_args=["--header", "accept: application/dns-json"],
+                        )
+                        code, elapsed_ms, _ = parse_probe(result)
+                        dns_samples.append(elapsed_ms if code == "200" and elapsed_ms is not None else None)
+                    except (subprocess.TimeoutExpired, OSError):
+                        dns_samples.append(None)
+
+                speed_mbps = None
+                try:
+                    speed = probe(
+                        "https://speed.cloudflare.com/__down?bytes=1000000",
+                        max_time=min(timeout, 20),
+                    )
+                    code, elapsed_ms, downloaded = parse_probe(speed)
+                    if code.startswith("2") and elapsed_ms and downloaded > 0:
+                        speed_mbps = (downloaded * 8) / (elapsed_ms * 1000)
+                except (subprocess.TimeoutExpired, OSError):
+                    pass
+
+                valid_http = [value for value in http_samples if value is not None]
+                valid_stability = [value for value in stability_samples if value is not None]
+                valid_dns = [value for value in dns_samples if value is not None]
+                avg_http_ms = sum(valid_http) / len(valid_http) if valid_http else None
+                stability_failures = len(stability_samples) - len(valid_stability)
+                jitter_ms = (
+                    max(valid_stability) - min(valid_stability)
+                    if len(valid_stability) >= 2 else None
+                )
+                quality = {
+                    "http_avg_ms": avg_http_ms,
+                    "http_success": len(valid_http),
+                    "stability_success": len(valid_stability),
+                    "stability_total": len(stability_samples),
+                    "stability_failures": stability_failures,
+                    "jitter_ms": jitter_ms,
+                    "dns_success": len(valid_dns),
+                    "dns_total": len(dns_samples),
+                    "dns_avg_ms": sum(valid_dns) / len(valid_dns) if valid_dns else None,
+                    "speed_mbps": speed_mbps,
+                }
 
         latency = (time.perf_counter() - started) * 1000
 
         return (
             True,
             latency,
-            f"HTTPS_OK: {status}; cloudflare_204=yes"
+            f"HTTPS_OK: {status}; cloudflare_204=yes",
+            quality,
         )
 
     except Exception as error:
         return (
             False,
             None,
-            f"SINGBOX_ERROR: {error}"
+            f"SINGBOX_ERROR: {error}",
+            None,
         )
 
     finally:
