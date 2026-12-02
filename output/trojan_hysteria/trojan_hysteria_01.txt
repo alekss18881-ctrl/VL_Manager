@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/ПУСТО
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: t.me/ПУСТО · 7 configs · last update: 04:18 02/12/2026
+#announce: t.me/ПУСТО · 7 configs · last update: 06:46 02/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=91.211.27.231#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D

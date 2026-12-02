@@ -1,0 +1,20 @@
+#profile-title: final_15 t.me/ПУСТО
+#profile-update-interval: 1
+#support-url: https://t.me/ПУСТО
+#profile-web-page-url: https://github.com/ПУСТО
+#announce: t.me/ПУСТО · 13 configs · last update: 06:46 02/12/2026
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+
+vless://f131d292-d3c2-42b3-bcea-f9712c31b303@185.71.216.177:2090?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk&sid=bb472a184677af64&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#UnitedStatesNewYorkBL
+vless://ca21222b-caf1-4418-b404-345ea713daa4@185.71.216.94:2092?encryption=none&security=reality&sni=www.apple.com&fp=ios&pbk=zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI&sid=716b7eba38125f3a&flow=xtls-rprx-vision&type=tcp#PortugalLisbonBL
+vless://ca21222b-caf1-4418-b404-345ea713daa4@185.71.216.94:2092?encryption=none&security=reality&sni=www.apple.com&fp=safari&pbk=zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI&sid=716b7eba38125f3a&flow=xtls-rprx-vision&type=tcp#PortugalLisbonBL
+vless://ca21222b-caf1-4418-b404-345ea713daa4@185.71.216.94:2092?encryption=none&security=reality&sni=www.apple.com&fp=firefox&pbk=zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI&sid=716b7eba38125f3a&flow=xtls-rprx-vision&type=tcp#PortugalLisbonBL
+vless://9654f1a9-8dbc-4897-85ea-c077a52b3857@185.71.216.95:2195?encryption=none&security=reality&sni=www.apple.com&fp=random&pbk=OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI&sid=3869d49a9a79e06a&flow=xtls-rprx-vision&type=tcp#SpainMadridBL
+vless://9654f1a9-8dbc-4897-85ea-c077a52b3857@185.71.216.94:2195?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI&sid=3869d49a9a79e06a&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#SpainMadridBL
+vless://74821d64-581c-4461-b92d-d61827ab7452@185.71.216.94:2088?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo&sid=66d62ef550107695&flow=xtls-rprx-vision&type=tcp#UnitedStatesRedondoBeachBL
+vless://e1eaef08-e4ff-4843-9926-c0c84a034bad@185.71.216.95:2089?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34&sid=deccc6fac1ddb0ff&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#SingaporeSingaporeQueenstownEstateBL
+vless://c4d6567e-c46e-410f-95ab-ac3a61e030f3@185.71.216.177:2091?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=1N6AW5YuEwBoYcZK5KuugDzBHsa0NKZMT8QI-EmyL0k&sid=08a4b1f473932632&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#HongKongHongKongBL
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson4.schoolpizorbz.xyz:443?encryption=none&security=reality&sni=lesson4.schoolpizorbz.xyz&fp=firefox&pbk=EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk&sid=0df067145606c0b0&flow=xtls-rprx-vision&type=tcp#UnitedStatesOremBL
+vless://12c53e32-e589-47d6-b857-e4132294f767@46.28.71.247:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE&sid=0dfc23fe80778c00&flow=xtls-rprx-vision&type=tcp#SpainBarcelonaBL
+vless://12c53e32-e589-47d6-b857-e4132294f767@46.28.71.247:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE&sid=0dfc23fe80778c00&flow=xtls-rprx-vision&type=tcp#SpainBarcelonaBL
+vless://12c53e32-e589-47d6-b857-e4132294f767@46.28.71.247:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=random&pbk=v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE&sid=0dfc23fe80778c00&flow=xtls-rprx-vision&type=tcp#SpainBarcelonaBL
