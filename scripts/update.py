@@ -370,6 +370,7 @@ def build_info(
         "",
         "ИТОГ",
         f"Быстрых VLESS: {alive_count} | медленных: {slow_count} | нерабочих: {failed_count}",
+        "Порог быстрых серверов: скорость от 5 Мбит/с, средний HTTPS до 2000 мс, 5/5 успешных повторов, разброс до 1500 мс, DNS 3/3.",
         "Медленные серверы остаются доступными в отдельной подписке Slow_Final.txt.",
         "",
     ]
@@ -737,12 +738,29 @@ def main():
     russian_tcp_alive = [item for item in russian_checked if item[1]]
     russian_failed = [f"{item[0]}  # TCP_FAILED: {item[3]}" for item in russian_checked if not item[1]]
     russian_alive_results = []
+    russian_slow_results = []
     if singbox_enabled and russian_tcp_alive:
         russian_singbox_results = check_all_singbox([item[0] for item in russian_tcp_alive], singbox_timeout, singbox_binary)
         russian_latency = {item[0]: item[2] for item in russian_tcp_alive}
         for item in russian_singbox_results:
             if item[1]:
-                russian_alive_results.append((item[0], True, russian_latency.get(item[0]), item[3]))
+                quality = item[4] if len(item) > 4 else None
+                is_slow = (
+                    not quality
+                    or quality.get("speed_mbps") is None
+                    or quality.get("speed_mbps", 0) < 5.0
+                    or quality.get("http_avg_ms") is None
+                    or quality.get("http_avg_ms", 999999) > 2000
+                    or quality.get("stability_success", 0) < quality.get("stability_total", 5)
+                    or quality.get("jitter_ms") is None
+                    or quality.get("jitter_ms", 999999) > 1500
+                    or quality.get("dns_success", 0) < quality.get("dns_total", 3)
+                )
+                record = (item[0], True, russian_latency.get(item[0]), item[3], quality)
+                if is_slow:
+                    russian_slow_results.append(record)
+                else:
+                    russian_alive_results.append(record)
             else:
                 russian_failed.append(f"{item[0]}  # SINGBOX_FAILED: {item[3]}")
     elif not singbox_enabled:
@@ -750,9 +768,10 @@ def main():
     if sort_by_latency:
         russian_alive_results.sort(key=lambda item: (item[2] is None, item[2] if item[2] is not None else float("inf")))
     russian_alive = [item[0] for item in russian_alive_results]
-    print(f"Russian servers: {len(russian_unique)} found, {len(russian_alive)} working, {len(russian_failed)} failed")
+    slow.extend(item[0] for item in russian_slow_results)
+    print(f"Russian servers: {len(russian_unique)} found, {len(russian_alive)} fast, {len(russian_slow_results)} slow, {len(russian_failed)} failed")
 
-    if not alive and not russian_alive:
+    if not alive and not slow and not russian_alive:
         raise RuntimeError(
             "No working VLESS servers found. "
             "Previous output files will be preserved."
