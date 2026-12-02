@@ -1,4 +1,4 @@
-#profile-title: All_Final_01 https://t.me/vpnrouter1_bot
+#profile-title: All_Final_01
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
