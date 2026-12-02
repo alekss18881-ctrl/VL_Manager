@@ -14,7 +14,6 @@ import sys
 from urllib.parse import (
     quote,
     quote_plus,
-    urlencode,
     urlsplit,
     unquote,
 )
@@ -235,9 +234,13 @@ def normalize_link(link):
         authority_host = f"[{host}]" if ":" in host else host
         authority = f"{uuid}@{authority_host}:{port}"
 
-        # Encode path slashes as %2F, literal plus signs as %2B,
-        # and spaces as %20 without converting plus signs to spaces.
-        normalized_query = urlencode(params, doseq=False, quote_via=quote_plus)
+        # Keep slashes literal only in the path value. All other query
+        # values retain URLSearchParams-style quote_plus encoding.
+        # Literal plus signs remain %2B; spaces remain '+'.
+        normalized_query = "&".join(
+            f"{quote_plus(key)}={quote_plus(value, safe='/' if key == 'path' else '')}"
+            for key, value in params
+        )
         result = f"vless://{authority}?{normalized_query}"
 
         tag = clean_tag(unquote(parsed.fragment))
