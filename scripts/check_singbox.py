@@ -196,7 +196,8 @@ def check_singbox(link, timeout=15, binary="sing-box"):
                     return (
                         False,
                         None,
-                        f"CONFIG_ERROR: {reason[:300]}"
+                        f"CONFIG_ERROR: {reason[:300]}",
+                        None,
                     )
 
                 process = subprocess.Popen(
@@ -216,7 +217,8 @@ def check_singbox(link, timeout=15, binary="sing-box"):
                     return (
                         False,
                         None,
-                        f"PROXY_START_FAILED: {details}"
+                        f"PROXY_START_FAILED: {details}",
+                        None,
                     )
 
                 def probe(url, extra_args=None, max_time=None):
