@@ -1,8 +1,8 @@
-#profile-title: All_Final_01
+#profile-title: All_Final_01 https://t.me/vpnrouter1_bot
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
-#profile-web-page-url: https://t.me/vpnrouter1_bot
-#announce: t.me/ПУСТО · 30 configs · last update: 14:21 02/12/2026
+#profile-web-page-url: https://github.com/ПУСТО
+#announce: https://t.me/vpnrouter1_bot · 30 configs · last update: 14:21 02/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 vless://98483328-76cf-4c1e-bd36-3a57d88727a9@151.101.193.242:443?encryption=none&security=tls&sni=barbered-mattocks.video-streams.org&fp=firefox&type=ws&path=/ws&host=barbered-mattocks.video-streams.org#UnitedStatesBL
