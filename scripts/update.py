@@ -349,11 +349,11 @@ def write_profile_subscription(path, lines, update_time):
         update_time, "%Y-%m-%d %H:%M:%S МСК"
     ).strftime("%H:%M %d/%m/%Y")
     metadata = [
-        f"#profile-title: {path.stem} https://t.me/vpnrouter1_bot",
+        f"#profile-title: {path.stem}",
         "#profile-update-interval: 1",
         "#support-url: https://t.me/vpnrouter1_bot",
         "#profile-web-page-url: https://github.com/ПУСТО",
-        f"#announce: t.me/ПУСТО · {len(lines)} configs · last update: {update_label}",
+        f"#announce: https://t.me/vpnrouter1_bot · {len(lines)} configs · last update: {update_label}",
         "#subscription-userinfo: upload=0; download=0; total=0; expire=0",
         "",
     ]
@@ -361,14 +361,8 @@ def write_profile_subscription(path, lines, update_time):
 
 
 def write_subscription(path, lines, update_time):
-    """Write a subscription whose displayed title matches its filename."""
-    metadata = [
-        f"#profile-title: {path.stem}",
-        "#profile-update-interval: 1",
-        f"# Last update: {update_time}",
-        "",
-    ]
-    write_lines(path, metadata + lines)
+    """Write every subscription with the same complete profile metadata."""
+    write_profile_subscription(path, lines, update_time)
 
 
 def build_info(
@@ -451,11 +445,11 @@ def write_russian_final_files(russia_dir, alive, max_links, update_time):
 
     def write_russian_subscription(path, links):
         metadata = [
-            f"#profile-title: {path.stem} https://t.me/vpnrouter1_bot",
+            f"#profile-title: {path.stem}",
             "#profile-update-interval: 1",
             "#support-url: https://t.me/vpnrouter1_bot",
             "#profile-web-page-url: https://github.com/ПУСТО",
-            f"#announce: t.me/ПУСТО · {len(links)} configs · last update: {update_label}",
+            f"#announce: https://t.me/vpnrouter1_bot · {len(links)} configs · last update: {update_label}",
             "#subscription-userinfo: upload=0; download=0; total=0; expire=0",
             "",
         ]
