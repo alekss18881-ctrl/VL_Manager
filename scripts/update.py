@@ -305,7 +305,7 @@ def check_all_singbox(links, timeout, binary):
 def check_all_youtube(links, timeout, binary):
     results = []
     workers = min(20, max(1, len(links)))
-    print(f"Starting YouTube checks from final_*.txt: {len(links)}")
+    print(f"Starting YouTube checks from All_Final_*.txt: {len(links)}")
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as executor:
         futures = {
             executor.submit(check_youtube_singbox, link, timeout, binary): link
@@ -349,9 +349,9 @@ def write_profile_subscription(path, lines, update_time):
         update_time, "%Y-%m-%d %H:%M:%S МСК"
     ).strftime("%H:%M %d/%m/%Y")
     metadata = [
-        f"#profile-title: {path.stem} t.me/ПУСТО",
+        f"#profile-title: {path.stem} https://t.me/vpnrouter1_bot",
         "#profile-update-interval: 1",
-        "#support-url: https://t.me/ПУСТО",
+        "#support-url: https://t.me/vpnrouter1_bot",
         "#profile-web-page-url: https://github.com/ПУСТО",
         f"#announce: t.me/ПУСТО · {len(lines)} configs · last update: {update_label}",
         "#subscription-userinfo: upload=0; download=0; total=0; expire=0",
@@ -431,11 +431,11 @@ def build_info(
 def write_final_files(vless_dir, alive, max_links, update_time):
     vless_dir.mkdir(parents=True, exist_ok=True)
     first_file_links = min(30, max_links)
-    write_profile_subscription(vless_dir / "final_01.txt", alive[:first_file_links], update_time)
+    write_profile_subscription(vless_dir / "All_Final_01.txt", alive[:first_file_links], update_time)
     for index in range(first_file_links, len(alive), max_links):
         part_number = 2 + (index - first_file_links) // max_links
         write_profile_subscription(
-            vless_dir / f"final_{part_number:02d}.txt",
+            vless_dir / f"All_Final_{part_number:02d}.txt",
             alive[index:index + max_links],
             update_time,
         )
@@ -451,9 +451,9 @@ def write_russian_final_files(russia_dir, alive, max_links, update_time):
 
     def write_russian_subscription(path, links):
         metadata = [
-            f"#profile-title: {path.stem} t.me/ПУСТО",
+            f"#profile-title: {path.stem} https://t.me/vpnrouter1_bot",
             "#profile-update-interval: 1",
-            "#support-url: https://t.me/ПУСТО",
+            "#support-url: https://t.me/vpnrouter1_bot",
             "#profile-web-page-url: https://github.com/ПУСТО",
             f"#announce: t.me/ПУСТО · {len(links)} configs · last update: {update_label}",
             "#subscription-userinfo: upload=0; download=0; total=0; expire=0",
@@ -462,20 +462,20 @@ def write_russian_final_files(russia_dir, alive, max_links, update_time):
         write_lines(path, metadata + links)
 
     write_russian_subscription(
-        russia_dir / "rus_final_01.txt",
+        russia_dir / "RUS_Final_01.txt",
         alive[:first_file_links],
     )
     for index in range(first_file_links, len(alive), max_links):
         part_number = 2 + (index - first_file_links) // max_links
         write_russian_subscription(
-            russia_dir / f"rus_final_{part_number:02d}.txt",
+            russia_dir / f"RUS_Final_{part_number:02d}.txt",
             alive[index:index + max_links],
         )
 
 
 def read_final_files(vless_dir):
     links = []
-    for path in sorted(vless_dir.glob("final_*.txt")):
+    for path in sorted(vless_dir.glob("All_Final_*.txt")):
         for line in path.read_text(encoding="utf-8").splitlines():
             value = line.strip()
             if value and not value.startswith("#") and value.lower().startswith("vless://"):
@@ -512,7 +512,7 @@ def build_output(
     # YouTube-capable VLESS files follow the same 30-then-50 layout.
     first_file_links = min(30, max_links)
     write_profile_subscription(
-        vless_dir / "youtube_alive_01.txt",
+        vless_dir / "YouTube_Alive_01.txt",
         youtube_alive[:first_file_links],
         update_time,
     )
@@ -520,7 +520,7 @@ def build_output(
     for index in range(first_file_links, len(youtube_alive), max_links):
         part_number = 2 + (index - first_file_links) // max_links
         part = youtube_alive[index:index + max_links]
-        filename = f"youtube_alive_{part_number:02d}.txt"
+        filename = f"YouTube_Alive_{part_number:02d}.txt"
         write_profile_subscription(vless_dir / filename, part, update_time)
 
     write_subscription(russia_dir / "alive.txt", russian_alive, update_time)
@@ -528,7 +528,7 @@ def build_output(
     write_russian_final_files(russia_dir, russian_alive, max_links, update_time)
 
     write_profile_subscription(
-        other_dir / "trojan_hysteria_01.txt",
+        other_dir / "Hysteria_Trojan__01.txt",
         other_links,
         update_time,
     )
@@ -542,15 +542,15 @@ def build_output(
         f"output/vless/: файлов {len(vless_files)}",
         f"  alive.txt: {len(alive)} рабочих ссылок",
         f"  failed.txt: {len(failed)} нерабочих ссылок",
-        f"  final_*.txt: {len(alive)} ссылок в разбивке для подписки",
-        f"  youtube_alive_*.txt: {len(youtube_alive)} ссылок с доступом к YouTube",
+        f"  All_Final_*.txt: {len(alive)} ссылок в разбивке для подписки",
+        f"  YouTube_Alive_*.txt: {len(youtube_alive)} ссылок с доступом к YouTube",
         f"output/russia/: файлов {len(russia_files)}",
         f"  alive.txt: {len(russian_alive)} рабочих российских ссылок",
         f"  failed.txt: {len(russian_failed)} не прошедших проверку",
-        f"  final_*.txt: {len(russian_alive)} российских ссылок",
+        f"  RUS_Final_*.txt: {len(russian_alive)} российских ссылок",
         "  YouTube: проверка не выполняется",
         f"output/trojan_hysteria/: файлов {len(other_files)}",
-        f"  trojan_hysteria_01.txt: {len(other_links)} ссылок",
+        f"  Hysteria_Trojan__01.txt: {len(other_links)} ссылок",
         "",
     ]
     info_path = stage_dir / "INFO.txt"
@@ -844,7 +844,7 @@ def main():
         write_subscription(vless_stage_dir / "failed.txt", failed, update_time)
         write_final_files(vless_stage_dir, alive, max_links, update_time)
 
-        # Read actual VLESS links back from final_*.txt; no other list feeds YouTube.
+        # Read actual VLESS links back from All_Final_*.txt; no other list feeds YouTube.
         final_links = read_final_files(vless_stage_dir)
         if singbox_enabled and final_links:
             youtube_results = check_all_youtube(
