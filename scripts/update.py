@@ -8,7 +8,6 @@ import socket
 import sys
 import tempfile
 import time
-from collections import Counter
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
@@ -19,7 +18,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 sys.path.insert(0, str(SCRIPT_DIR))
 
 from normalize import normalize_text
-from check_singbox import check_singbox, check_youtube_singbox
+from check_singbox import check_singbox
 
 
 ROOT = SCRIPT_DIR.parent
@@ -247,7 +246,7 @@ def check_all_singbox(links, timeout, binary):
     workers = min(20, max(1, len(links)))
 
     print(
-        f"Starting Sing-Box HTTPS and YouTube checks: {len(links)}"
+        f"Starting Sing-Box HTTPS checks: {len(links)}"
     )
 
     with concurrent.futures.ThreadPoolExecutor(
@@ -270,28 +269,18 @@ def check_all_singbox(links, timeout, binary):
             completed += 1
 
             try:
-                (
-                    ok,
-                    latency,
-                    reason,
-                    youtube_ok,
-                    youtube_reason,
-                ) = future.result()
+                ok, latency, reason = future.result()
 
             except Exception as error:
                 ok = False
                 latency = None
                 reason = str(error)
-                youtube_ok = None
-                youtube_reason = "NOT_TESTED"
 
             results.append((
                 link,
                 ok,
                 latency,
                 reason,
-                youtube_ok,
-                youtube_reason,
             ))
 
             if completed % 10 == 0 or completed == len(links):
@@ -300,40 +289,6 @@ def check_all_singbox(links, timeout, binary):
                 )
 
     return results
-
-
-def check_all_youtube(links, timeout, binary):
-    results = []
-    workers = min(20, max(1, len(links)))
-    print(f"Starting YouTube checks from All_Final_*.txt: {len(links)}")
-    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as executor:
-        futures = {
-            executor.submit(check_youtube_singbox, link, timeout, binary): link
-            for link in links
-        }
-        completed = 0
-        for future in concurrent.futures.as_completed(futures):
-            link = futures[future]
-            completed += 1
-            try:
-                ok, reason = future.result()
-            except Exception as error:
-                ok, reason = False, str(error)
-            results.append((link, ok, reason))
-            if completed % 10 == 0 or completed == len(links):
-                print(f"YouTube progress: {completed}/{len(links)}")
-    return results
-
-
-def youtube_failure_code(reason):
-    """
-    Convert detailed YouTube error text into a short statistics code.
-    """
-
-    if not reason:
-        return "UNKNOWN"
-
-    return reason.split(":", 1)[0].strip() or "UNKNOWN"
 
 
 def write_lines(path, lines):
@@ -385,10 +340,6 @@ def build_info(
     gstatic_only_count,
     cloudflare_only_count,
     neither_endpoint_pass_count,
-    youtube_checked_count,
-    youtube_alive_count,
-    youtube_failed_count,
-    youtube_failure_reasons,
     alive_count,
     failed_count,
 ):
@@ -413,7 +364,6 @@ def build_info(
         f"Cloudflare (HTTP 204): {cloudflare_204_count}",
         f"Оба endpoint прошли: {both_endpoints_pass_count}",
         f"Только Google: {gstatic_only_count} | только Cloudflare: {cloudflare_only_count} | оба не прошли: {neither_endpoint_pass_count}",
-        f"YouTube: проверено {youtube_checked_count} | работает {youtube_alive_count} | не работает {youtube_failed_count}",
         "",
         "ИТОГ",
         f"Рабочих VLESS: {alive_count} | нерабочих: {failed_count}",
@@ -467,20 +417,9 @@ def write_russian_final_files(russia_dir, alive, max_links, update_time):
         )
 
 
-def read_final_files(vless_dir):
-    links = []
-    for path in sorted(vless_dir.glob("All_Final_*.txt")):
-        for line in path.read_text(encoding="utf-8").splitlines():
-            value = line.strip()
-            if value and not value.startswith("#") and value.lower().startswith("vless://"):
-                links.append(value)
-    return links
-
-
 def build_output(
     stage_dir,
     alive,
-    youtube_alive,
     failed,
     russian_alive,
     russian_failed,
@@ -503,20 +442,6 @@ def build_output(
 
     write_final_files(vless_dir, alive, max_links, update_time)
 
-    # YouTube-capable VLESS files follow the same 30-then-50 layout.
-    first_file_links = min(30, max_links)
-    write_profile_subscription(
-        vless_dir / "YouTube_Alive_01.txt",
-        youtube_alive[:first_file_links],
-        update_time,
-    )
-
-    for index in range(first_file_links, len(youtube_alive), max_links):
-        part_number = 2 + (index - first_file_links) // max_links
-        part = youtube_alive[index:index + max_links]
-        filename = f"YouTube_Alive_{part_number:02d}.txt"
-        write_profile_subscription(vless_dir / filename, part, update_time)
-
     write_subscription(russia_dir / "alive.txt", russian_alive, update_time)
     write_subscription(russia_dir / "failed.txt", russian_failed, update_time)
     write_russian_final_files(russia_dir, russian_alive, max_links, update_time)
@@ -537,12 +462,10 @@ def build_output(
         f"  alive.txt: {len(alive)} рабочих ссылок",
         f"  failed.txt: {len(failed)} нерабочих ссылок",
         f"  All_Final_*.txt: {len(alive)} ссылок в разбивке для подписки",
-        f"  YouTube_Alive_*.txt: {len(youtube_alive)} ссылок с доступом к YouTube",
         f"output/russia/: файлов {len(russia_files)}",
         f"  alive.txt: {len(russian_alive)} рабочих российских ссылок",
         f"  failed.txt: {len(russian_failed)} не прошедших проверку",
         f"  RUS_Final_*.txt: {len(russian_alive)} российских ссылок",
-        "  YouTube: проверка не выполняется",
         f"output/trojan_hysteria/: файлов {len(other_files)}",
         f"  Hysteria_Trojan__01.txt: {len(other_links)} ссылок",
         "",
@@ -695,13 +618,6 @@ def main():
     cloudflare_only_count = 0
     neither_endpoint_pass_count = 0
 
-    youtube_checked_count = 0
-    youtube_alive_count = 0
-    youtube_failed_count = 0
-
-    youtube_alive = []
-    youtube_failure_reasons = Counter()
-
     if singbox_enabled:
         tcp_links = [item[0] for item in tcp_alive]
 
@@ -792,7 +708,7 @@ def main():
     print(f"Final working VLESS links: {len(alive)}")
     print(f"Total failed VLESS links: {len(failed)}")
 
-    # Russian servers are validated separately; YouTube is never run for them.
+    # Russian servers are validated separately.
     russian_checked = check_all(russian_unique, timeout)
     russian_tcp_alive = [item for item in russian_checked if item[1]]
     russian_failed = [f"{item[0]}  # TCP_FAILED: {item[3]}" for item in russian_checked if not item[1]]
@@ -838,33 +754,6 @@ def main():
         write_subscription(vless_stage_dir / "failed.txt", failed, update_time)
         write_final_files(vless_stage_dir, alive, max_links, update_time)
 
-        # Read actual VLESS links back from All_Final_*.txt; no other list feeds YouTube.
-        final_links = read_final_files(vless_stage_dir)
-        if singbox_enabled and final_links:
-            youtube_results = check_all_youtube(
-                final_links, singbox_timeout, singbox_binary
-            )
-            youtube_checked_count = len(youtube_results)
-            for link, youtube_ok, youtube_reason in youtube_results:
-                if youtube_ok:
-                    youtube_alive.append(link)
-                else:
-                    youtube_failure_reasons[
-                        youtube_failure_code(youtube_reason)
-                    ] += 1
-            youtube_set = set(youtube_alive)
-            youtube_alive = [link for link in final_links if link in youtube_set]
-            youtube_alive_count = len(youtube_alive)
-            youtube_failed_count = youtube_checked_count - youtube_alive_count
-
-        print(f"YouTube checks performed from final files: {youtube_checked_count}")
-        print(f"YouTube working: {youtube_alive_count}")
-        print(f"YouTube failed: {youtube_failed_count}")
-        if youtube_failure_reasons:
-            print("YouTube failure reasons:")
-            for reason, count in youtube_failure_reasons.most_common():
-                print(f"  {reason}: {count}")
-
         info_text = build_info(
             update_time=update_time,
             sources_total=len(sources),
@@ -885,10 +774,6 @@ def main():
             gstatic_only_count=gstatic_only_count,
             cloudflare_only_count=cloudflare_only_count,
             neither_endpoint_pass_count=neither_endpoint_pass_count,
-            youtube_checked_count=youtube_checked_count,
-            youtube_alive_count=youtube_alive_count,
-            youtube_failed_count=youtube_failed_count,
-            youtube_failure_reasons=youtube_failure_reasons,
             alive_count=len(alive),
             failed_count=len(failed),
         )
@@ -897,13 +782,11 @@ def main():
             "\nРОССИЙСКИЕ VLESS (ОТДЕЛЬНАЯ КАТЕГОРИЯ)\n"
             f"Найдено: {len(russian_unique)} | TCP доступно: {len(russian_tcp_alive)} | "
             f"рабочих после Sing-Box: {len(russian_alive)} | не прошло: {len(russian_failed)}\n"
-            "YouTube: проверка не выполняется\n"
         )
 
         build_output(
             stage_dir,
             alive,
-            youtube_alive,
             failed,
             russian_alive,
             russian_failed,
@@ -920,8 +803,7 @@ def main():
 
     print("Output successfully updated.")
     print(f"Working VLESS links: {len(alive)}")
-    print(f"YouTube-capable VLESS links: {len(youtube_alive)}")
-    print(f"Russian VLESS links (YouTube not tested): {len(russian_alive)}")
+    print(f"Russian VLESS links: {len(russian_alive)}")
     print("Information file created: output/INFO.txt")
 
     # GitHub Actions renders this Markdown in the workflow run Summary tab.
