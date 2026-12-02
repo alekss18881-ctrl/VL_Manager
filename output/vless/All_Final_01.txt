@@ -2,9 +2,36 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 30 configs · last update: 14:21 02/12/2026
+#announce: https://t.me/vpnrouter1_bot · 30 configs · last update: 15:04 02/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
+vless://63fcd1af-02c5-4048-bc03-def26ebe949a@151.101.1.242:443?encryption=none&security=tls&sni=piracy-android.video-streams.org&fp=chrome&alpn=http%2F1.1&allowInsecure=0&type=ws&path=/ws&host=piracy-android.video-streams.org#UnitedStatesBL
+vless://976bc224-0519-4b1e-859d-a487eb442508@151.101.1.242:443?encryption=none&security=tls&sni=barbered-mattocks.video-streams.org&fp=firefox&type=ws&path=/ws&host=barbered-mattocks.video-streams.org#UnitedStatesBL
 vless://98483328-76cf-4c1e-bd36-3a57d88727a9@151.101.193.242:443?encryption=none&security=tls&sni=barbered-mattocks.video-streams.org&fp=firefox&type=ws&path=/ws&host=barbered-mattocks.video-streams.org#UnitedStatesBL
-vless://e43b6051-ee86-43c0-a073-3601f8d3e248@ghosts-spasm.quick-cdn.net:443?encryption=none&security=tls&sni=ghosts-spasm.quick-cdn.net&fp=chrome&alpn=http%2F1.1&type=ws&path=/ws&host=ghosts-spasm.quick-cdn.net#UnitedStatesBL
-vless://63fcd1af-02c5-4048-bc03-def26ebe949a@151.101.1.242:443?encryption=none&security=tl38
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.18.153.10:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.48:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=safari&packetEncoding=xudp&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.18.153.10:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=firefox&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.17.3.81:2052?encryption=none&security=none&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.97.6:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=ios&alpn=http%2F1.1&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@188.114.98.0:443?encryption=none&security=tls&sni=sinavm2.soft10.ir&fp=edge&alpn=http%2F1.1&type=ws&path=/SiNAVM-SiNAVM-SiNAVM-SiNAVM&host=sinavm2.soft10.ir#Anycast-IPBL
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.16.0.1:2052?encryption=none&security=none&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.21:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=android&packetEncoding=xudp&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@172.64.148.69:443?encryption=none&security=tls&sni=senflarelink-node-h4pioc.pages.dev&fp=safari&type=ws&path=/&host=senflarelink-node-h4pioc.pages.dev#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.21:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=edge&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@172.64.148.69:443?encryption=none&security=tls&sni=senflarelink-node-h4pioc.pages.dev&fp=firefox&type=ws&path=/&host=senflarelink-node-h4pioc.pages.dev#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.234:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=edge&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@104.18.32.47:443?encryption=none&security=tls&sni=sinavm2.soft10.ir&fp=chrome&alpn=http%2F1.1&type=ws&path=/SiNAVM-SiNAVM-SiNAVM-SiNAVM&host=sinavm2.soft10.ir#Anycast-IPBL
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.64.150.43:2052?encryption=none&security=none&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@172.64.148.69:443?encryption=none&security=tls&sni=senflarelink-node-h4pioc.pages.dev&fp=edge&type=ws&path=/&host=senflarelink-node-h4pioc.pages.dev#Anycast-IPBL
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@188.114.98.0:443?encryption=none&security=tls&sni=sinavm2.soft10.ir&fp=ios&alpn=http%2F1.1&type=ws&path=/SiNAVM-SiNAVM-SiNAVM-SiNAVM&host=sinavm2.soft10.ir#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.24.0.1:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=safari&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@172.64.155.209:443?encryption=none&security=tls&sni=sinavm2.soft10.ir&fp=edge&type=ws&path=/SiNAVM-SiNAVM-SiNAVM-SiNAVM&host=sinavm2.soft10.ir#Anycast-IPBL
+vless://50414e45-4c5f-5a45-5553-5a447647929f@77.232.140.7:443?encryption=none&security=tls&sni=bbz1x6eau6gs.88bahpu62r.workers.dev&fp=chrome&type=ws&path=/stream/PANEL_ZEUS/5a447647929f&host=bbz1x6eau6gs.88bahpu62r.workers.dev#Anycast-IPBL
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@172.64.155.209:443?encryption=none&security=tls&sni=sinavm2.soft10.ir&fp=chrome&alpn=http%2F1.1&allowInsecure=0&type=ws&path=/SiNAVM-SiNAVM-SiNAVM-SiNAVM&host=sinavm2.soft10.ir#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.6.186:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=firefox&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?encryption=none&security=tls&sni=farsnewsir.pages.dev&fp=chrome&type=ws&path=/&host=farsnewsir.pages.dev#Anycast-IPBL
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@172.64.155.209:443?encryption=none&security=tls&sni=sinavm2.soft10.ir&fp=ios&type=ws&path=/SiNAVM-SiNAVM-SiNAVM-SiNAVM&host=sinavm2.soft10.ir#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.24.0.1:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=firefox&alpn=http%2F1.1&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.6.186:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=safari&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.26.0.1:2052?encryption=none&security=none&packetEncoding=xudp&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.21.63.142:2052?encryption=none&security=none&packetEncoding=xudp&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
