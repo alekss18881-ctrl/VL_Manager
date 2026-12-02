@@ -18,25 +18,21 @@ Google gstatic (2xx): 555
 Cloudflare (HTTP 204): 559
 Оба endpoint прошли: 521
 Только Google: 34 | только Cloudflare: 38 | оба не прошли: 293
-YouTube: проверено 521 | работает 125 | не работает 396
 
 ИТОГ
 Рабочих VLESS: 521 | нерабочих: 414
 
 РОССИЙСКИЕ VLESS (ОТДЕЛЬНАЯ КАТЕГОРИЯ)
 Найдено: 198 | TCP доступно: 188 | рабочих после Sing-Box: 128 | не прошло: 70
-YouTube: проверка не выполняется
 
 СОДЕРЖИМОЕ ПАПОК OUTPUT
 output/vless/: файлов 17
   alive.txt: 521 рабочих ссылок
   failed.txt: 414 нерабочих ссылок
   All_Final_*.txt: 521 ссылок в разбивке для подписки
-  YouTube_Alive_*.txt: 125 ссылок с доступом к YouTube
 output/russia/: файлов 5
   alive.txt: 128 рабочих российских ссылок
   failed.txt: 70 не прошедших проверку
   RUS_Final_*.txt: 128 российских ссылок
-  YouTube: проверка не выполняется
 output/trojan_hysteria/: файлов 1
   Hysteria_Trojan__01.txt: 16 ссылок
