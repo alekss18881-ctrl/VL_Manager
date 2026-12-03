@@ -30,7 +30,7 @@ def make_config(link, socks_port):
 
     security = first(query, "security", "tls" if scheme in ("trojan", "hysteria", "hysteria2", "hy2") else "none").lower()
     server_name = first(query, "sni", host)
-    insecure = first(query, "allowInsecure").lower() in ("1", "true", "yes")
+    insecure = (first(query, "allowInsecure") or first(query, "insecure")).lower() in ("1", "true", "yes")
     fingerprint = first(query, "fp")
     alpn = [part.strip() for part in first(query, "alpn").split(",") if part.strip()]
 
@@ -117,9 +117,9 @@ def make_config(link, socks_port):
             raise ValueError(f"Unsupported Trojan transport: {transport_type}")
 
     elif scheme in ("hysteria2", "hy2"):
-        password = parsed.username or ""
+        password = unquote(parsed.username or "")
         if parsed.password:
-            password += ":" + parsed.password
+            password += ":" + unquote(parsed.password)
         if not password:
             raise ValueError("Hysteria2 password is missing")
         outbound = {
@@ -137,9 +137,9 @@ def make_config(link, socks_port):
                 outbound[target_key] = int(value)
 
     elif scheme == "hysteria":
-        auth = parsed.username or ""
+        auth = unquote(parsed.username or "")
         if parsed.password:
-            auth += ":" + parsed.password
+            auth += ":" + unquote(parsed.password)
         if not auth:
             auth = first(query, "auth")
         if not auth:
