@@ -220,22 +220,20 @@ def write_info(stage_dir, update_time, sources_total, sources_downloaded, source
         f"Trojan/Hysteria: получено {raw_other} | уникальных: {unique_other}",
         "",
         "ПРОВЕРКИ",
-        f"TCP (VLESS + Trojan): проверено {tcp_checked} | доступно {tcp_passed} | не прошло {tcp_failed}",
+        f"TCP (только VLESS): проверено {tcp_checked} | доступно {tcp_passed} | не прошло {tcp_failed}",
         f"Sing-Box VLESS: прошло {singbox_vless_pass} | не прошло {singbox_vless_failed}",
-        f"Sing-Box Trojan: прошло {other_pass.get('trojan', 0)} | не прошло {other_failed.get('trojan', 0)}",
-        f"Sing-Box Hysteria: прошло {other_pass.get('hysteria', 0)} | не прошло {other_failed.get('hysteria', 0)}",
-        f"Hysteria пропущено через TCP-этап: {hysteria_direct}",
+        "Trojan/Hysteria: проверки доступности отключены; конфигурации сохраняются после дедупликации.",
         f"Google gstatic (2xx): {gstatic_pass}",
         f"Cloudflare (HTTP 204): {cloudflare_pass}",
         "",
         "ИТОГ",
         f"Рабочих VLESS: {vless_count} | не прошло Sing-Box: {vless_failed_count}",
-        f"Рабочих Trojan/Hysteria: {other_count} | не прошло Sing-Box: {other_failed_count}",
+        f"Сохранено Trojan/Hysteria без проверки доступности: {other_count}",
         "",
         "СОДЕРЖИМОЕ OUTPUT",
         f"output/vless/: {vless_files} подписочных файлов, {vless_count} рабочих конфигураций и 1 файл Sing-Box failed",
-        f"output/trojan_hysteria/: {other_files} подписочных файлов, {other_count} рабочих конфигураций и 1 файл Sing-Box failed",
-        "В failed-файлы включаются только узлы, которые прошли предварительный этап и не прошли Sing-Box.",
+        f"output/trojan_hysteria/: {other_files} подписочных файлов, {other_count} конфигураций без проверки доступности.",
+        "В failed-файл VLESS включаются только узлы, которые прошли TCP и не прошли Sing-Box.",
         "VLESS XHTTP исключается нормализатором/фильтром; нормализатор не изменялся.",
         "",
     ]
@@ -308,27 +306,23 @@ def main():
     vless_tcp_results = check_all_tcp(unique_vless, tcp_timeout)
     trojan_links = [link for link in unique_raw_other if protocol_of(link) == "trojan"]
     hysteria_links = [link for link in unique_raw_other if protocol_of(link) in {"hysteria", "hysteria2", "hy2"}]
-    trojan_tcp_results = check_all_tcp(trojan_links, tcp_timeout)
-    tcp_pass_links = [item[0] for item in vless_tcp_results + trojan_tcp_results if item[1]]
-    tcp_failed_count = sum(1 for item in vless_tcp_results + trojan_tcp_results if not item[1])
-    tcp_checked_count = len(vless_tcp_results) + len(trojan_tcp_results)
+    tcp_pass_links = [item[0] for item in vless_tcp_results if item[1]]
+    tcp_failed_count = sum(1 for item in vless_tcp_results if not item[1])
+    tcp_checked_count = len(vless_tcp_results)
 
     print(f"Unique VLESS before normalize: {len(unique_raw_vless)}; after normalize/dedup: {len(unique_vless)}")
     print(f"Unique Trojan: {len(trojan_links)}; unique Hysteria: {len(hysteria_links)}")
-    print(f"TCP passed: {len(tcp_pass_links)} / {tcp_checked_count}; TCP failed: {tcp_failed_count}")
-    print(f"Hysteria nodes bypass TCP stage: {len(hysteria_links)}")
+    print(f"VLESS TCP passed: {len(tcp_pass_links)} / {tcp_checked_count}; failed: {tcp_failed_count}")
+    print(f"Trojan/Hysteria saved without availability checks: {len(unique_raw_other)}")
 
     vless_candidates = [link for link in tcp_pass_links if protocol_of(link) == "vless"]
-    trojan_candidates = [link for link in tcp_pass_links if protocol_of(link) == "trojan"]
     vless_alive, vless_failed, vless_results = run_group(vless_candidates, singbox_timeout, binary)
-    trojan_alive, trojan_failed, trojan_results = run_group(trojan_candidates, singbox_timeout, binary)
-    hysteria_alive, hysteria_failed, hysteria_results = run_group(hysteria_links, singbox_timeout, binary)
 
-    other_alive = trojan_alive + hysteria_alive
-    other_alive_results = [item for item in trojan_results + hysteria_results if item[1]]
-    other_alive_results.sort(key=lambda item: (item[2] is None, item[2] if item[2] is not None else float("inf")))
-    other_alive = [item[0] for item in other_alive_results]
-    other_failed = trojan_failed + hysteria_failed
+    # Trojan and Hysteria are retained as collected; no TCP or Sing-Box checks.
+    other_alive = unique_raw_other
+    other_failed = []
+    trojan_results = []
+    hysteria_results = []
 
     def endpoint_counts(results):
         gstatic = cloudflare = 0
@@ -344,11 +338,8 @@ def main():
     gstatic_pass, cloudflare_pass = endpoint_counts(all_results)
     vless_singbox_pass = sum(1 for item in vless_results if item[1])
     vless_singbox_failed = len(vless_failed)
-    other_pass = {
-        "trojan": sum(1 for item in trojan_results if item[1]),
-        "hysteria": sum(1 for item in hysteria_results if item[1]),
-    }
-    other_failed_counts = {"trojan": len(trojan_failed), "hysteria": len(hysteria_failed)}
+    other_pass = {"trojan": 0, "hysteria": 0}
+    other_failed_counts = {"trojan": 0, "hysteria": 0}
 
     if not vless_alive and not other_alive and not vless_failed and not other_failed:
         raise RuntimeError("No nodes reached Sing-Box; previous output preserved.")
@@ -363,8 +354,6 @@ def main():
         other_files = write_chunked_subscriptions(other_dir, "Hysteria_Trojan_", other_alive, max_links, update_time, separator="_")
         # One dedicated Sing-Box-failed file per protocol group; TCP failures are deliberately excluded.
         write_profile_subscription(vless_dir / "All_Final_Failed.txt", vless_failed, update_time)
-        write_profile_subscription(other_dir / "Hysteria_Trojan_Failed.txt", other_failed, update_time)
-
         write_info(
             stage_dir, update_time, len(sources), len(downloaded), source_errors,
             len(raw_vless), len(unique_raw_vless), len(normalized), len(unique_vless),
@@ -381,15 +370,14 @@ def main():
 
     print("Output successfully updated.")
     print(f"VLESS working: {len(vless_alive)}; Sing-Box failed: {len(vless_failed)}")
-    print(f"Trojan/Hysteria working: {len(other_alive)}; Sing-Box failed: {len(other_failed)}")
+    print(f"Trojan/Hysteria saved without checks: {len(other_alive)}")
     summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary_path:
         with open(summary_path, "a", encoding="utf-8") as summary:
             summary.write(f"## Результаты обновления — {update_time}\n\n")
             summary.write(f"VLESS: **{len(vless_alive)}** рабочих, **{len(vless_failed)}** не прошло Sing-Box.\n\n")
-            summary.write(f"Trojan/Hysteria: **{len(other_alive)}** рабочих, **{len(other_failed)}** не прошло Sing-Box.\n\n")
-            summary.write(f"TCP этап (VLESS + Trojan): **{len(tcp_pass_links)}** прошло, **{tcp_failed_count}** отброшено.\n\n")
-            summary.write(f"Hysteria направлено сразу в Sing-Box: **{len(hysteria_links)}**.\n")
+            summary.write(f"Trojan/Hysteria: **{len(other_alive)}** сохранено без проверки доступности.\n\n")
+            summary.write(f"TCP этап (только VLESS): **{len(tcp_pass_links)}** прошло, **{tcp_failed_count}** отброшено.\n")
     print("=== VL_Manager update completed ===")
 
 def publish_output(stage_dir):
