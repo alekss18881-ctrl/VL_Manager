@@ -360,7 +360,7 @@ def main():
         vless_dir = stage_dir / "vless"
         other_dir = stage_dir / "trojan_hysteria"
         vless_files = write_chunked_subscriptions(vless_dir, "All_Final", vless_alive, max_links, update_time)
-        other_files = write_chunked_subscriptions(other_dir, "Hysteria_Trojan_", other_alive, max_links, update_time, separator="")
+        other_files = write_chunked_subscriptions(other_dir, "Hysteria_Trojan_", other_alive, max_links, update_time, separator="_")
         # One dedicated Sing-Box-failed file per protocol group; TCP failures are deliberately excluded.
         write_profile_subscription(vless_dir / "All_Final_Failed.txt", vless_failed, update_time)
         write_profile_subscription(other_dir / "Hysteria_Trojan_Failed.txt", other_failed, update_time)
