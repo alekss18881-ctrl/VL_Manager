@@ -28,7 +28,7 @@ def make_config(link, socks_port):
     if not host:
         raise ValueError("Missing server host")
 
-    security = first(query, "security", "tls" if scheme == "trojan" else "none").lower()
+    security = first(query, "security", "tls" if scheme in ("trojan", "hysteria", "hysteria2", "hy2") else "none").lower()
     server_name = first(query, "sni", host)
     insecure = first(query, "allowInsecure").lower() in ("1", "true", "yes")
     fingerprint = first(query, "fp")
