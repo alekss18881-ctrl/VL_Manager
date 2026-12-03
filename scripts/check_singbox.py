@@ -7,7 +7,7 @@ import subprocess
 import tempfile
 import time
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, unquote, urlsplit
 
 
 
@@ -90,9 +90,9 @@ def make_config(link, socks_port):
             outbound["packet_encoding"] = "xudp"
 
     elif scheme == "trojan":
-        password = parsed.username or ""
+        password = unquote(parsed.username or "")
         if parsed.password:
-            password += ":" + parsed.password
+            password += ":" + unquote(parsed.password)
         if not password:
             raise ValueError("Trojan password is missing")
         outbound = {
