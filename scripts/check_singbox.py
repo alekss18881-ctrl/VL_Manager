@@ -21,118 +21,153 @@ def first(query, key, default=""):
 def make_config(link, socks_port):
     parsed = urlsplit(link)
     query = parse_qs(parsed.query, keep_blank_values=True)
-
+    scheme = parsed.scheme.lower()
     host = parsed.hostname
     port = parsed.port or 443
-    uuid = parsed.username
 
-    if not host or not uuid:
-        raise ValueError("Invalid VLESS address or UUID")
+    if not host:
+        raise ValueError("Missing server host")
 
-    security = first(query, "security", "none").lower()
-    transport_type = first(query, "type", "tcp").lower()
+    security = first(query, "security", "tls" if scheme == "trojan" else "none").lower()
+    server_name = first(query, "sni", host)
+    insecure = first(query, "allowInsecure").lower() in ("1", "true", "yes")
+    fingerprint = first(query, "fp")
+    alpn = [part.strip() for part in first(query, "alpn").split(",") if part.strip()]
 
-    outbound = {
-        "type": "vless",
-        "tag": "proxy",
-        "server": host,
-        "server_port": port,
-        "uuid": uuid,
-    }
+    tls = {"enabled": security != "none", "server_name": server_name}
+    if insecure:
+        tls["insecure"] = True
+    if fingerprint:
+        tls["utls"] = {"enabled": True, "fingerprint": fingerprint}
+    if alpn:
+        tls["alpn"] = alpn
 
-    flow = first(query, "flow")
-    if flow:
-        outbound["flow"] = flow
-
-    if security in ("tls", "reality"):
-        tls = {
+    if security == "reality":
+        public_key = first(query, "pbk")
+        if not public_key:
+            raise ValueError("REALITY public key is missing")
+        tls["reality"] = {
             "enabled": True,
-            "server_name": first(query, "sni", host),
+            "public_key": public_key,
+            "short_id": first(query, "sid"),
         }
 
-        insecure = first(query, "allowInsecure").lower()
-        if insecure in ("1", "true", "yes"):
-            tls["insecure"] = True
+    if scheme == "vless":
+        uuid = parsed.username
+        if not uuid:
+            raise ValueError("Invalid VLESS UUID")
+        outbound = {
+            "type": "vless", "tag": "proxy",
+            "server": host, "server_port": port, "uuid": uuid,
+        }
+        flow = first(query, "flow")
+        if flow:
+            outbound["flow"] = flow
+        if tls["enabled"]:
+            outbound["tls"] = tls
 
-        fingerprint = first(query, "fp")
-        if fingerprint:
-            tls["utls"] = {
-                "enabled": True,
-                "fingerprint": fingerprint,
+        transport_type = first(query, "type", "tcp").lower()
+        path = first(query, "path", "/")
+        host_header = first(query, "host")
+        if transport_type == "ws":
+            transport = {"type": "ws", "path": path}
+            if host_header:
+                transport["headers"] = {"Host": host_header}
+            outbound["transport"] = transport
+        elif transport_type == "grpc":
+            outbound["transport"] = {
+                "type": "grpc", "service_name": first(query, "serviceName"),
             }
+        elif transport_type == "httpupgrade":
+            transport = {"type": "httpupgrade", "path": path}
+            if host_header:
+                transport["headers"] = {"Host": host_header}
+            outbound["transport"] = transport
+        elif transport_type not in ("tcp", ""):
+            raise ValueError(f"Unsupported VLESS transport: {transport_type}")
 
-        alpn = first(query, "alpn")
-        if alpn:
-            tls["alpn"] = [
-                item.strip() for item in alpn.split(",") if item.strip()
-            ]
+        if first(query, "packetEncoding") == "xudp":
+            outbound["packet_encoding"] = "xudp"
 
-        if security == "reality":
-            public_key = first(query, "pbk")
-            if not public_key:
-                raise ValueError("REALITY public key is missing")
-
-            tls["reality"] = {
-                "enabled": True,
-                "public_key": public_key,
-                "short_id": first(query, "sid"),
+    elif scheme == "trojan":
+        password = parsed.username or ""
+        if parsed.password:
+            password += ":" + parsed.password
+        if not password:
+            raise ValueError("Trojan password is missing")
+        outbound = {
+            "type": "trojan", "tag": "proxy",
+            "server": host, "server_port": port,
+            "password": password,
+        }
+        if tls["enabled"]:
+            outbound["tls"] = tls
+        transport_type = first(query, "type", "tcp").lower()
+        if transport_type == "ws":
+            transport = {"type": "ws", "path": first(query, "path", "/")}
+            host_header = first(query, "host")
+            if host_header:
+                transport["headers"] = {"Host": host_header}
+            outbound["transport"] = transport
+        elif transport_type == "grpc":
+            outbound["transport"] = {
+                "type": "grpc", "service_name": first(query, "serviceName"),
             }
+        elif transport_type not in ("tcp", ""):
+            raise ValueError(f"Unsupported Trojan transport: {transport_type}")
 
-        outbound["tls"] = tls
-
-    path = first(query, "path", "/")
-    host_header = first(query, "host")
-
-    if transport_type == "ws":
-        transport = {
-            "type": "ws",
-            "path": path,
+    elif scheme in ("hysteria2", "hy2"):
+        password = parsed.username or ""
+        if parsed.password:
+            password += ":" + parsed.password
+        if not password:
+            raise ValueError("Hysteria2 password is missing")
+        outbound = {
+            "type": "hysteria2", "tag": "proxy",
+            "server": host, "server_port": port,
+            "password": password, "tls": tls,
         }
+        obfs_type = first(query, "obfs")
+        obfs_password = first(query, "obfs-password") or first(query, "obfs_password")
+        if obfs_type:
+            outbound["obfs"] = {"type": obfs_type, "password": obfs_password}
+        for source_key, target_key in (("upmbps", "up_mbps"), ("downmbps", "down_mbps")):
+            value = first(query, source_key)
+            if value:
+                outbound[target_key] = int(value)
 
-        if host_header:
-            transport["headers"] = {"Host": host_header}
-
-        outbound["transport"] = transport
-
-    elif transport_type == "grpc":
-        outbound["transport"] = {
-            "type": "grpc",
-            "service_name": first(query, "serviceName"),
+    elif scheme == "hysteria":
+        auth = parsed.username or ""
+        if parsed.password:
+            auth += ":" + parsed.password
+        if not auth:
+            auth = first(query, "auth")
+        if not auth:
+            raise ValueError("Hysteria auth is missing")
+        outbound = {
+            "type": "hysteria", "tag": "proxy",
+            "server": host, "server_port": port,
+            "auth_str": auth, "tls": tls,
         }
+        for source_key, target_key in (("upmbps", "up_mbps"), ("downmbps", "down_mbps")):
+            value = first(query, source_key)
+            if value:
+                outbound[target_key] = int(value)
+        obfs = first(query, "obfs")
+        if obfs:
+            outbound["obfs"] = obfs
 
-    elif transport_type == "httpupgrade":
-        transport = {
-            "type": "httpupgrade",
-            "path": path,
-        }
-
-        if host_header:
-            transport["headers"] = {"Host": host_header}
-
-        outbound["transport"] = transport
-
-    elif transport_type not in ("tcp", ""):
-        raise ValueError(f"Unsupported transport: {transport_type}")
-
-    packet_encoding = first(query, "packetEncoding")
-    if packet_encoding == "xudp":
-        outbound["packet_encoding"] = "xudp"
+    else:
+        raise ValueError(f"Unsupported protocol: {scheme}")
 
     return {
         "log": {"level": "error"},
         "inbounds": [{
-            "type": "socks",
-            "tag": "socks-in",
-            "listen": "127.0.0.1",
-            "listen_port": socks_port,
+            "type": "socks", "tag": "socks-in",
+            "listen": "127.0.0.1", "listen_port": socks_port,
         }],
-        "outbounds": [
-            outbound,
-            {"type": "direct", "tag": "direct"},
-        ],
-        "route": {
-            "final": "proxy",
-        },
+        "outbounds": [outbound, {"type": "direct", "tag": "direct"}],
+        "route": {"final": "proxy"},
     }
 
 
