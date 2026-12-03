@@ -185,7 +185,7 @@ def write_profile_subscription(path, lines, update_time):
 
 def write_chunked_subscriptions(directory, prefix, links, max_links, update_time, separator="_"):
     directory.mkdir(parents=True, exist_ok=True)
-    first_count = min(30, max_links)
+    first_count = min(200, len(links))
     chunks = []
     if links:
         chunks.append(links[:first_count])
