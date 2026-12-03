@@ -151,8 +151,7 @@ def make_config(link, socks_port):
         }
         for source_key, target_key in (("upmbps", "up_mbps"), ("downmbps", "down_mbps")):
             value = first(query, source_key)
-            if value:
-                outbound[target_key] = int(value)
+            outbound[target_key] = int(value) if value else 100
         obfs = first(query, "obfs")
         if obfs:
             outbound["obfs"] = obfs
