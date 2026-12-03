@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 200 configs · last update: 00:43 04/12/2026
+#announce: https://t.me/vpnrouter1_bot · 200 configs · last update: 02:27 04/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://b84969fc-0d7d-428e-ac67-68feccfa2559@92.242.165.141:8443?sni=speedtestmark.com#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
