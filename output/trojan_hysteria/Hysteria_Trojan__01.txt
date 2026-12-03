@@ -2,7 +2,6 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 1 configs · last update: 13:33 03/12/2026
+#announce: https://t.me/vpnrouter1_bot · 0 configs · last update: 14:00 03/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://97f466b4-e3d7-42f8-9fd8-21f25a9d066e@138.124.254.136:12443?security=tls&sni=crt.onecloudstream.com#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%E2%86%92%20EU%20%F0%9F%87%AA%F0%9F%87%BA

@@ -2,6 +2,23 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 0 configs · last update: 13:33 03/12/2026
+#announce: https://t.me/vpnrouter1_bot · 17 configs · last update: 14:00 03/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
+vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?encryption=none&security=tls&sni=farsnewsir.pages.dev&fp=firefox&packetEncoding=xudp&type=ws&path=/&host=farsnewsir.pages.dev#Anycast-IPBL
+vless://d6f86ea2-e932-4ee8-aa54-e5203d42c173@217.60.57.76:8443?encryption=none&security=reality&sni=glyphs.larchstatic.com&fp=chrome&pbk=17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM&sid=c41e35299956dfb4&flow=xtls-rprx-vision&type=tcp#ItalyCastelMaggioreBL
+vless://9e42c913-9d18-46ba-8017-93bcd6fce6c2@152.53.182.222:8443?encryption=none&security=reality&sni=www.github.com&fp=chrome&pbk=KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU&sid=10e6b484e4ec&flow=xtls-rprx-vision&type=tcp#GermanyBL
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@23.166.88.229:52014?encryption=none&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&flow=xtls-rprx-vision&type=tcp#SwitzerlandBuchsBL
+vless://9e42c913-9d18-46ba-8017-93bcd6fce6c2@152.53.182.222:8443?encryption=none&security=reality&sni=www.github.com&fp=edge&pbk=KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU&sid=10e6b484e4ec&flow=xtls-rprx-vision&type=tcp#GermanyBL
+vless://d29d7c7e-3dc0-4f21-9861-501ffbf936ae@208.69.78.217:2053?encryption=none&security=reality&sni=www.apple.com&fp=edge&pbk=Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU&sid=e5bf7369f94cab43&type=tcp#SwitzerlandZurichBL
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@201.58.178.197:443?encryption=none&security=reality&sni=lesson4.schoolpizorbz.xyz&fp=ios&pbk=EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk&sid=0df067145606c0b0&flow=xtls-rprx-vision&type=tcp#UnitedStatesOremBL
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.168:52014?encryption=none&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&flow=xtls-rprx-vision&type=tcp#SwedenStockholmBL
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@201.58.190.223:443?encryption=none&security=reality&sni=lesson7.schoolpizorbz.xyz&fp=chrome&pbk=GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE&sid=2e3656d5425ca623&flow=xtls-rprx-vision&type=tcp#UnitedStatesOremBL
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@201.58.178.207:443?encryption=none&security=reality&sni=lesson2.schoolpizorbz.xyz&fp=firefox&pbk=S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo&sid=fd417540c0fab072&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#UnitedStatesOremBL
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@201.58.190.223:443?encryption=none&security=reality&sni=lesson7.schoolpizorbz.xyz&fp=ios&pbk=GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE&sid=2e3656d5425ca623&flow=xtls-rprx-vision&type=tcp#UnitedStatesOremBL
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson3.schoolpizorbz.xyz:443?encryption=none&security=reality&sni=lesson3.schoolpizorbz.xyz&fp=edge&pbk=U67AbvM_nYpujvh-oLUAr1uBWOCiAMc_gQ6kcI7Lw1M&sid=fda0df7561508080&flow=xtls-rprx-vision&type=tcp#UnitedStatesOremBL
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson14.schoolpizorbz.xyz:443?encryption=none&security=reality&sni=lesson14.schoolpizorbz.xyz&fp=random&pbk=G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA&sid=d52f9a703c9bf2d9&flow=xtls-rprx-vision&type=tcp#UnitedStatesOremBL
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@leviko-pl1122.shopingggg.ir:443?encryption=none&security=reality&sni=lesson15.schoolpizorbz.xyz&fp=chrome&pbk=Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg&sid=4e1a1a1c3d18869e&flow=xtls-rprx-vision&type=tcp#UnitedStatesNewarkCentralBusinessDistrictBL
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson15.schoolpizorbz.xyz:443?encryption=none&security=reality&sni=lesson15.schoolpizorbz.xyz&fp=firefox&pbk=Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg&sid=4e1a1a1c3d18869e&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#UnitedStatesNewarkCentralBusinessDistrictBL
+vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson2.schoolpizorbz.xyz:443?encryption=none&security=reality&sni=lesson2.schoolpizorbz.xyz&fp=firefox&pbk=S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo&sid=fd417540c0fab072&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#UnitedStatesOremBL
+vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=firefox&packetEncoding=xudp&type=ws&path=/cdn/v3/live&host=st3b6e5.rumedia-cdn.com#GermanyFrankfurtamMainBL
