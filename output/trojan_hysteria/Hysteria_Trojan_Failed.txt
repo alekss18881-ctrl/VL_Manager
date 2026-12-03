@@ -2,6 +2,8 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 0 configs · last update: 05:51 03/12/2026
+#announce: https://t.me/vpnrouter1_bot · 2 configs · last update: 06:23 03/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
+trojan://Lem25eQ-1FMYM-vX2WWg6dc_cR8MZEgT@185.86.147.108:11488?security=tls&sni=newnl.cishosts.org&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D%20VK  # SINGBOX_FAILED: ENDPOINT_CHECK_FAILED: gstatic=ERROR, cloudflare=ERROR; cloudflare_204=no
+trojan://Lem25eQ-1FMYM-vX2WWg6dc_cR8MZEgT@noviy-batallion.birtix-vids.net:11488?type=tcp&security=tls&sni=newnl.cishosts.org&fp=firefox&alpn=h2%2Chttp/1.1#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D%20VK  # SINGBOX_FAILED: ENDPOINT_CHECK_FAILED: gstatic=ERROR, cloudflare=ERROR; cloudflare_204=no
