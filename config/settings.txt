@@ -14,7 +14,7 @@ MAX_LINKS_PER_FILE=50
 # Sort working servers by latency
 SORT_BY_LATENCY=true
 
-# Sing-Box validation is postponed
+# Sing-Box validation is required for final subscriptions
 SINGBOX_VALIDATION=true
 SINGBOX_TIMEOUT=15
 SINGBOX_BINARY=sing-box
