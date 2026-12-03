@@ -2,36 +2,6 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 30 configs · last update: 12:28 03/12/2026
+#announce: https://t.me/vpnrouter1_bot · 0 configs · last update: 13:33 03/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-vless://14c80e0e-f7ce-4991-94fc-99a1db4a9b1e@159.89.87.21:28190?encryption=none&security=reality&sni=aws.amazon.com&fp=safari&pbk=ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno&flow=xtls-rprx-vision&type=tcp#..BL
-vless://cced2d3b-9840-4579-a6b3-5de365f3bf50@epam.com:443?encryption=none&security=tls&sni=wallweb6.pages.dev&fp=chrome&type=ws&path=/&host=wallweb6.pages.dev#Anycast-IPBL
-vless://ae908ff5-f749-402c-af25-e6e9aef4d6bb@45.138.100.248:14430?encryption=none&security=none&type=ws&path=/vless&host=45.138.100.248#UnitedStatesSecaucusBL
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.101.135:52014?encryption=none&security=reality&sni=cloudflare.com&fp=edge&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&flow=xtls-rprx-vision&type=tcp#UnitedStatesFlatlandsBL
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.101.196:52014?encryption=none&security=reality&sni=cloudflare.com&fp=safari&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&flow=xtls-rprx-vision&type=tcp#UnitedStatesFlatlandsBL
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.101.135:52014?encryption=none&security=reality&sni=cloudflare.com&fp=firefox&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&flow=xtls-rprx-vision&type=tcp#UnitedStatesFlatlandsBL
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.101.196:52014?encryption=none&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&flow=xtls-rprx-vision&type=tcp#UnitedStatesFlatlandsBL
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@172.64.148.69:443?encryption=none&security=tls&sni=senflarelink-node-h4pioc.pages.dev&fp=ios&type=ws&path=/&host=senflarelink-node-h4pioc.pages.dev#Anycast-IPBL
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@172.64.148.69:443?encryption=none&security=tls&sni=senflarelink-node-h4pioc.pages.dev&fp=edge&type=ws&path=/&host=senflarelink-node-h4pioc.pages.dev#Anycast-IPBL
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@172.64.148.69:443?encryption=none&security=tls&sni=senflarelink-node-h4pioc.pages.dev&fp=chrome&type=ws&path=/&host=senflarelink-node-h4pioc.pages.dev#Anycast-IPBL
-vless://d4733e5a-5850-4523-942e-f28f82ebf4a9@188.114.98.0:443?encryption=none&security=tls&sni=party-5cn.pages.dev&fp=chrome&type=ws&path=/&host=party-5cn.pages.dev#Anycast-IPBL
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@172.64.148.69:443?encryption=none&security=tls&sni=senflarelink-node-h4pioc.pages.dev&fp=chrome&packetEncoding=xudp&type=ws&path=/&host=senflarelink-node-h4pioc.pages.dev#Anycast-IPBL
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@172.64.148.69:443?encryption=none&security=tls&sni=senflarelink-node-h4pioc.pages.dev&fp=safari&type=ws&path=/&host=senflarelink-node-h4pioc.pages.dev#Anycast-IPBL
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?encryption=none&security=tls&sni=farsnewsir.pages.dev&fp=edge&type=ws&path=/&host=farsnewsir.pages.dev#Anycast-IPBL
-vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@104.17.132.208:2083?encryption=none&security=tls&sni=alphefedo7865.pages.dev&fp=chrome&type=ws&path=/&host=alphefedo7865.pages.dev#Anycast-IPBL
-vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@104.16.250.204:8443?encryption=none&security=tls&sni=alphefedo7865.pages.dev&fp=chrome&type=ws&path=/&host=alphefedo7865.pages.dev#Anycast-IPBL
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?encryption=none&security=tls&sni=farsnewsir.pages.dev&fp=chrome&alpn=http%2F1.1&allowInsecure=0&type=ws&path=/&host=farsnewsir.pages.dev#Anycast-IPBL
-vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@172.64.153.205:2087?encryption=none&security=tls&sni=alphefedo7865.pages.dev&fp=chrome&packetEncoding=xudp&type=ws&path=/&host=alphefedo7865.pages.dev#Anycast-IPBL
-vless://b69cf773-da16-486e-afce-a45b94f998b3@188.114.98.0:443?encryption=none&security=tls&sni=senflarelink-node-7uv.pages.dev&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=senflarelink-node-7uv.pages.dev#Anycast-IPBL
-vless://d4733e5a-5850-4523-942e-f28f82ebf4a9@188.114.98.0:443?encryption=none&security=tls&sni=party-5cn.pages.dev&fp=chrome&allowInsecure=0&type=ws&path=/&host=party-5cn.pages.dev#Anycast-IPBL
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?encryption=none&security=tls&sni=farsnewsir.pages.dev&fp=safari&type=ws&host=farsnewsir.pages.dev#Anycast-IPBL
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@172.64.148.69:443?encryption=none&security=tls&sni=senflarelink-node-h4pioc.pages.dev&fp=firefox&type=ws&path=/&host=senflarelink-node-h4pioc.pages.dev#Anycast-IPBL
-vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@104.26.6.109:2053?encryption=none&security=tls&sni=pilot4f8f.pages.dev&fp=chrome&packetEncoding=xudp&type=ws&path=/&host=pilot4f8f.pages.dev#Anycast-IPBL
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?encryption=none&security=tls&sni=farsnewsir.pages.dev&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=farsnewsir.pages.dev#Anycast-IPBL
-vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@104.17.138.73:2096?encryption=none&security=tls&sni=alphefedo7865.pages.dev&fp=chrome&type=ws&path=/&host=alphefedo7865.pages.dev#Anycast-IPBL
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?encryption=none&security=tls&sni=farsnewsir.pages.dev&fp=ios&type=ws&host=farsnewsir.pages.dev#Anycast-IPBL
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?encryption=none&security=tls&sni=farsnewsir.pages.dev&fp=chrome&type=ws&path=/&host=farsnewsir.pages.dev#Anycast-IPBL
-vless://d4733e5a-5850-4523-942e-f28f82ebf4a9@188.114.98.0:443?encryption=none&security=tls&sni=party-5cn.pages.dev&fp=chrome&packetEncoding=xudp&type=ws&path=/&host=party-5cn.pages.dev#Anycast-IPBL
-vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@104.17.169.7:2096?encryption=none&security=tls&sni=alphefedo7865.pages.dev&fp=chrome&type=ws&path=/&host=alphefedo7865.pages.dev#Anycast-IPBL
-vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@104.26.6.109:2053?encryption=none&security=tls&sni=pilot4f8f.pages.dev&fp=firefox&type=ws&path=/&host=pilot4f8f.pages.dev#Anycast-IPBL
