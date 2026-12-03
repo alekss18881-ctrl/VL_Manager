@@ -377,7 +377,10 @@ def check_singbox(link, timeout=15, binary="sing-box"):
                     "speed_mbps": speed_mbps,
                 }
 
-        latency = (time.perf_counter() - started) * 1000
+        # Use the measured HTTP round-trip through the proxy, not total process runtime.
+        latency = quality.get("http_avg_ms")
+        if latency is None:
+            latency = (time.perf_counter() - started) * 1000
 
         return (
             True,
