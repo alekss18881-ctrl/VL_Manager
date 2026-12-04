@@ -2,18 +2,21 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 12 configs · last update: 15:53 04/12/2026
+#announce: https://t.me/vpnrouter1_bot · 15 configs · last update: 17:59 04/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-vless://cebc5f19-18d9-48e6-9029-fb4b04caf393@45.38.143.210:30584?encryption=none&security=reality&sni=m.vk.com&fp=random&pbk=2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y&sid=67ece882d65d0f1a&type=tcp#LatviaRigaBL
-vless://cebc5f19-18d9-48e6-9029-fb4b04caf393@45.38.143.210:30584?encryption=none&security=reality&sni=m.vk.com&fp=firefox&pbk=2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y&sid=67ece882d65d0f1a&type=tcp#LatviaRigaBL
-vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@5d0319t.nl7.h1clayd.click:443?encryption=none&security=reality&sni=5d0319t.nl7.h1clayd.click&fp=chrome&pbk=l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs&sid=361d0dd59c70516f&type=tcp#TheNetherlandsAmsterdamBL
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.19.164.155:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=edge&packetEncoding=xudp&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
-vless://018a0a24-2004-4a65-9a84-45b90773ba2a@support.zoom.us:80?encryption=none&security=none&type=ws&path=/&host=sg2.encryzon.com#SingaporeSingaporeOutramBL
-vless://cebc5f19-18d9-48e6-9029-fb4b04caf393@45.38.143.210:30584?encryption=none&security=reality&sni=m.vk.com&fp=chrome&pbk=2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y&sid=67ece882d65d0f1a&packetEncoding=xudp&type=tcp#LatviaRigaBL
-vless://d6e78fde-772f-4124-90c6-7d83ff55ee4c@90.156.210.113:443?encryption=none&security=reality&sni=edge.copperkiln.top&fp=ios&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&sid=3f8f63d4b2a5226f&flow=xtls-rprx-vision&type=tcp#Anycast-IPCIDR
-vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?encryption=none&security=none&type=ws&path=/&host=uae.unixzone.us#UnitedArabEmiratesDubaiBL
-vless://de541dcc-653b-42a9-9609-ce3646cb81d1@159.194.229.179:443?encryption=none&security=reality&sni=static.rutube.ru&fp=safari&pbk=zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno&flow=xtls-rprx-vision&type=tcp#RussiaStPetersburgBL
-vless://06ec3898-f952-52a5-8547-51ae1e6f0a62@104.171.135.229:443?encryption=none&security=reality&sni=absolute-disaster.org&fp=chrome&pbk=mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0&flow=xtls-rprx-vision&type=tcp#TheNetherlandsEnschedeBL
-vless://4e2534df-7edd-40a7-9da9-9e8eb80cd4e9@46.149.68.20:2101?encryption=none&security=reality&sni=ads.x5.ru&fp=edge&pbk=4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U&sid=af6bd9c40ec3b19b&flow=xtls-rprx-vision&type=tcp#FinlandCIDR
-vless://45e72885-29f1-4c0c-9438-25bf94be843f@153.51.181.39:8550?encryption=none&security=reality&sni=www.canon.com&fp=safari&pbk=SbNcYqt9YZq-FFVh0IytuCu8xGr60p649qf4VR9ju1o&sid=70ccef1c&type=tcp#LatviaCIDR
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@3.66-02.kdns.fr:443?encryption=none&security=tls&sni=3.66-02.kdns.fr&fp=chrome&type=httpupgrade&path=/75ORQgNr6jZIslIsSj&host=3.66-02.kdns.fr#UnitedStatesSecaucusBL
+vless://1af36694-b548-4b18-89a0-bc076eab4ed7@178.172.227.124:10444?encryption=none&security=reality&sni=ads.x5.ru&fp=safari&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#BelarusBolshoyeStiklevoBL
+vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@kir3.crackerbinam.org:56026?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&sid=99676967e6867063&packetEncoding=xudp&type=tcp#VietnamQunBaBL
+vless://1af36694-b548-4b18-89a0-bc076eab4ed7@178.172.227.124:10444?encryption=none&security=reality&sni=ads.x5.ru&fp=ios&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff&flow=xtls-rprx-vision&type=tcp#BelarusBolshoyeStiklevoBL
+vless://1af36694-b548-4b18-89a0-bc076eab4ed7@178.172.227.124:10444?encryption=none&security=reality&sni=ads.x5.ru&fp=random&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff&flow=xtls-rprx-vision&type=tcp#BelarusBolshoyeStiklevoBL
+vless://1af36694-b548-4b18-89a0-bc076eab4ed7@178.172.227.124:10444?encryption=none&security=reality&sni=ads.x5.ru&fp=firefox&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff&flow=xtls-rprx-vision&type=tcp#BelarusBolshoyeStiklevoBL
+vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?encryption=none&security=tls&sni=45.145.56.78&fp=edge&alpn=http%2F1.1&type=grpc#GermanyFrankfurtamMainInnenstadtIBL
+vless://62713f49-9138-410b-b249-7a53c843c5d2@5.23.53.44:443?encryption=none&security=tls&sni=baza221.wba-pn.ru&fp=firefox&type=ws&path=/#TheNetherlandsCIDR
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.156.147:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=firefox&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://a39d759f-e24f-4be1-b6d4-2829c40a7621@157.22.192.226:8445?encryption=none&security=reality&sni=cdn.pl9.h1clayd.click&fp=chrome&pbk=KYtJJ_vpgfSod4XHA1vFE4_xe5nABx5_jel5P-asd2U&sid=022706ea9525069e&flow=xtls-rprx-vision&type=tcp#PolandCIDR
+vless://d6e78fde-772f-4124-90c6-7d83ff55ee4c@90.156.210.113:443?encryption=none&security=reality&sni=edge.copperkiln.top&fp=ios&pbk=_qqNAJTeout0pIp1JdGbxHYEQjJdKaWkMWOeFa7uchM&sid=3f8f63d4b2a5226f&flow=xtls-rprx-vision&type=tcp#UnitedStatesCIDR
+vless://a39d759f-e24f-4be1-b6d4-2829c40a7621@157.22.192.226:8445?encryption=none&security=reality&sni=cdn.pl9.h1clayd.click&fp=firefox&pbk=KYtJJ_vpgfSod4XHA1vFE4_xe5nABx5_jel5P-asd2U&sid=022706ea9525069e&flow=xtls-rprx-vision&type=tcp#PolandCIDR
+vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa&flow=xtls-rprx-vision&type=tcp#LatviaRigaBL
+vless://06a5afa1-2bbc-a5d1-1770-becd1089c636@13.140.253.35:443?encryption=none&security=tls&sni=xray-dmr3b3hy-calm-maple-7.cloady.io&fp=chrome&type=ws&path=/0175469f14317d82&host=xray-dmr3b3hy-calm-maple-7.cloady.io#Anycast-IPBL
+vless://ccfeb51c-4d82-498c-a35a-d5681e2e17ef@212.115.55.88:8443?encryption=none&security=tls&sni=lesnoy-cherdak.duckdns.org&fp=edge&type=grpc&serviceName=vless-grpc-reality#..BL
