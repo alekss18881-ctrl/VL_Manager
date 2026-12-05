@@ -1,0 +1,13 @@
+#profile-title: All_Final_05
+#profile-update-interval: 1
+#support-url: https://t.me/vpnrouter1_bot
+#profile-web-page-url: https://github.com/ПУСТО
+#announce: https://t.me/vpnrouter1_bot · 6 configs · last update: 08:45 05/12/2026
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+
+vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@103.163.24.22:56026?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&sid=99676967e6867063&type=tcp#VietnamQunBaBL
+vless://9654f1a9-8dbc-4897-85ea-c077a52b3857@185.71.216.94:2195?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=OKksVHWL5JepTv7if7Ta_L_7vn8OxW0INwV71HJM1jI&sid=3869d49a9a79e06a&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#SpainMadridBL
+vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@kir3.crackerbinam.org:56026?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&sid=99676967e6867063&type=tcp#VietnamQunBaBL
+vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@kir3.crackerbinam.org:56026?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&sid=99676967e6867063&packetEncoding=xudp&type=tcp#VietnamQunBaBL
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.67.146.84:2052?encryption=none&security=none&packetEncoding=xudp&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://6bd1d88f-0a26-4d21-b325-15d85120b883@sw-api.telemetryapi.org:443?encryption=none&security=tls&sni=sw-api.telemetryapi.org&fp=firefox&alpn=http%2F1.1&allowInsecure=0&type=ws&path=/api/v2/client/session/connect#Anycast-IPCIDR
