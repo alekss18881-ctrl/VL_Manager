@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 172 configs · last update: 01:30 06/12/2026
+#announce: https://t.me/vpnrouter1_bot · 174 configs · last update: 02:25 06/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.56.187.52:443?sni=ex.physics.rest&fp=firefox#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5BBL%5D
@@ -167,13 +167,15 @@ trojan://5GLNLmNZFM@159.194.246.98:2083?security=tls&sni=159.194.246.98&alpn=h2&
 trojan://5GLNLmNZFM@159.194.246.98:2095?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%7C%20%5BBL%5D
 trojan://5GLNLmNZFM@159.194.246.98:2053?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5BBL%5D
 trojan://5GLNLmNZFM@159.194.246.98:2097?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
-hysteria2://dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8@82.148.20.95:443?security=tls&sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-hysteria2://cae9b12d-a79c-43bb-bc27-5e55aa954d0b@31.77.173.243:443?security=tls&sni=ru01.botovod.space&alpn=h2%2Ch3&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D
-hysteria2://cae9b12d-a79c-43bb-bc27-5e55aa954d0b@31.77.173.243:443?sni=ru01.botovod.space&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D
+hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@185.193.90.31:443?sni=vpn.line.sdcsduhsdhfgsdf.ru&hop_interval=10#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+hysteria2://41edb44c8e@103.88.243.142:11592/?insecure=1#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=103.88.243.142#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124.21freedom.net#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@95.143.188.225:443?sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%B1%20%F0%9F%87%A9%F0%9F%87%AA%20%5B%2ACIDR%5D
+hysteria2://dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8@82.148.20.95:443?headerType=none&encryption=none&sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%B1%20%F0%9F%87%A9%F0%9F%87%AA%20%5B%2ACIDR%5D
+hysteria2://dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8@vpn.line.sdcsduhsdhfgsdf.ru:443/?hop_interval=10&sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%B1%20%F0%9F%87%A9%F0%9F%87%AA%20%5B%2ACIDR%5D
 hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@vpn2.line.sdcsduhsdhfgsdf.ru:443/?hop_interval=10&sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%5B%2ACIDR%5D
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@92.38.139.72:2053?security=tls&sni=hkk-2-8hhh.ccc3cosmo.top&fp=safari&type=ws&host=hkk-2-8hhh.ccc3cosmo.top&path=/images#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B%2ACIDR%5D
+trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@92.38.139.72:2053?type=ws&headerType=none&security=tls&encryption=none&sni=hkk-2-8hhh.ccc3cosmo.top&fp=safari&path=%2Fimages&host=hkk-2-8hhh.ccc3cosmo.top#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%5B%2ACIDR%5D
 trojan://5GLNLmNZFM@159.194.246.98:8443?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%B7%20%5B%2ACIDR%5D
 trojan://5GLNLmNZFM@159.194.246.98:2097?allowInsecure=1&insecure=1&type=tcp&security=tls&fp=ios&alpn=h2#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D
