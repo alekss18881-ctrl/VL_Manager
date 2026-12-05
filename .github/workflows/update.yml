@@ -52,6 +52,9 @@ jobs:
 
           sing-box version
 
+      - name: Deduplicate manual CHECK list
+        run: python scripts/deduplicate_check.py
+
       - name: Run VL_Manager
         run: python scripts/update.py
 
@@ -70,7 +73,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add state/last_successful_update.txt output/
+          git add state/last_successful_update.txt output/ temp/CHECK.txt
 
           if git diff --cached --quiet; then
             echo "No changes to publish."
