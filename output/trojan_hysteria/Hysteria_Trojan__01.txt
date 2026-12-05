@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 162 configs · last update: 19:37 05/12/2026
+#announce: https://t.me/vpnrouter1_bot · 154 configs · last update: 20:35 05/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://b71c9fb5-fcdd-427e-816a-15dd2e511829@kz1.my-cdn.org:443/#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5BBL%5D
@@ -152,18 +152,10 @@ trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?type=tcp&secur
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t06.emfast.top:3756?type=tcp&security=tls&sni=t06.emfast.top#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?type=tcp&security=tls&fp=chrome&sni=t07.emfast.top#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t07.emfast.top:8620?type=tcp&security=tls&sni=t07.emfast.top#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
-hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@84.38.184.96:443?sni=vpn.line.sdcsduhsdhfgsdf.ru&hop_interval=10#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-hysteria2://dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8@185.137.234.123:443?sni=vpn.line.sdcsduhsdhfgsdf.ru&hop_interval=10#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://58552de5-797c-4801-9e6f-dab42ff4ccd4@189.74.114.48:54183?sni=outh.yandex-cloud.org#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
 hysteria2://41edb44c8e@103.88.243.142:11592/?insecure=1#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=103.88.243.142#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124.21freedom.net#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@vpn2.line.sdcsduhsdhfgsdf.ru:443/?hop_interval=10&sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%B1%20%F0%9F%87%A9%F0%9F%87%AA%20%5B%2ACIDR%5D
-trojan://k5QGs7gfCjxv5RrTJYdr_qygdExpKj15@185.86.145.134:2222?security=tls&sni=vkc.secured-by-tenzo.sbs&alpn=h2%2Chttp%2F1.1&fp=edge#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D%20VK
-trojan://Bo6PA5Fc4Ezqnbbmej1nEVUW0HrE2W71@185.86.147.171:2223?security=tls&sni=vkc9.secured-by-tenzo.sbs&alpn=http%2F1.1&fp=edge#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%5B%2ACIDR%5D%20VK
-trojan://5GLNLmNZFM@159.194.246.98:2083?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D
-trojan://5GLNLmNZFM@159.194.246.98:8443?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%B7%20%5B%2ACIDR%5D
-trojan://5GLNLmNZFM@159.194.246.98:2095?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%5B%2ACIDR%5D
-trojan://5GLNLmNZFM@159.194.246.98:2053?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20%5B%2ACIDR%5D
-trojan://5GLNLmNZFM@159.194.246.98:2097?security=tls&fp=ios&sni=159.194.246.98&alpn=h2#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D
+trojan://5GLNLmNZFM@159.194.246.98:2097?allowInsecure=1&insecure=1&type=tcp&security=tls&fp=ios&alpn=h2#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
