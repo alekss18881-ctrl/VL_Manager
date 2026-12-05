@@ -1,0 +1,57 @@
+#profile-title: All_Final_05
+#profile-update-interval: 1
+#support-url: https://t.me/vpnrouter1_bot
+#profile-web-page-url: https://github.com/ПУСТО
+#announce: https://t.me/vpnrouter1_bot · 50 configs · last update: 06:50 05/12/2026
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+
+vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.158.198.2:443?encryption=none&security=tls&sni=dkfsoyk9ju2as.cloudfront.net&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=dkfsoyk9ju2as.cloudfront.net#FranceBL
+vless://e3f0c894-0f76-4683-a751-6a93da8fd14d@206.206.78.36:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=random&pbk=UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ&sid=133a3f10a1581047&flow=xtls-rprx-vision&type=tcp#SingaporeSingaporeBL
+vless://7a42d986-f0b8-46e7-82cf-9516e168a613@108.158.198.2:443?encryption=none&security=tls&sni=dkfsoyk9ju2as.cloudfront.net&fp=chrome&type=ws&path=/&host=dkfsoyk9ju2as.cloudfront.net#FranceBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.6.186:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=safari&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@172.67.146.30:443?encryption=none&security=tls&sni=3.66-02.kdns.fr&fp=firefox&allowInsecure=0&type=httpupgrade&path=/75ORQgNr6jZIslIsSj&host=3.66-02.kdns.fr#UnitedStatesSecaucusBL
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xinnusvpn.duckdns.org:8443?encryption=none&security=tls&sni=xinnusvpn.duckdns.org&fp=random&type=ws&path=/wsnl&host=xinnusvpn.duckdns.org#TheNetherlandsAmsterdamBL
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8563?encryption=none&security=reality&sni=www.lg.com&fp=firefox&pbk=BedNqqwPOEksE1OsE-YSEzHILT7F21f2v2xXRO-Txk8&sid=e4eb6096&type=tcp#JapanCIDRYA
+vless://71fc1517-a797-459d-9b01-ab495dbe17e6@z3ph.mediastok.shop:2409?encryption=none&security=reality&sni=z3ph.mediastok.shop&fp=firefox&pbk=eqWWZM3cGV_71px_7TvdqJOrGfonr1apQ8E0cCwSwj4&sid=85a933120af08de3&flow=xtls-rprx-vision&type=tcp#AustraliaHaymarketBL
+vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=chrome&allowInsecure=0&type=ws&path=/cdn/v3/live#GermanyFrankfurtamMainBL
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@172.67.146.30:443?encryption=none&security=tls&sni=3.66-02.kdns.fr&fp=chrome&allowInsecure=0&type=httpupgrade&path=/75ORQgNr6jZIslIsSj&host=3.66-02.kdns.fr#UnitedStatesSecaucusBL
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@172.67.146.30:443?encryption=none&security=tls&sni=3.66-02.kdns.fr&fp=firefox&type=httpupgrade&path=/75ORQgNr6jZIslIsSj#UnitedStatesSecaucusBL
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@104.18.32.47:443?encryption=none&security=tls&sni=sinavm2.soft10.ir&fp=chrome&packetEncoding=xudp&type=ws&path=/SiNAVM-SiNAVM-SiNAVM-SiNAVM&host=sinavm2.soft10.ir#Anycast-IPBL
+vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.20.160.11:443?encryption=none&security=tls&sni=uk1.connectsuite.org&fp=chrome&type=ws&path=/cdn-cgi/ws#UnitedKingdomBL
+vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=edge&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa&flow=xtls-rprx-vision&type=tcp#..BL
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@3.66-02.kdns.fr:443?encryption=none&security=tls&sni=3.66-02.kdns.fr&fp=chrome&type=httpupgrade&path=/75ORQgNr6jZIslIsSj&host=3.66-02.kdns.fr#UnitedStatesSecaucusBL
+vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?encryption=none&security=none&type=ws&path=/worryfree&host=sg-vless-ws.bypass.id#Anycast-IPBL
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@eu02.123450908.xyz:2052?encryption=none&security=none&type=ws&path=/rain1226#Anycast-IPBL
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@chatgpt.com:443?encryption=none&security=tls&sni=sinavm2.soft10.ir&fp=chrome&alpn=http%2F1.1&allowInsecure=0&type=ws&path=/SiNAVM-SiNAVM-SiNAVM-SiNAVM&host=sinavm2.soft10.ir#Anycast-IPBL
+vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.20.160.11:443?encryption=none&security=tls&sni=uk1.connectsuite.org&fp=chrome&type=ws&path=/cdn-cgi/ws&host=uk1.connectsuite.org#UnitedKingdomBL
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xinnusvpn.duckdns.org:8443?encryption=none&security=tls&sni=xinnusvpn.duckdns.org&fp=safari&type=ws&path=/wsnl&host=xinnusvpn.duckdns.org#TheNetherlandsAmsterdamBL
+vless://2694d829-e345-4e3a-9a46-1d38f894a1f7@168.113.142.108:443?encryption=none&security=reality&sni=su9czwrl.staticbay.sbs&fp=firefox&pbk=fJnm6-PhJGSwHaAdJOzXkYOfCPPCWSlaZrtfm1XsqhA&flow=xtls-rprx-vision&type=tcp#PolandCIDR
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@eu02.123450908.xyz:2052?encryption=none&security=none&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xinnusvpn.duckdns.org:8443?encryption=none&security=tls&sni=xinnusvpn.duckdns.org&fp=chrome&type=ws&path=/wsnl&host=xinnusvpn.duckdns.org#TheNetherlandsAmsterdamBL
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@172.64.155.209:443?encryption=none&security=tls&sni=sinavm2.soft10.ir&fp=chrome&alpn=http%2F1.1&allowInsecure=0&type=ws&path=/SiNAVM-SiNAVM-SiNAVM-SiNAVM&host=sinavm2.soft10.ir#Anycast-IPBL
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@104.21.28.121:443?encryption=none&security=tls&sni=3.66-02.kdns.fr&fp=firefox&type=httpupgrade&path=/75ORQgNr6jZIslIsSj&host=3.66-02.kdns.fr#UnitedStatesSecaucusBL
+vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=safari&type=ws&path=/cdn/v3/live#GermanyFrankfurtamMainBL
+vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?encryption=none&security=none&type=ws&path=/&host=uae.unixzone.us#UnitedArabEmiratesDubaiBL
+vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=chrome&type=ws&path=/cdn/v3/live#GermanyFrankfurtamMainBL
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@104.21.28.121:443?encryption=none&security=tls&sni=3.66-02.kdns.fr&fp=chrome&type=httpupgrade&path=/75ORQgNr6jZIslIsSj&host=3.66-02.kdns.fr#UnitedStatesSecaucusBL
+vless://3b91c6b2-d867-43ff-be4b-5d0fea797110@gery.dimoby.ir:80?encryption=none&security=none&type=ws&path=/WEbSOCKLET#GermanyFalkensteinBL
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@c10820t.pl4.nodegate.club:443?encryption=none&security=reality&sni=c10820t.pl4.nodegate.club&fp=firefox&pbk=8mXna7evG9bYY3sTyHepKjV7j4L6zRHf3tzq8stdSDs&sid=e156d146d84694bc&type=tcp#IsraelTelAvivBL
+vless://8c0676ea-ac9f-4de5-9c6f-b0de31e38704@83.141.70.167:443?encryption=none&security=reality&sni=ch.primarymaster.online&fp=firefox&pbk=rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY&sid=8b8dd8a1c0c468d3&flow=xtls-rprx-vision&type=tcp#SwitzerlandZurichBL
+vless://8b17beac-b143-447d-aa68-14cbb121a602@8.217.1.203:8443?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38&sid=0bf55f64&flow=xtls-rprx-vision&type=tcp#HongKongHongKongBL
+vless://39947382-3212-41c9-bc3a-589574ac8b23@uae.unixzone.us:22573?encryption=none&security=none&packetEncoding=xudp&type=ws&path=/&host=uae.unixzone.us#UnitedArabEmiratesDubaiBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.97.6:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&alpn=http%2F1.1&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.96.3:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&alpn=http%2F1.1&allowInsecure=0&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://06a5afa1-2bbc-a5d1-1770-becd1089c636@xray-dmr3b3hy-calm-maple-7.cloady.io:443?encryption=none&security=tls&sni=xray-dmr3b3hy-calm-maple-7.cloady.io&fp=chrome&packetEncoding=xudp&type=ws&path=/0175469f14317d82&host=xray-dmr3b3hy-calm-maple-7.cloady.io#Anycast-IPBL
+vless://06a5afa1-2bbc-a5d1-1770-becd1089c636@xray-dmr3b3hy-calm-maple-7.cloady.io:443?encryption=none&security=tls&sni=xray-dmr3b3hy-calm-maple-7.cloady.io&fp=chrome&allowInsecure=0&type=ws&path=/0175469f14317d82#Anycast-IPBL
+vless://06a5afa1-2bbc-a5d1-1770-becd1089c636@xray-dmr3b3hy-calm-maple-7.cloady.io:443?encryption=none&security=tls&sni=xray-dmr3b3hy-calm-maple-7.cloady.io&fp=chrome&type=ws&path=/0175469f14317d82#Anycast-IPBL
+vless://74821d64-581c-4461-b92d-d61827ab7452@185.71.216.177:2088?encryption=none&security=reality&sni=www.apple.com&fp=firefox&pbk=bvG7GBU_gOKuBuAagnC07EbQZ_2tJ8OhBNSVGkHSugo&sid=66d62ef550107695&flow=xtls-rprx-vision&type=tcp#UnitedStatesRedondoBeachBL
+vless://e1eaef08-e4ff-4843-9926-c0c84a034bad@185.71.216.177:2089?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34&sid=deccc6fac1ddb0ff&flow=xtls-rprx-vision&type=tcp#UnitedStatesNewYorkBL
+vless://128bd8ad-4f6c-4d70-af13-15a2cec331d2@185.71.216.177:2194?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs&sid=55986a94e2228791&flow=xtls-rprx-vision&type=tcp#GermanyFrankfurtamMainBL
+vless://8b17beac-b143-447d-aa68-14cbb121a602@8.217.1.203:8443?encryption=none&security=reality&sni=www.apple.com&fp=random&pbk=74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38&sid=0bf55f64&flow=xtls-rprx-vision&type=tcp#HongKongHongKongBL
+vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?encryption=none&security=reality&sni=tradingview.com&fp=chrome&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&sid=8f3c6e2a1b5d4f09&flow=xtls-rprx-vision&type=tcp#GermanyFrankfurtamMainBL
+vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=safari&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&sid=fa3ea655619a3e78&flow=xtls-rprx-vision&type=tcp#PolandGdanskBL
+vless://7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311@188.114.97.1:443?encryption=none&security=tls&sni=orc.a56.me&fp=chrome&type=ws&path=/cdnws&host=orc.a56.me#ThailandChonBuriBL
+vless://85efb161-05b3-4329-a061-4a9acf11cd0c@62.60.233.117:443?encryption=none&security=reality&sni=mctr.67resserv67.info&fp=firefox&pbk=rbabRYUJcimjaFOVs_pJjg4e1iD4q6BcN996YKx6PCM&sid=7a783e55a35f6335&flow=xtls-rprx-vision&type=tcp#CanadaTorontoBL
+vless://f131d292-d3c2-42b3-bcea-f9712c31b303@185.71.216.177:2090?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk&sid=bb472a184677af64&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#UnitedStatesNewYorkBL
+vless://128bd8ad-4f6c-4d70-af13-15a2cec331d2@185.71.216.177:2194?encryption=none&security=reality&sni=www.apple.com&fp=firefox&pbk=jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs&sid=55986a94e2228791&flow=xtls-rprx-vision&type=tcp#GermanyFrankfurtamMainBL
+vless://f131d292-d3c2-42b3-bcea-f9712c31b303@185.71.216.177:2090?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk&sid=bb472a184677af64&flow=xtls-rprx-vision&type=tcp#UnitedStatesNewYorkBL
