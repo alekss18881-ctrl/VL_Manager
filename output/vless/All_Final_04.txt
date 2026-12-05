@@ -1,0 +1,11 @@
+#profile-title: All_Final_04
+#profile-update-interval: 1
+#support-url: https://t.me/vpnrouter1_bot
+#profile-web-page-url: https://github.com/ПУСТО
+#announce: https://t.me/vpnrouter1_bot · 4 configs · last update: 13:45 05/12/2026
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@188.114.98.0:443?encryption=none&security=tls&sni=sinavm2.soft10.ir&fp=chrome&type=ws&path=/SiNAVM-SiNAVM-SiNAVM-SiNAVM&host=sinavm2.soft10.ir#Anycast-IPBL
+vless://55b3fd10-3658-40a2-8951-ec90932d1d30@172.64.155.209:443?encryption=none&security=tls&sni=sinavm2.soft10.ir&fp=safari&type=ws&path=/SiNAVM-SiNAVM-SiNAVM-SiNAVM&host=sinavm2.soft10.ir#Anycast-IPBL
+vless://6bd1d88f-0a26-4d21-b325-15d85120b883@185.178.208.167:443?encryption=none&security=tls&sni=sw-api.telemetryapi.org&fp=chrome&alpn=http%2F1.1&type=ws&path=/api/v2/client/session/connect&host=sw-api.telemetryapi.org#UnitedStatesCIDR
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.18.0.181:2052?encryption=none&security=none&packetEncoding=xudp&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
