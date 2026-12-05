@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 42 configs · last update: 03:43 05/12/2026
+#announce: https://t.me/vpnrouter1_bot · 42 configs · last update: 05:13 05/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?insecure=1&sni=off#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
