@@ -9,7 +9,7 @@ sys.path.insert(0, str(SCRIPT_DIR))
 from update import dedup_key
 
 CHECK_FILE = SCRIPT_DIR.parent / "temp" / "CHECK.txt"
-LINK_RE = re.compile(r"(?:vless|trojan|hysteria2?|hy2)://[^\s"'<>]+", re.IGNORECASE)
+LINK_RE = re.compile(r"""(?:vless|trojan|hysteria2?|hy2)://[^\s"'<>]+""", re.IGNORECASE)
 
 
 def main():
