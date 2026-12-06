@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Deduplicate temp/CHECK.txt and refresh its key-count/update-time header."""
+"""Safely deduplicate temp/CHECK.txt and refresh its metadata."""
 import re
 import sys
 from datetime import datetime
@@ -12,6 +12,7 @@ from update import dedup_key
 
 CHECK_FILE = SCRIPT_DIR.parent / "temp" / "CHECK.txt"
 LINK_RE = re.compile(r"""(?:vless|trojan|hysteria2?|hy2)://[^\s"'<>]+""", re.IGNORECASE)
+ERROR_SUFFIX_RE = re.compile(r"%20%20%23%20SINGBOX_FAILED:.*$", re.IGNORECASE)
 ANNOUNCE_PREFIX = "#announce: https://t.me/vpnrouter1_bot"
 
 
@@ -26,6 +27,7 @@ def main():
     removed = 0
 
     for line in original.splitlines():
+        # Keep metadata and ordinary text exactly as separate lines.
         matches = list(LINK_RE.finditer(line))
         if not matches:
             output.append(line)
@@ -37,6 +39,9 @@ def main():
 
         for match in matches:
             link = match.group(0)
+            # Remove Sing-Box diagnostic text that was accidentally URL-encoded
+            # into the display fragment by an earlier export.
+            link = ERROR_SUFFIX_RE.sub("", link)
             key = dedup_key(link)
             if key in seen:
                 removed += 1
@@ -48,10 +53,9 @@ def main():
     announce = f"{ANNOUNCE_PREFIX} · {len(seen)} configs · last update: {update_label}"
     stats = f"#check-info: keys={len(seen)} | last-update={update_label}"
 
-    # Refresh metadata in place; add missing metadata directly after the profile header.
+    metadata = []
     announce_written = False
     stats_written = False
-    metadata = []
     for line in output:
         if line.startswith("#announce:"):
             if not announce_written:
@@ -64,15 +68,19 @@ def main():
         else:
             metadata.append(line)
 
-    insert_at = next((i + 1 for i, line in enumerate(metadata)
-                      if line.startswith("#profile-update-interval:")), len(metadata))
+    insert_at = next(
+        (i + 1 for i, line in enumerate(metadata)
+         if line.startswith("#profile-update-interval:")),
+        len(metadata),
+    )
     if not announce_written:
         metadata.insert(insert_at, announce)
         insert_at += 1
     if not stats_written:
         metadata.insert(insert_at, stats)
 
-    result = "\\n".join(metadata) + ("\\n" if metadata else "")
+    # IMPORTANT: real newline characters, not the two literal characters "\\n".
+    result = "\n".join(metadata) + ("\n" if metadata else "")
     if result != original:
         CHECK_FILE.write_text(result, encoding="utf-8")
     print(f"CHECK.txt: removed {removed} duplicates; {len(seen)} unique keys; updated {update_label}.")
