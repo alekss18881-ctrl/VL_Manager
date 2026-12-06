@@ -1,0 +1,57 @@
+#profile-title: All_Final_12
+#profile-update-interval: 1
+#support-url: https://t.me/vpnrouter1_bot
+#profile-web-page-url: https://github.com/ПУСТО
+#announce: https://t.me/vpnrouter1_bot · 50 configs · last update: 09:51 06/12/2026
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+
+vless://f961f022-999a-4ab0-b875-d19c03ad2c1c@leviko-ru0432.shopingggg.ir:8443?encryption=none&security=tls&sni=api-v1-6b0f0c5e.vmagnum.win&fp=firefox&allowInsecure=0&flow=xtls-rprx-vision&type=tcp#TheNetherlandsAmsterdamBL
+vless://400a220c-4092-4a6c-96e5-55d63d88eb67@13.143.137.15:31001?encryption=none&security=reality&sni=a7e9803d2255.j.cloudfront.hls.ttvnw.net&fp=firefox&pbk=2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc&sid=5bc6cbb663c9561d&flow=xtls-rprx-vision&type=tcp#GermanyFrankfurtamMainBL
+vless://75f440b2-2cf8-45e7-9565-af7fde5bacc2@45.77.241.190:8441?encryption=none&security=tls&sni=3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev&fp=ios&type=ws&path=/%40Marisa_kristi&host=3tmj2egtm-fno.49bnithzk8vphybv36d1z1xkzfvogt2m6.workers.dev#Anycast-IPBL
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?encryption=none&security=tls&sni=api-v1-6b10251e.vmagnum.win&fp=firefox&alpn=h2&flow=xtls-rprx-vision&type=tcp#TheNetherlandsAmsterdamBL
+vless://9be9e1e4-d1fc-4423-b22d-cd07a4381acb@91.197.2.220:443?encryption=none&security=tls&sni=cj1-e06.pages.dev&fp=random&type=ws&path=/&host=cj1-e06.pages.dev#Anycast-IPBL
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@196.240.125.227:8443?encryption=none&security=tls&sni=api-v1-6b10251e.vmagnum.win&fp=edge&alpn=h2&flow=xtls-rprx-vision&type=tcp#TheNetherlandsAmsterdamBL
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@104.21.68.62:443?encryption=none&security=tls&sni=cdn.plumstatic.com&fp=chrome&type=ws&path=/ws&host=cdn.plumstatic.com#SingaporeSingaporeBL
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@185.193.30.94:8080?encryption=none&security=none&type=ws&path=/&host=free.nadun.store#SriLankaBattaramullaBL
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@140.245.65.122:443?encryption=none&security=tls&sni=eeeccc.tkgogocsgo.top&fp=chrome&type=ws&path=/images&host=eeeccc.tkgogocsgo.top#HongKongHongKongBL
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn.plumstatic.com:443?encryption=none&security=tls&sni=cdn.plumstatic.com&fp=chrome&type=ws&path=/ws#SingaporeSingaporeBL
+vless://d161dcf1-fde2-44cc-b08d-d8944895e842@80.240.18.227:10051?encryption=none&security=tls&sni=c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev&fp=edge&type=ws&path=/%40Marisa_kristi&host=c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev#Anycast-IPBL
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@172.67.191.35:443?encryption=none&security=tls&sni=cdn.plumstatic.com&fp=chrome&type=ws&path=/ws&host=cdn.plumstatic.com#SingaporeSingaporeBL
+vless://fedcf544-dc4f-4160-affc-d6aa35fc7e58@nl.alpheratzz.org:8443?encryption=none&security=tls&sni=api-v1-6b10251e.vmagnum.win&fp=chrome&flow=xtls-rprx-vision&type=tcp#TheNetherlandsAmsterdamBL
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@cdn.plumstatic.com:443?encryption=none&security=tls&sni=cdn.plumstatic.com&fp=chrome&type=ws&path=/ws&host=cdn.plumstatic.com#SingaporeSingaporeBL
+vless://711b6476-63fc-4f01-b4e0-d44e17d79383@80.240.18.227:10051?encryption=none&security=tls&sni=o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev&fp=firefox&type=ws&path=/%40Marisa_kristi&host=o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev#Anycast-IPBL
+vless://711b6476-63fc-4f01-b4e0-d44e17d79383@80.240.18.227:10051?encryption=none&security=tls&sni=o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev&fp=edge&type=ws&path=/%40Marisa_kristi&host=o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev#Anycast-IPBL
+vless://d161dcf1-fde2-44cc-b08d-d8944895e842@80.240.18.227:10051?encryption=none&security=tls&sni=c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev&fp=firefox&type=ws&path=/%40Marisa_kristi&host=c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev#Anycast-IPBL
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@62.72.45.223:443?encryption=none&security=tls&sni=eeeccc.tkgogocsgo.top&fp=chrome&type=ws&path=/images&host=eeeccc.tkgogocsgo.top#HongKongHongKongBL
+vless://1753c03f-39c4-4bf2-ae83-38e90c847e8e@104.18.12.229:8443?encryption=none&security=tls&sni=ydyg0908.mynameiszt.eu.org&fp=firefox&type=ws&host=ydyg0908.mynameiszt.eu.org#Anycast-IPBL
+vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=firefox&type=ws&path=/cdn/v3/live#GermanyFrankfurtamMainBL
+vless://711b6476-63fc-4f01-b4e0-d44e17d79383@80.240.18.227:10051?encryption=none&security=tls&sni=o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev&fp=safari&type=ws&path=/%40Marisa_kristi&host=o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev#Anycast-IPBL
+vless://60895c89-44ea-41ec-bbde-f016f95b7635@142.91.101.39:627?encryption=none&security=tls&sni=2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev&fp=edge&type=ws&path=/%40Marisa_kristi&host=2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev#Anycast-IPBL
+vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@in.smrtai.top:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&sid=6bdc8320&type=tcp#FranceMarseilleBL
+vless://d1c25a21-50f0-47ef-9a45-3ce85610deb1@185.220.68.226:20205?encryption=none&security=tls&sni=wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev&fp=chrome&packetEncoding=xudp&type=ws&path=/%40Marisa_kristi&host=wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev#Anycast-IPBL
+vless://711b6476-63fc-4f01-b4e0-d44e17d79383@80.240.18.227:10051?encryption=none&security=tls&sni=o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev&fp=chrome&packetEncoding=xudp&type=ws&path=/%40Marisa_kristi&host=o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev#Anycast-IPBL
+vless://443b1e88-41fa-43bb-ff6c-982544254b74@wandering-river-cd33.mramezanian1375.workers.dev:443?encryption=none&security=tls&sni=wandering-river-cd33.mramezanian1375.workers.dev&fp=chrome&type=ws&path=/87fab74555d6e093&host=wandering-river-cd33.mramezanian1375.workers.dev#Anycast-IPBL
+vless://67952583-8572-42e1-943d-0602794f885b@510.150333.xyz:21004?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&sid=4e0418d648f86141&type=tcp#SingaporeSingaporeCentralAreaBL
+vless://67952583-8572-42e1-943d-0602794f885b@510.150333.xyz:21001?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&sid=a51c3ccb2320024a&type=tcp#SingaporeSingaporeCentralAreaBL
+vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@in.smrtai.top:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&sid=6bdc8320&type=tcp#FranceMarseilleBL
+vless://918cca0d-641f-4160-b3d2-1e48c15d1dd0@174.138.27.228:443?encryption=none&security=tls&sni=tw1.bbusxxxh.top&fp=chrome&type=ws&path=/images&host=tw1.bbusxxxh.top#TaiwanBL
+vless://50414e45-4c5f-5a45-5553-e5e81d100220@162.159.160.131:2087?encryption=none&security=tls&sni=g6zw28emu0as.pages.dev&fp=chrome&type=ws&path=/stream/PANEL_ZEUS/e5e81d100220&host=g6zw28emu0as.pages.dev#Anycast-IPBL
+vless://443b1e88-41fa-43bb-ff6c-982544254b74@wandering-river-cd33.mramezanian1375.workers.dev:443?encryption=none&security=tls&sni=wandering-river-cd33.mramezanian1375.workers.dev&fp=chrome&type=ws&path=/87fab74555d6e093#Anycast-IPBL
+vless://8199228b-e84b-42a2-9268-e400391e483a@142.91.101.39:627?encryption=none&security=tls&sni=9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev&fp=firefox&type=ws&path=/%40Marisa_kristi&host=9qohadlkywguh.hlf9x1796lkopyju2kplt9c9smz1vyuv0u8azzk.workers.dev#Anycast-IPBL
+vless://443b1e88-41fa-43bb-ff6c-982544254b74@104.21.14.228:443?encryption=none&security=tls&sni=wandering-river-cd33.mramezanian1375.workers.dev&fp=chrome&type=ws&path=/87fab74555d6e093&host=wandering-river-cd33.mramezanian1375.workers.dev#Anycast-IPBL
+vless://2c366360-0333-4738-9423-6d5b378e3594@jl78lp.cf.877774.xyz:443?encryption=none&security=tls&sni=jpa01.gg9901.uk&fp=chrome&type=ws&path=/images&host=jpa01.gg9901.uk#JapanShinagawaFutabaBL
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.19.229.21:8080?encryption=none&security=none&type=ws&path=/&host=free.nadun.store#Anycast-IPBL
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@172.64.146.66:8080?encryption=none&security=none&type=ws&path=/&host=free.nadun.store#Anycast-IPBL
+vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=edge&type=ws&path=/cdn/v3/live&host=st3b6e5.rumedia-cdn.com#GermanyFrankfurtamMainBL
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@s3.plumstatic.com:443?encryption=none&security=tls&sni=s3.plumstatic.com&fp=chrome&type=ws&path=/ws#LatviaRigaBL
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@dl.plumstatic.com:443?encryption=none&security=tls&sni=dl.plumstatic.com&fp=chrome&type=ws&path=/ws#LatviaRigaBL
+vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@178.212.35.198:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&sid=6bdc8320&packetEncoding=xudp&type=tcp#FranceMarseilleBL
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.17.21.111:8080?encryption=none&security=none&type=ws&path=/&host=free.nadun.store#SriLankaBattaramullaBL
+vless://d161dcf1-fde2-44cc-b08d-d8944895e842@80.240.18.227:10051?encryption=none&security=tls&sni=c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev&fp=ios&type=ws&path=/%40Marisa_kristi&host=c6dbx99g6stb418qeo.t3jmlj0r152zji4htdkm9.workers.dev#Anycast-IPBL
+vless://2949e720-4588-4edc-8642-ff2b7b368c78@142.91.101.39:627?encryption=none&security=tls&sni=jr61rsc8fog5f.l6yr5b4ialxnf2ll2zcsgmlqf3u.workers.dev&fp=firefox&type=ws&path=/%40Marisa_kristi&host=jr61rsc8fog5f.l6yr5b4ialxnf2ll2zcsgmlqf3u.workers.dev#Anycast-IPBL
+vless://443b1e88-41fa-43bb-ff6c-982544254b74@172.67.160.188:443?encryption=none&security=tls&sni=wandering-river-cd33.mramezanian1375.workers.dev&fp=chrome&type=ws&path=/87fab74555d6e093&host=wandering-river-cd33.mramezanian1375.workers.dev#Anycast-IPBL
+vless://f4d859eb-abc6-4c57-9eee-8fe9e2ef0f94@80.240.18.227:10051?encryption=none&security=tls&sni=d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev&fp=firefox&type=ws&path=/%40Marisa_kristi&host=d-l28t5-65-b.pbe40wmcujaw726h7cpqernzmawz4stwtrnqve0n1s5reht.workers.dev#Anycast-IPBL
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.18.33.45:8080?encryption=none&security=none&type=ws&path=/&host=free.nadun.store#SriLankaBattaramullaBL
+vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@img2.plumstatic.com:443?encryption=none&security=tls&sni=img2.plumstatic.com&fp=chrome&type=ws&path=/ws#IndiaMumbaiBL
+vless://990bf436-f1b9-4e7f-857d-14378acc4ae5@104.16.149.244:8080?encryption=none&security=none&type=ws&path=/&host=free.nadun.store#SriLankaBattaramullaBL
+vless://632b49e9-53ca-4a89-93f8-68c936a7d205@142.91.101.39:627?encryption=none&security=tls&sni=bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev&fp=edge&type=ws&path=/%40Marisa_kristi&host=bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev#Anycast-IPBL
