@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 68 configs · last update: 13:46 06/12/2026
+#announce: https://t.me/vpnrouter1_bot · 68 configs · last update: 14:41 06/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 trojan://trojan@104.18.12.229:8443?security=tls&sni=longwanghen.pages.dev&type=ws&path=/&Host=longwanghen.pages.dev#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
