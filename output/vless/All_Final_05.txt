@@ -1,0 +1,21 @@
+#profile-title: All_Final_05
+#profile-update-interval: 1
+#support-url: https://t.me/vpnrouter1_bot
+#profile-web-page-url: https://github.com/ПУСТО
+#announce: https://t.me/vpnrouter1_bot · 14 configs · last update: 05:02 06/12/2026
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+
+vless://e1eaef08-e4ff-4843-9926-c0c84a034bad@185.71.216.177:2089?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34&sid=deccc6fac1ddb0ff&flow=xtls-rprx-vision&type=tcp#UnitedStatesNewYorkBL
+vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@103.163.24.22:56026?encryption=none&security=reality&sni=www.cloudflare.com&fp=random&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&sid=99676967e6867063&type=tcp#VietnamQunBaBL
+vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@103.163.24.22:56026?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&sid=99676967e6867063&type=tcp#VietnamQunBaBL
+vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@kir3.crackerbinam.org:56026?encryption=none&security=reality&sni=www.cloudflare.com&fp=firefox&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&sid=99676967e6867063&type=tcp#VietnamQunBaBL
+vless://213224a4-6cd1-b7f4-8bbc-4f50e5ed847b@13.140.74.242:443?encryption=none&security=tls&sni=xray-ikmqcro3-rapid-river-6.cloady.io&fp=chrome&type=ws&path=/c54a815e676d9acc&host=xray-ikmqcro3-rapid-river-6.cloady.io#Anycast-IPBL
+vless://ca21222b-caf1-4418-b404-345ea713daa4@185.71.216.94:2092?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI&sid=716b7eba38125f3a&flow=xtls-rprx-vision&type=tcp#PortugalLisbonBL
+vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@d6ae3ft.pl4.nodegate.club:443?encryption=none&security=reality&sni=d6ae3ft.pl4.nodegate.club&fp=firefox&pbk=Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0&sid=187fa174c9540a27&flow=xtls-rprx-vision&type=tcp#IsraelTelAvivBL
+vless://e1eaef08-e4ff-4843-9926-c0c84a034bad@185.71.216.177:2089?encryption=none&security=reality&sni=www.apple.com&fp=random&pbk=oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34&sid=deccc6fac1ddb0ff&flow=xtls-rprx-vision&type=tcp#UnitedStatesNewYorkBL
+vless://f131d292-d3c2-42b3-bcea-f9712c31b303@185.71.216.177:2090?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk&sid=bb472a184677af64&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#UnitedStatesNewYorkBL
+vless://ca21222b-caf1-4418-b404-345ea713daa4@185.71.216.177:2092?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=zeyIqmHylDrPbbtdG9BleBt0-fqKCHpZ0OZ9OY2_WUI&sid=716b7eba38125f3a&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#FranceParisBL
+vless://e1eaef08-e4ff-4843-9926-c0c84a034bad@185.71.216.94:2089?encryption=none&security=reality&sni=www.apple.com&fp=chrome&pbk=oRmj7gTi5H2oIClNYxxgOjqp8-j5kFYtGFU8CNuMj34&sid=deccc6fac1ddb0ff&flow=xtls-rprx-vision&type=tcp#SingaporeSingaporeQueenstownEstateBL
+vless://8cef7621-c6f0-486e-b51d-59c30c5b0b25@95.128.71.79:10444?encryption=none&security=reality&sni=ads.x5.ru&fp=chrome&pbk=0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo&sid=8debcf36f1cc69ff&flow=xtls-rprx-vision&type=tcp#BelarusMinskBL
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8553?encryption=none&security=reality&sni=www.samsung.com&fp=firefox&pbk=puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI&sid=0c519095&type=tcp#ItalyCIDRYA
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8559?encryption=none&security=reality&sni=www.apache.org&fp=firefox&pbk=Y0d24istb1kLX3gdhwtC-glu0SAudEiV3A3DIHTXS1Q&sid=56744993&type=tcp#UnitedArabEmiratesCIDRYA
