@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 3 configs · last update: 00:38 08/12/2026
+#announce: https://t.me/vpnrouter1_bot · 3 configs · last update: 01:39 08/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443?sni=us.oneokser.com&fp=firefox&alpn=h3#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20Fareham%20%7C%20%5BBL%5D
