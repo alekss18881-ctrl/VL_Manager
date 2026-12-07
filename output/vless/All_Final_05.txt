@@ -1,0 +1,10 @@
+#profile-title: All_Final_05
+#profile-update-interval: 1
+#support-url: https://t.me/vpnrouter1_bot
+#profile-web-page-url: https://github.com/ПУСТО
+#announce: https://t.me/vpnrouter1_bot · 3 configs · last update: 05:06 07/12/2026
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+
+vless://a1f0cbb8-c74a-4c27-b881-7b14d96aece1@kir3.crackerbinam.org:56026?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=gjOKbmRb5cGDPbdz3x8xkBFL43pn3xqL-I6sALHO7ls&sid=99676967e6867063&type=tcp#VietnamQunBaBL
+vless://213224a4-6cd1-b7f4-8bbc-4f50e5ed847b@13.140.253.35:443?encryption=none&security=tls&sni=xray-ikmqcro3-rapid-river-6.cloady.io&fp=chrome&type=ws&path=/c54a815e676d9acc&host=xray-ikmqcro3-rapid-river-6.cloady.io#Anycast-IPBL
+vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20129?encryption=none&security=reality&sni=betmenvpn.store&fp=edge&pbk=UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8&sid=0c68c075fb4afb06&flow=xtls-rprx-vision&type=tcp#CanadaTorontoBL
