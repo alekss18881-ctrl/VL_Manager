@@ -1,9 +1,9 @@
 #profile-title: CHECK
 #profile-update-interval: 1
-#check-info: keys=37 | last-update=15:34 07/12/2026 МСК
+#check-info: keys=57 | last-update=16:57 07/12/2026 МСК
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 37 configs · last update: 15:34 07/12/2026 МСК
+#announce: https://t.me/vpnrouter1_bot · 57 configs · last update: 16:57 07/12/2026 МСК
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?encryption=none&security=tls&sni=farsnewsir.pages.dev&fp=chrome&type=ws&host=farsnewsir.pages.dev&path=/&packetEncoding=xudp#Anycast-IPBL
@@ -34,17 +34,12 @@ vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.10.185:443?encryption=none&s
 vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.17.50.53:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&host=jp3.yohototo.top&path=/tyxyws&packetEncoding=xudp#JapanInzaiOtsukaBL
 vless://13682b28-a4d6-409b-95d3-d703b87e5111@104.21.66.69:443?encryption=none&security=tls&sni=working.prodarsalan808.workers.dev&alpn=http/1.1&fp=chrome&type=ws&host=working.prodarsalan808.workers.dev&path=/&packetEncoding=xudp#Anycast-IPBL
 vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@172.64.148.69:443?encryption=none&security=tls&sni=senflarelink-node-h4pioc.pages.dev&fp=chrome&type=ws&host=senflarelink-node-h4pioc.pages.dev&path=/&packetEncoding=xudp#Anycast-IPBL
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@172.64.148.69:443?encryption=none&security=tls&sni=senflarelink-node-h4pioc.pages.dev&fp=chrome&type=ws&host=senflarelink-node-h4pioc.pages.dev&path=/&packetEncoding=xudp#Anycast-IPBL
 vless://bf20cf5a-30c1-4022-9bcb-ba798ad51531@ip13.shabkhosh.sbs:443?encryption=none&security=tls&sni=wallweb7.pages.dev&fp=chrome&type=ws&host=wallweb7.pages.dev&path=/&packetEncoding=xudp#Anycast-IPBL
 vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@172.64.148.69:443?encryption=none&security=tls&sni=senflarelink-node-h4pioc.pages.dev&fp=firefox&type=ws&host=senflarelink-node-h4pioc.pages.dev&path=/&packetEncoding=xudp#Anycast-IPBL
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@upload.plumstatic.com:443?encryption=none&security=tls&sni=upload.plumstatic.com&fp=chrome&type=ws&path=/ws&packetEncoding=xudp#FranceParisBL
 vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@172.64.148.69:443?encryption=none&security=tls&sni=senflarelink-node-h4pioc.pages.dev&fp=safari&type=ws&host=senflarelink-node-h4pioc.pages.dev&path=/&packetEncoding=xudp#Anycast-IPBL
 vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@172.64.148.69:443?encryption=none&security=tls&sni=senflarelink-node-h4pioc.pages.dev&fp=edge&type=ws&host=senflarelink-node-h4pioc.pages.dev&path=/&packetEncoding=xudp#Anycast-IPBL
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?encryption=none&security=tls&sni=farsnewsir.pages.dev&fp=chrome&type=ws&host=farsnewsir.pages.dev&path=/&packetEncoding=xudp#Anycast-IPBL
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?encryption=none&security=tls&sni=farsnewsir.pages.dev&alpn=http/1.1&fp=chrome&type=ws&host=farsnewsir.pages.dev&packetEncoding=xudp#Anycast-IPBL
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?encryption=none&security=tls&sni=farsnewsir.pages.dev&alpn=http/1.1&fp=chrome&type=ws&host=farsnewsir.pages.dev&path=/&packetEncoding=xudp#Anycast-IPBL
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@files.plumstatic.com:443?encryption=none&security=tls&sni=files.plumstatic.com&fp=chrome&type=ws&path=/ws&packetEncoding=xudp#GermanyNurembergBL
-vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?encryption=none&security=tls&sni=farsnewsir.pages.dev&alpn=http/1.1&fp=chrome&type=ws&host=farsnewsir.pages.dev&path=/&packetEncoding=xudp#Anycast-IPBL
 vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@172.64.148.69:443?encryption=none&security=tls&sni=senflarelink-node-h4pioc.pages.dev&fp=ios&type=ws&host=senflarelink-node-h4pioc.pages.dev&path=/&packetEncoding=xudp#Anycast-IPBL
 vless://397ed0a1-5afd-472b-b3d8-3112146bceef@res.plumstatic.com:443?encryption=none&security=tls&sni=res.plumstatic.com&fp=chrome&type=ws&path=/ws&packetEncoding=xudp#UnitedStatesAtlantaBL
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@content.plumstatic.com:443?encryption=none&security=tls&sni=content.plumstatic.com&fp=chrome&type=ws&path=/ws&packetEncoding=xudp#UnitedStatesLosAngelesBL
