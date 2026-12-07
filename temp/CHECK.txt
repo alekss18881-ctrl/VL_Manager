@@ -6,14 +6,6 @@
 #announce: https://t.me/vpnrouter1_bot · 37 configs · last update: 03:20 07/12/2026 МСК
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-vless://ee739d11-2068-49d8-9675-2ef92bc3f8f5@78.102.246.144:2053?encryption=none&type=xhttp&fm=%7B%22tcp%22:[%7B%22settings%22:%7B%22interval%22:%2210-20%22,%22length%22:%2210-20%22,%22packets%22:%22tlshello%22%7D,%22type%22:%22fragment%22%7D]%7D&security=tls&sni=stream.dhelps.com&alpn=h2&fp=chrome&host=stream.dhelps.com&path=/assets/stream-7e92c4/&mode=auto#%F0%9F%A4%96%20%D0%90%D0%B2%D1%82%D0%BE%D0%B2%D1%8B%D0%B1%D0%BE%D1%80
-vless://ee739d11-2068-49d8-9675-2ef92bc3f8f5@78.102.246.149:443?encryption=none&flow=xtls-rprx-vision&type=tcp&fm=%7B%22tcp%22:[%7B%22settings%22:%7B%22interval%22:%2210-20%22,%22length%22:%2210-20%22,%22packets%22:%22tlshello%22%7D,%22type%22:%22fragment%22%7D]%7D&security=reality&sni=watch.step2freedom.com&fp=chrome&pbk=p2EglrQp-8eb4DTjpQQmt7NDMV1nq6O4-gzEHuWSlik&sid=1e58d6d449e22949#%F0%9F%87%A9%F0%9F%87%AA%20DoDoVPN%20%7C%20SF%E2%9A%A1%EF%B8%8F
-vless://ee739d11-2068-49d8-9675-2ef92bc3f8f5@78.102.246.146:2053?encryption=none&type=xhttp&fm=%7B%22tcp%22:[%7B%22settings%22:%7B%22interval%22:%2210-20%22,%22length%22:%2210-20%22,%22packets%22:%22tlshello%22%7D,%22type%22:%22fragment%22%7D]%7D&security=tls&sni=stream.dhelps.com&alpn=h2&fp=chrome&host=stream.dhelps.com&path=/assets/stream-7e92c4/&mode=auto#%F0%9F%87%A9%F0%9F%87%AA%20DoDoVPN%20%7C%20XHTTP%20%E2%9A%A1%EF%B8%8F
-hysteria2://ee739d11-2068-49d7-9675-2ef92bc3f8f5@118.124.254.136:12443?security=tls&sni=crt.onecloudstream.com#RU%20%F0%9F%87%B7%F0%9F%87%BA%20%E2%86%92%20EU%20%F0%9F%87%AA%F0%9F%87%BA
-vless://ee739d11-2068-49d8-9675-8ef92bc3f8f5@sub-idgi-13-1g.xrent.cloud:11451?encryption=none&type=xhttp&security=reality&sni=passport.yandex.ru&fp=chrome&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&spx=/&path=/&mode=auto#%F0%9F%93%A1%20LTE%20%D0%9E%D0%B1%D1%85%D0%BE%D0%B4%20%7C%20%D0%93%D0%BB%D1%83%D1%88%D0%B8%D0%BB%D0%BA%D0%B8%20%7C%20%D0%A0%D0%B0%D1%81%D1%85%D0%BE%D0%B4%20%D1%8510
-
-vless://ee739d17-2068-49d7-9677-2ef92bc3f8f5@sub-edge-12-1g.xrent.cloud:11451?encryption=none&security=reality&sni=passport.yandex.ru&fp=chrome&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&sid=f28145401b4f633a&packetEncoding=xudp#LTE-10
-
 vless://50414e45-4c5f-5a45-5553-9e1ac30cd7dd@104.21.69.31:443?encryption=none&security=tls&sni=0czr0xeduuns.klzgveeoumws.workers.dev&fp=firefox&type=ws&host=0czr0xeduuns.klzgveeoumws.workers.dev&path=/stream/PANEL_ZEUS/9e1ac30cd7dd&packetEncoding=xudp#Anycast-IPBL
 vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@data.plumstatic.com:443?encryption=none&security=tls&sni=data.plumstatic.com&fp=chrome&type=ws&path=/ws&packetEncoding=xudp#FranceParisBL
 vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?encryption=none&security=tls&sni=farsnewsir.pages.dev&alpn=http/1.1&fp=chrome&type=ws&host=farsnewsir.pages.dev&packetEncoding=xudp#Anycast-IPBL
