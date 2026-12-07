@@ -1,9 +1,0 @@
-#profile-title: Hysteria_Trojan__02
-#profile-update-interval: 1
-#support-url: https://t.me/vpnrouter1_bot
-#profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 2 configs · last update: 17:07 07/12/2026
-#subscription-userinfo: upload=0; download=0; total=0; expire=0
-
-trojan://5GLNLmNZFM@159.194.246.98:2097?allowInsecure=1&insecure=1&type=tcp&security=tls&fp=ios&alpn=h2#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
-trojan://5GLNLmNZFM@159.194.246.98:2097?security=tls&sni=159.194.246.98&alpn=h2&fp=ios#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
