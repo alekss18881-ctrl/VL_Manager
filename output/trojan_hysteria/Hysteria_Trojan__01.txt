@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 5 configs · last update: 02:36 08/12/2026
+#announce: https://t.me/vpnrouter1_bot · 5 configs · last update: 03:27 08/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://93cd9d9c-5cb8-4377-8604-0c366d424282@131.123.42.245:443?sni=bg.santexsaratov.com&fp=firefox&alpn=h3#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%2C%20Sofia%20%7C%20%5BBL%5D
