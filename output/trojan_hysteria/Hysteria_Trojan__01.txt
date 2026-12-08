@@ -2,21 +2,21 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 17 configs · last update: 15:42 08/12/2026
+#announce: https://t.me/vpnrouter1_bot · 17 configs · last update: 16:58 08/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://93cd9d9c-5cb8-4377-8604-0c366d424282@131.123.42.245:443?sni=bg.santexsaratov.com&fp=firefox&alpn=h3#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%2C%20Sofia%20%7C%20%5BBL%5D
 hysteria2://8f25ca56-090e-4a74-b7cd-89222a0bdfb0@141.98.164.131:443?sni=media.embrofree.org#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 hysteria2://8f25ca56-090e-4a74-b7cd-89222a0bdfb0@141.98.164.138:443?sni=media.embrofree.org#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-hysteria2://Hy2%4066.154.102.29%23Secure@66.154.102.29:8444?insecure=1&sni=www.microsoft.com#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Vancouver%20%28Central%29%20%7C%20%5BBL%5D
-hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=132.226.226.189#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2C%20Yangcheondong%20%7C%20%5BBL%5D
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?sni=171.22.183.158#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
+hysteria2://8f25ca56-090e-4a74-b7cd-89222a0bdfb0@141.98.164.171:443?sni=media.embrofree.org#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@201.58.184.209:443?sni=de.alderfield.apruxdomain.xyz&fp=firefox&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+hysteria2://bf4a73fb-a07f-4e76-9d60-254347aebea1@201.58.184.209:443?sni=de.alderfield.apruxdomain.xyz&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@177.3.209.210:443?sni=se.alderfield.apruxdomain.xyz&fp=firefox&alpn=h2#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D
+hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@48.102.143.105:443?sni=se-reserv.alderfield.apruxdomain.xyz&fp=firefox&alpn=h3#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D
+hysteria2://bf4a73fb-a07f-4e76-9d60-254347aebea1@177.3.209.210:443?sni=se.alderfield.apruxdomain.xyz&fp=firefox&alpn=h2#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D
+hysteria2://d5b9b669-40f8-4cbb-9920-073e63301391@185.249.154.70:443?sni=nl-hs.shelter-vpn.site&fp=firefox&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%28Amsterdam-Zuidoost%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 hysteria2://63c1fb21-3462-4c4a-ab3c-27bbe5c0ea6b@138.16.143.47:443?sni=ne13847.cdn-video.pro#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Rotterdam%20%7C%20%5BBL%5D
 hysteria2://63c1fb21-3462-4c4a-ab3c-27bbe5c0ea6b@ne13847.cdn-video.pro:443/?sni=ne13847.cdn-video.pro#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Rotterdam%20%7C%20%5BBL%5D
-hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@5.175.236.195:14443?sni=top8hs.online#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%B7%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
-trojan://e6de38f0-9355-4a86-ac71-078919253448@meno-vmrb.mobi-h9b3uq.workers.dev:443?path=/stream/DEVCOP/078919253448?ed=2048&security=tls&insecure=0&host=meno-vmrb.mobi-h9b3uq.workers.dev&fp=ios&type=ws&allowInsecure=0&sni=meno-vmrb.mobi-h9b3uq.workers.dev#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D
-trojan://TNHkWRuVd_uhuxoHX9pBwXJ7kukoSQ8-@31.77.12.218:443?security=tls&sni=stream-game.ai-prom.cloud&alpn=h2&fp=firefox&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-trojan://70756c73-0000-4000-8000-650000000000@199.181.197.99:443?security=tls&sni=parsa-panel-u48we.wotic15356.workers.dev&type=ws&host=parsa-panel-u48we.wotic15356.workers.dev&path=%2Fpulse&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5BBL%5D
+trojan://fBANFaLF2rjJt8kRH3es6oxL8F9zYdsA@194.58.42.76:443?security=tls&sni=main.ai-prom.cloud&alpn=h2&fp=firefox&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
 trojan://UfKrNV7YnSTjKAtPC-ed58p6Zo8Jqj@185.229.9.95:443?security=tls&sni=node252.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
 trojan://UfKrNV7YnSTjKAtPC-ed58p6Zo8Jqj@185.229.9.95:443?security=tls&sni=node252.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=android#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
 trojan://UfKrNV7YnSTjKAtPC-ed58p6Zo8Jqj@185.229.9.95:443?security=tls&sni=node252.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=edge#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D
