@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 6 configs · last update: 01:33 09/12/2026
+#announce: https://t.me/vpnrouter1_bot · 6 configs · last update: 02:36 09/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@2.26.96.162:443?sni=nl.alderfield.apruxdomain.xyz&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
@@ -10,4 +10,4 @@ hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@2.26.96.162:443?sni=nl.alderfie
 hysteria2://bf4a73fb-a07f-4e76-9d60-254347aebea1@2.26.96.162:443?sni=nl.alderfield.apruxdomain.xyz&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
 hysteria2://bf4a73fb-a07f-4e76-9d60-254347aebea1@2.26.96.162:443?sni=nl.alderfield.apruxdomain.xyz&fp=firefox&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
 hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@nl.angelinavpn.com:14443?insecure=1&sni=top8hs.online#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%B7%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
-hysteria2://6c1d09e4-776e-43fd-99b6-ce7fec83f073@189.74.114.195:54183?sni=api.nevelport.top&fp=firefox&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
+hysteria2://44f8a14f-9313-4eb3-9820-2dde4fff0f0a@189.74.114.163:54183?sni=api.nevelport.top&fp=firefox&alpn=h3#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
