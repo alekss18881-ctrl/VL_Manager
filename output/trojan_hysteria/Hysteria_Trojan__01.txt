@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 23 configs · last update: 19:19 09/12/2026
+#announce: https://t.me/vpnrouter1_bot · 25 configs · last update: 21:04 09/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com&fp=firefox#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5BBL%5D
@@ -25,6 +25,8 @@ trojan://N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K@31.77.138.59:443?alpn=h2&fp=firefox&se
 trojan://JQpmyRAQPhwTYTLRcBttwL1ARmE-3V-1@31.77.13.118:443?security=tls&sni=smotry.sream-video.shop&alpn=h2&fp=firefox&type=grpc&serviceName=3ac4c20043&grpc-service-name=3ac4c20043#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
 trojan://UX82473651@85.234.79.159:443?security=tls&sni=loving-elf.otter826.click#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D
 trojan://JQpmyRAQPhwTYTLRcBttwL1ARmE-3V-1@45.15.141.189:443?security=tls&sni=main.rf-video.shop&alpn=h2&fp=firefox&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B8%F0%9F%87%AA%20%7C%20%5BBL%5D
-hysteria2://dad6cb41-0923-0001-852d-c48af388428a@81.177.219.14:443?sni=ziqfujobdofalpuswe.fcloudservices.site&fp=firefox&alpn=h3#%F0%9F%87%B7%F0%9F%87%B8%20Serbia%20%5B%2ACIDR%5D
-hysteria2://04d557e0-3ae8-0001-808e-d3edf8434948@81.177.219.14:443?sni=ziqfujobdofalpuswe.fcloudservices.site&fp=firefox&alpn=h3#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%5B%2ACIDR%5D
-hysteria2://024825b1-0f0d-0001-92f5-1aae730c53b4@81.177.219.14:443?sni=ziqfujobdofalpuswe.fcloudservices.site&fp=firefox&alpn=h3#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20%5B%2ACIDR%5D
+trojan://M1FRF_yFsAxA6R6-xauzeSJW8LspRjko@185.86.145.143:443?security=tls&sni=node229.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=android#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D%20VK
+trojan://M1FRF_yFsAxA6R6-xauzeSJW8LspRjko@185.86.145.143:443?security=tls&sni=node229.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D%20VK
+trojan://M1FRF_yFsAxA6R6-xauzeSJW8LspRjko@185.86.145.143:443?security=tls&sni=node229.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=edge#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D%20VK
+trojan://M1FRF_yFsAxA6R6-xauzeSJW8LspRjko@185.86.145.143:443?security=tls&sni=node229.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=qq#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D%20VK
+trojan://M1FRF_yFsAxA6R6-xauzeSJW8LspRjko@185.86.145.143:443?security=tls&sni=node229.overgroup.cloud&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D%20VK
