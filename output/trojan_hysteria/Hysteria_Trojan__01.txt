@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 91 configs · last update: 07:09 09/12/2026
+#announce: https://t.me/vpnrouter1_bot · 97 configs · last update: 09:22 09/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://ffd1e61f-f959-4507-89f0-4efd7568de8c@94.183.170.100:443?sni=w2y31bt.codyone.ru&fp=firefox&alpn=h3#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%2C%20Tallinn%20%28Lasnam%C3%A4e%20linnaosa%29%20%7C%20%5BBL%5D
@@ -90,9 +90,15 @@ trojan://xhl549341@104.18.42.98:443?security=tls&sni=tro.baiyi.cloudns.org&fp=ch
 trojan://xhl549341@104.18.43.174:443?type=ws&security=tls&fp=chrome&sni=tro.baiyi.cloudns.org&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 trojan://xhl549341@172.64.145.158:443?alpn=h3&host=tro.baiyi.cloudns.org&path=%2F%3Fed%3D2560&security=tls&sni=tro.baiyi.cloudns.org&type=ws&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 trojan://xhl549341@172.64.145.158:443?security=tls&sni=tro.baiyi.cloudns.org&fp=chrome&type=ws&host=tro.baiyi.cloudns.org&path=%2F#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
-hysteria2://148eebca-7210-4195-890d-a48a0a8f35b6@189.74.114.195:54183?sni=api.nevelport.top#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
-hysteria2://gb%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@200.165.228.30:443?sni=folio30.illustrates.help&alpn=h3#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B%2ACIDR%5D
-hysteria2://gb%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@37.252.17.252:443?sni=atelier.asoft.help&alpn=h3#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%5B%2ACIDR%5D
-hysteria2://de%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@200.165.228.30:443?sni=folio30.illustrates.help&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
-hysteria2://us%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@200.165.228.30:443?sni=folio30.illustrates.help&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
-hysteria2://us%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@37.252.17.252:443?sni=atelier.asoft.help&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%5B%2ACIDR%5D
+trojan://1ea586d7-72f7-479f-9307-8e914f64924a@192.144.59.17:62102?alpn=http%2F1.1&security=tls&sni=132.243.186.247&type=tcp&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+trojan://1ea586d7-72f7-479f-9307-8e914f64924a@192.144.59.17:62102?alpn=http%2F1.1&security=tls&sni=132.243.186.247&type=tcp&fp=firefox#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+trojan://1ea586d7-72f7-479f-9307-8e914f64924a@192.144.59.17:62102?alpn=http%2F1.1&security=tls&sni=132.243.186.247&type=tcp&fp=ios#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+trojan://1ea586d7-72f7-479f-9307-8e914f64924a@192.144.59.17:62102?alpn=http%2F1.1&security=tls&sni=132.243.186.247&type=tcp&fp=qq#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+trojan://14715670-8c72-4589-b076-c7a92d24fa14@192.144.59.17:62108?alpn=http%2F1.1&security=tls&sni=89.40.1.173&type=tcp&fp=edge#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+trojan://14715670-8c72-4589-b076-c7a92d24fa14@192.144.59.17:62108?alpn=http%2F1.1&security=tls&sni=89.40.1.173&type=tcp&fp=firefox#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+trojan://14715670-8c72-4589-b076-c7a92d24fa14@192.144.59.17:62108?alpn=http%2F1.1&security=tls&sni=89.40.1.173&type=tcp&fp=qq#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+trojan://14715670-8c72-4589-b076-c7a92d24fa14@192.144.59.17:62108?alpn=http%2F1.1&security=tls&sni=89.40.1.173&type=tcp&fp=safari#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+trojan://2614657c-32a1-47b0-80b6-da48d6186714@192.144.59.17:62110?security=tls&sni=5.83.158.232&alpn=http%2F1.1&fp=android#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AA%F0%9F%87%AC%20%7C%20%5B%2ACIDR%5D
+trojan://2614657c-32a1-47b0-80b6-da48d6186714@192.144.59.17:62110?security=tls&sni=5.83.158.232&alpn=http%2F1.1&fp=ios#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AA%F0%9F%87%AC%20%7C%20%5B%2ACIDR%5D
+trojan://2614657c-32a1-47b0-80b6-da48d6186714@192.144.59.17:62110?security=tls&sni=5.83.158.232&alpn=http%2F1.1&fp=safari#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AA%F0%9F%87%AC%20%7C%20%5B%2ACIDR%5D
+trojan://2614657c-32a1-47b0-80b6-da48d6186714@192.144.59.17:62110?security=tls&sni=5.83.158.232&alpn=http%2F1.1&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AA%F0%9F%87%AC%20%5B%2ACIDR%5D
