@@ -2,28 +2,25 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 22 configs · last update: 22:50 09/12/2026
+#announce: https://t.me/vpnrouter1_bot · 19 configs · last update: 00:46 10/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://3f52181c-f676-41df-a4cb-22254d1e37fc@209.9.200.180:443?sni=www.78778m.cn#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5BBL%5D
-hysteria2://c88aef5e-f53f-49e8-967e-dae4f4647eb2:c88aef5e-f53f-49e8-967e-dae4f4647eb2@95.85.224.86:443?sni=ee.minonvpn.com&fp=firefox#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%2C%20Tallinn%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-hysteria2://3f52181c-f676-41df-a4cb-22254d1e37fc@42.200.172.132:443?insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
-hysteria2://7415a863-b0db-4992-b262-5327735aad26@42.200.172.132:443?sni=www.78778m.cn#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
-hysteria2://c88aef5e-f53f-49e8-967e-dae4f4647eb2%3Ac88aef5e-f53f-49e8-967e-dae4f4647eb2@74.112.102.124:443?sni=pl.minon.pro&fp=firefox&alpn=h3#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
+hysteria2://6bedf6eb-a878-4de9-9f83-4124eb3e5198@153.76.190.9:8443/?hop_interval=10&sni=speedtestmark.com#%F0%9F%87%A8%F0%9F%87%BF%20Czechia%2C%20Prague%20%7C%20%5BBL%5D
+hysteria2://KeEPe6sQMHPMhcquOfu2x0nDArSinU2N@31.76.21.209:443?sni=pine60.gazette.help&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
+hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Shibuya%20City%20%7C%20%5BBL%5D
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@54.180.248.86:443?insecure=1&sni=www.bing.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2C%20Incheon%20%7C%20%5BBL%5D
 hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@2.26.96.162:443?sni=nl.alderfield.apruxdomain.xyz&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
 hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@2.26.96.162:443?sni=nl.alderfield.apruxdomain.xyz&fp=firefox&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
 hysteria2://bf4a73fb-a07f-4e76-9d60-254347aebea1@2.26.96.162:443?sni=nl.alderfield.apruxdomain.xyz&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
 hysteria2://bf4a73fb-a07f-4e76-9d60-254347aebea1@2.26.96.162:443?sni=nl.alderfield.apruxdomain.xyz&fp=firefox&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
+hysteria2://c88aef5e-f53f-49e8-967e-dae4f4647eb2:c88aef5e-f53f-49e8-967e-dae4f4647eb2@150.251.147.246:443?sni=nl.minon.pro&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
 hysteria2://c88aef5e-f53f-49e8-967e-dae4f4647eb2%3Ac88aef5e-f53f-49e8-967e-dae4f4647eb2@150.251.147.246:443?sni=nl.minon.pro&fp=firefox&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-hysteria2://c88aef5e-f53f-49e8-967e-dae4f4647eb2:c88aef5e-f53f-49e8-967e-dae4f4647eb2@150.251.147.246:443?sni=nl.minon.pro&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+hysteria2://c88aef5e-f53f-49e8-967e-dae4f4647eb2%3Ac88aef5e-f53f-49e8-967e-dae4f4647eb2@nl.minon.pro:443?alpn=h3&fp=firefox&sni=nl.minon.pro#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 hysteria2://c88aef5e-f53f-49e8-967e-dae4f4647eb2:c88aef5e-f53f-49e8-967e-dae4f4647eb2@nl.minon.pro:443?sni=nl.minon.pro&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+hysteria2://6bedf6eb-a878-4de9-9f83-4124eb3e5198@150.251.142.38:8443/?hop_interval=10&sni=speedtestmark.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Enschede%20%7C%20%5BBL%5D
 hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?alpn=h3&fp=firefox&sni=img.chesslore.wiki#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
 hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?sni=img.chesslore.wiki&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
-hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@177.3.252.70:443?sni=pl3.nihaoschool.space&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
-hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@177.3.252.70:443?sni=pl3.nihaoschool.space&fp=firefox&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
-hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@pl3.nihaoschool.space:443?alpn=h3&fp=chrome&sni=pl3.nihaoschool.space#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
+hysteria2://e8a27311-179f-42a3-99b3-45bee8c9b9c3@206.223.84.181:42260?insecure=1&sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%28Central-Alameda%29%20%7C%20%5BBL%5D
 hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@5.175.236.103:14443?sni=top8hs.online#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%B7%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@5.175.236.198:14443?sni=top8hs.online#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%B7%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
-trojan://N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K@31.77.138.59:443?alpn=h2&fp=firefox&security=tls&serviceName=ajv&sni=fl.global-cdn.org&type=grpc#%F0%9F%87%B8%F0%9F%87%A8%20Seychelles%2C%20Victoria%20%7C%20%5BBL%5D
-trojan://JQpmyRAQPhwTYTLRcBttwL1ARmE-3V-1@45.15.141.189:443?security=tls&sni=main.rf-video.shop&alpn=h2&fp=firefox&type=grpc&serviceName=trgrpc&grpc-service-name=trgrpc#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20Stockholm%20%7C%20%5BBL%5D
-trojan://JQpmyRAQPhwTYTLRcBttwL1ARmE-3V-1@31.77.13.118:443?security=tls&sni=smotry.sream-video.shop&alpn=h2&fp=firefox&type=grpc&serviceName=3ac4c20043&grpc-service-name=3ac4c20043#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
+hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@nl.angelinavpn.com:14443?insecure=1&sni=top8hs.online#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%B7%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
