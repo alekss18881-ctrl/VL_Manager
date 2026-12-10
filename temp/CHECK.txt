@@ -1,9 +1,9 @@
 #profile-title: CHECK
 #profile-update-interval: 1
-#check-info: keys=72 | last-update=02:39 10/12/2026 МСК
+#check-info: keys=72 | last-update=03:45 10/12/2026 МСК
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 72 configs · last update: 02:39 10/12/2026 МСК
+#announce: https://t.me/vpnrouter1_bot · 72 configs · last update: 03:45 10/12/2026 МСК
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 
