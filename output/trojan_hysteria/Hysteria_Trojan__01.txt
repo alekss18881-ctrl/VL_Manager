@@ -2,16 +2,17 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 10 configs · last update: 17:37 10/12/2026
+#announce: https://t.me/vpnrouter1_bot · 11 configs · last update: 19:18 10/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://90650e06-6ebb-476f-95b3-2ef7693edf8d@209.9.200.180:443?sni=www.78778m.cn#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Hong%20Kong%20%7C%20%5BBL%5D
-hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@status.kwaratskhelia.top:443?alpn=h3&fp=firefox&sni=status.kwaratskhelia.top#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Groningen%20%7C%20%5BBL%5D
-hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@status.kwaratskhelia.top:443?sni=status.kwaratskhelia.top&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Groningen%20%7C%20%5BBL%5D
+hysteria2://b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9@016e3bab-tpneo0-tpsg94-1jbj0.hk3.hyhuawei.com:443#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
+hysteria2://b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9@192d0be3-tpsyo0-tpsg94-1jbj0.hk3.hyhuawei.com:443/?sni=192d0be3-tpsyo0-tpsg94-1jbj0.hk3.hyhuawei.com&insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
+hysteria2://b2c6384c-f63d-11ec-b1b3-f23c91cfbbc9@1bae1871-tmm5c0-tpsg94-1jbj0.hk3.hyhuawei.com:443?insecure=1&sni=1bae1871-tmm5c0-tpsg94-1jbj0.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
 hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443/#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
-hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?alpn=h3&fp=firefox&sni=img.chesslore.wiki#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
 hysteria2://106a7dd1-8701-4016-82fb-eb75226390ff@img.chesslore.wiki:443?sni=img.chesslore.wiki&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
+hysteria2://559d806f-8143-441f-b785-ae61898ce88b@94.228.162.215:443?sni=at-91-wo1n.another-new-tunel.site&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%B9%20%F0%9F%87%AC%F0%9F%87%A7%20%7C%20%5BBL%5D
 hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@5.175.236.103:14443?sni=top8hs.online#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%B7%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
-hysteria2://7ce0ea0c-34d8-4e4b-b4ed-cac22487e158@5.175.236.33:14443?sni=top8hs.online&allow_insecure=1#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%B7%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%28Innenstadt%20I%29%20%7C%20%5BBL%5D
-hysteria2://d67ed8ce-d287-47be-ab15-f00ea4e98326@189.74.114.164:54183?sni=api.nevelport.top&fp=firefox&alpn=h3#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
+trojan://Ixtv9_2nDz2YYxxiM3Q7Xncf1OZRHSDF@46.203.233.127:8446?security=tls&alpn=http%2F1.1&insecure=0&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=filesf1c9.static.tv-av.fun#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%28Innenstadt%20I%29%20%7C%20%5BBL%5D
+trojan://9ec9f3de-cb43-418e-9377-22e5e404c784@hkff.fzvip1.com:27110/?type=tcp&security=tls&sni=www.biliimg.com&allowInsecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Kwai%20Chung%20%7C%20%5BBL%5D
+hysteria2://f942f013-5aed-4501-bc4b-ffac321d41a7@189.74.114.164:54183?sni=api.nevelport.top&fp=firefox&alpn=h3#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
