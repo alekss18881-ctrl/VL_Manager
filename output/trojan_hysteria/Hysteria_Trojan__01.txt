@@ -2,17 +2,12 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 29 configs · last update: 15:06 11/12/2026
+#announce: https://t.me/vpnrouter1_bot · 14 configs · last update: 17:27 11/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.153.216:443?sni=fi2.nihaoschool.space&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
-hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.153.216:443?sni=fi2.nihaoschool.space&fp=firefox&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
-hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.153.236:443?sni=fi1.nihaoschool.space&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
-hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.153.236:443?sni=fi1.nihaoschool.space&fp=firefox&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
 hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.52.178:443/?sni=fi3.nihaoschool.space#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
 hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.52.178:443?sni=fi3.nihaoschool.space&fp=firefox&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
 hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@fi1.nihaoschool.space:443?alpn=h3&fp=chrome&sni=fi1.nihaoschool.space#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
-hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@fi2.nihaoschool.space:443?sni=fi2.nihaoschool.space&hop_interval=10#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
 hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@fi3.nihaoschool.space:443?alpn=h3&fp=chrome&sni=fi3.nihaoschool.space#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
 hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@fi3.nihaoschool.space:443?sni=fi3.nihaoschool.space&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
 hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@138.124.8.54:443/?sni=fenko.roytg.com#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
@@ -21,16 +16,6 @@ hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@fenko.roytg.com:443?alpn=h3&fp=
 hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@fenko.roytg.com:443?sni=fenko.roytg.com&hop_interval=10#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
 hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&fp=firefox#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%5BBL%5D
 hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&fp=firefox&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%5BBL%5D
+hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?alpn=h3&fp=firefox&sni=fr3.umarketvpn.pro#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%5BBL%5D
 hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?sni=fr3.umarketvpn.pro&fp=firefox#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%5BBL%5D
-hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com:443#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
-hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com:443?insecure=1&sni=0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
-hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@20e650cf-tpsyo0-tpv2b9-1o8ak.hk3.hyhuawei.com:443/?sni=20e650cf-tpsyo0-tpv2b9-1o8ak.hk3.hyhuawei.com&insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
-hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com:443#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
-hysteria2://8bb68d04-6973-11ee-b518-f23c9164ca5d@fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com:443?insecure=1&sni=fc05feb7-tmm5c0-tpv2b9-1o8ak.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
-hysteria2://FuxeHy2_2026Pass@38.207.136.9:443?sni=jp.fuxe-source.top#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Ho%20Man%20Tin%20%7C%20%5BBL%5D
-hysteria2://0d4fee0a-feb3-47c9-96d8-b44cd0d0969d%3A0d4fee0a-feb3-47c9-96d8-b44cd0d0969d@74.112.102.104:443?sni=pl.minon.pro#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
-hysteria2://0d4fee0a-feb3-47c9-96d8-b44cd0d0969d%3A0d4fee0a-feb3-47c9-96d8-b44cd0d0969d@pl.minon.pro:443?alpn=h3&fp=firefox&sni=pl.minon.pro#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
-hysteria2://0d4fee0a-feb3-47c9-96d8-b44cd0d0969d:0d4fee0a-feb3-47c9-96d8-b44cd0d0969d@pl.minon.pro:443?sni=pl.minon.pro&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
-hysteria2://gb%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@2.26.92.58:19305?sni=linen58.copperkiln.top&alpn=h3#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D
-hysteria2://de%3AKeEPe6sQMHPMhcquOfu2x0nDArSinU2N@2.26.92.58:19305?sni=linen58.copperkiln.top&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D
-hysteria2://eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4@173.249.207.119:443?sni=cfg.summerleaf.me#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@ee.chick-chirik.com:443?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK
