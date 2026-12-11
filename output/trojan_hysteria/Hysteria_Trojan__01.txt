@@ -2,8 +2,9 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 2 configs · last update: 00:45 12/12/2026
+#announce: https://t.me/vpnrouter1_bot · 3 configs · last update: 02:42 12/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://0e5cff83-4bda-4167-a6a0-d825f8c1a6c0@189.74.114.167:54183?sni=api.siltmeadow.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
+hysteria2://daa27aed-77f2-481f-91a0-8ea7f464bbb9@189.74.114.167:54183?sni=api.siltmeadow.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
+hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@84.23.52.120:443?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK
 hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@ee.chick-chirik.com:443?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK
