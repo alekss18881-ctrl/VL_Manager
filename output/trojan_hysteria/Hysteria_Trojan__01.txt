@@ -2,21 +2,11 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 15 configs · last update: 19:11 11/12/2026
+#announce: https://t.me/vpnrouter1_bot · 5 configs · last update: 21:06 11/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.52.178:443/?sni=fi3.nihaoschool.space#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
 hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@144.31.52.178:443?sni=fi3.nihaoschool.space&fp=firefox&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
 hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@fi1.nihaoschool.space:443?alpn=h3&fp=chrome&sni=fi1.nihaoschool.space#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
 hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@fi3.nihaoschool.space:443?alpn=h3&fp=chrome&sni=fi3.nihaoschool.space#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
-hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@fi3.nihaoschool.space:443?sni=fi3.nihaoschool.space&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
-hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@138.124.8.54:443/?sni=fenko.roytg.com#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
-hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@138.124.8.54:443?sni=fenko.roytg.com&fp=randomized&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
-hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@fenko.roytg.com:443?alpn=h3&fp=randomized&sni=fenko.roytg.com#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
-hysteria2://e91a08fa-f796-45e9-a55d-a9c814ccb556@fenko.roytg.com:443?sni=fenko.roytg.com&hop_interval=10#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
-hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&fp=firefox#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%5BBL%5D
-hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@82.24.142.18:443?sni=fr3.umarketvpn.pro&fp=firefox&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%5BBL%5D
-hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?alpn=h3&fp=firefox&sni=fr3.umarketvpn.pro#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%5BBL%5D
-hysteria2://0debbafb-d40b-43ec-81e8-1d2566d714c1@fr3.umarketvpn.pro:443?sni=fr3.umarketvpn.pro&fp=firefox#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%5BBL%5D
 hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@ee.chick-chirik.com:443?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK
-hysteria2://266cedf1-8ece-493e-9936-02a424748484@189.74.114.198:54183?sni=api.siltmeadow.top&fp=firefox&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
+hysteria2://558242d2-ae39-4a00-808b-8e830f09f991@api.siltmeadow.top:54183/?sni=api.siltmeadow.top#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
