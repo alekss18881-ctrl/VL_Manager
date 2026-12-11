@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 41 configs · last update: 11:39 11/12/2026
+#announce: https://t.me/vpnrouter1_bot · 41 configs · last update: 13:22 11/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://75bbb4e6-5dae-4c97-afd2-a2d8681b380a@91.198.109.130:443?sni=evn1.xnodestream.com&alpn=h3#%F0%9F%87%A6%F0%9F%87%B2%20Armenia%2C%20Yerevan%20%28Kentron%20District%29%20%7C%20%5BBL%5D
