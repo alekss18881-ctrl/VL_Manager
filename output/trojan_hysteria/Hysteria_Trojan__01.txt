@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 86 configs · last update: 07:14 12/12/2026
+#announce: https://t.me/vpnrouter1_bot · 87 configs · last update: 09:12 12/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://122153a9-76e6-459e-a41c-415406cd9505@144.31.1.222:443?sni=ledgerorder.comparecarprices.org#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
@@ -91,3 +91,4 @@ trojan://reinz@104.26.6.171:443?Host=tsg3.pages.dev&cs=TLS_ECDHE_ECDSA_WITH_AES_
 trojan://reinz@104.26.6.171:443?host=tsg3.pages.dev&insecure=1&path=%2F%3Fed%3D2560&security=tls&sni=tsg3.pages.dev&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 trojan://reinz@104.26.6.171:443?security=tls&sni=tsg3.pages.dev&type=ws&path=/?ed=2560&Host=tsg3.pages.dev#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@84.23.52.120:443?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK
+hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@ee.chick-chirik.com:443?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK
