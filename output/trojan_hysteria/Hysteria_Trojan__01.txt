@@ -2,9 +2,10 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 3 configs · last update: 03:38 12/12/2026
+#announce: https://t.me/vpnrouter1_bot · 4 configs · last update: 05:24 12/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
+trojan://UX82473651@91.243.81.119:443?type=tcp&security=tls&sni=keen-mammal.otter826.click#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Hougang%29%20%7C%20%5BBL%5D
 hysteria2://0bd0e9ad-a5e9-46a8-9382-450b43dfdb69@189.74.114.167:54183?sni=api.siltmeadow.top&fp=firefox&alpn=h3#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
 hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@84.23.52.120:443?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK
-hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@ee.chick-chirik.com:443?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK
+hysteria2://a73862da-f60c-43cb-8ce9-741ab9c709ad@189.74.114.198:54183?sni=api.siltmeadow.top#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
