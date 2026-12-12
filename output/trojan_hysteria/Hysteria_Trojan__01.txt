@@ -2,7 +2,10 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 1 configs · last update: 00:46 13/12/2026
+#announce: https://t.me/vpnrouter1_bot · 4 configs · last update: 02:33 13/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
+hysteria2://2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6@16.216.65.131:8443?insecure=1&sni=video131.dxpros.space#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Newmarket%20%7C%20%5BBL%5D
 hysteria2://2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6@16.216.65.131:8443?insecure=1&sni=video131.dxpros.space&pinSHA256=965966efec95506f1cb862b0293b187deeb1d8db78ee40b381b9543a78ff98d6#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Newmarket%20%7C%20%5BBL%5D
+hysteria2://843cb179-12a6-4d45-9df3-7fb6e8ae0ac9@194.93.61.173:443?sni=nether.cxhub.su&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5BBL%5D
+trojan://4d14d439-4f2e-4b71-a0e2-b49ed44c9396@170.114.45.6:443?host=id2.nathaya.web.id&insecure=1&path=%2Ftrojan-ws&security=tls&sni=support.nathaya.web.id&type=ws#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%2C%20Cileungsir%20%7C%20%5BBL%5D
