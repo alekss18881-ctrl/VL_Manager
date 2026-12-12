@@ -2,9 +2,8 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 3 configs · last update: 13:01 12/12/2026
+#announce: https://t.me/vpnrouter1_bot · 2 configs · last update: 14:47 12/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-trojan://4d14d439-4f2e-4b71-a0e2-b49ed44c9396@170.114.45.6:443?host=id2.nathaya.web.id&insecure=1&path=%2Ftrojan-ws&security=tls&sni=support.nathaya.web.id&type=ws#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%2C%20Cileungsir%20%7C%20%5BBL%5D
-hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@84.23.52.120:443?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK
-hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@ee.chick-chirik.com:443?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK
+trojan://88eeacb0-9bdd-4621-9ef8-74087dea7476@de01.node.qixi.best:443?type=ws&path=%2Fdownload&host=de01.node.qixi.best&security=tls&sni=de01.node.qixi.best&fp=firefox#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
+trojan://88eeacb0-9bdd-4621-9ef8-74087dea7476@de01.node.qixi.best:443?type=ws&path=%2Fdownload&host=de01.node.qixi.best&security=tls&sni=de01.node.qixi.best&fp=ios#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
