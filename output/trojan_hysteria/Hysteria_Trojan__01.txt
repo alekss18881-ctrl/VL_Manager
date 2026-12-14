@@ -2,23 +2,29 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 17 configs · last update: 03:36 14/12/2026
+#announce: https://t.me/vpnrouter1_bot · 23 configs · last update: 05:31 14/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://ZdckBHkteo9SFxcbcz7dVPw1@sync.lvregina.top:34433?sni=sync.lvregina.top&insecure=1#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Montreal%20%7C%20%5BBL%5D
-trojan://4d14d439-4f2e-4b71-a0e2-b49ed44c9396@170.114.45.6:443?host=id2.nathaya.web.id&insecure=1&path=%2Ftrojan-ws&security=tls&sni=support.nathaya.web.id&type=ws&fp=safari#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%2C%20Cileungsir%20%7C%20%5BBL%5D
+hysteria2://9ebeee3c-d294-4bef-9592-362bad1f6d71@31.77.248.102:8443?sni=fi.casaiberica.xyz#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
+hysteria2://9ebeee3c-d294-4bef-9592-362bad1f6d71@31.77.248.102:8443?sni=fi.casaiberica.xyz&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
+hysteria2://9ebeee3c-d294-4bef-9592-362bad1f6d71@92.118.91.69:443?sni=msk.casaiberica.xyz#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+trojan://4d14d439-4f2e-4b71-a0e2-b49ed44c9396@170.114.45.6:443?host=id2.nathaya.web.id&insecure=1&path=%2Ftrojan-ws&security=tls&sni=support.nathaya.web.id&type=ws&fp=android#%F0%9F%87%AE%F0%9F%87%A9%20Indonesia%2C%20Cileungsir%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.163:443?mode=auto&path=%2F&security=tls&insecure=1&host=mi4utu834wxu.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.163:443?mode=auto&path=%2F&security=tls&insecure=1&host=mi4utu834wxu.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=qq#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.163:443?mode=auto&path=%2F&security=tls&insecure=1&host=mi4utu834wxu.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=safari#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.163:443?mode=auto&path=/&security=tls&insecure=1&host=mi4utu834wxu.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=ios#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=qq#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=safari#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=/&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+hysteria2://16298f9a-3903-47d6-a20f-f7b8fe5da295@189.74.114.169:54183?sni=api.siltmeadow.top&fp=firefox#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
 hysteria2://16298f9a-3903-47d6-a20f-f7b8fe5da295@189.74.114.169:54183?sni=api.siltmeadow.top&fp=firefox&alpn=h3#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
+hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@84.23.52.120:443/?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK
+hysteria2://fe46a700-2331-4940-9b05-21c9d5ae87b1@ee.chick-chirik.com:443/?sni=nl.chick-chirik.com#%F0%9F%87%AA%F0%9F%87%AA%20Estonia%20%5B%2ACIDR%5D%20VK
+trojan://k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA@80.66.65.203:8443?security=tls&sni=achieve.shubnechkin.online&alpn=http%2F1.1&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 trojan://k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA@80.66.65.203:8443?security=tls&sni=achieve.shubnechkin.online&alpn=http%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-trojan://k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA@80.66.65.203:8443?security=tls&sni=achieve.shubnechkin.online&alpn=http%2F1.1&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-trojan://k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA@80.66.65.203:8443?security=tls&sni=achieve.shubnechkin.online&alpn=http%2F1.1&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-trojan://k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA@achieve.shubnechkin.online:8443?type=tcp&security=tls&sni=achieve.shubnechkin.online&alpn=http%2F1.1&fp=android#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
+trojan://k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA@80.66.65.203:8443?security=tls&sni=achieve.shubnechkin.online&alpn=http%2F1.1&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+trojan://k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA@achieve.shubnechkin.online:8443?type=tcp&security=tls&sni=achieve.shubnechkin.online&alpn=http%2F1.1&fp=android#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+trojan://k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA@achieve.shubnechkin.online:8443?type=tcp&security=tls&sni=achieve.shubnechkin.online&alpn=http%2F1.1&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 trojan://k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA@achieve.shubnechkin.online:8443?type=tcp&security=tls&sni=achieve.shubnechkin.online&alpn=http%2F1.1&fp=chrome#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
-trojan://k5fH7AkKUyDXFwJZ7JqcSg9c8dSo1qtA@achieve.shubnechkin.online:8443?type=tcp&security=tls&sni=achieve.shubnechkin.online&alpn=http%2F1.1&fp=safari#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%7C%20%5B%2ACIDR%5D
