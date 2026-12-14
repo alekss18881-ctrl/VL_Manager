@@ -2,37 +2,57 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 31 configs · last update: 16:25 14/12/2026
+#announce: https://t.me/vpnrouter1_bot · 51 configs · last update: 18:41 14/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://0b2e2d05-9ecb-4229-8f96-534bbf9d06bb@42.200.173.250:22469?sni=www.78778m.cn#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5BBL%5D
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?headerType=none&encryption=none&sni=dc1.evilnet.lat#%F0%9F%87%A7%F0%9F%87%B7%20Brazil%2C%20S%C3%A3o%20Paulo%20%7C%20%5BBL%5D
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?insecure=1&sni=dc1.evilnet.lat#%F0%9F%87%A7%F0%9F%87%B7%20Brazil%2C%20S%C3%A3o%20Paulo%20%7C%20%5BBL%5D
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#%F0%9F%87%A7%F0%9F%87%B7%20Brazil%2C%20S%C3%A3o%20Paulo%20%7C%20%5BBL%5D
 hysteria2://ZdckBHkteo9SFxcbcz7dVPw1@38.75.194.235:34433?sni=sync.lvregina.top#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Montreal%20%7C%20%5BBL%5D
-hysteria2://2c2fd1a3-3178-4c85-a835-cbe9cb4274e5@42.200.173.250:24249?sni=www.78778m.cn#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
-hysteria2://8f1b2918-5442-47d8-81c1-43dc47a502c7@42.200.173.250:35932?sni=www.78778m.cn#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
+hysteria2://ZdckBHkteo9SFxcbcz7dVPw1@sync.lvregina.top:34433?sni=sync.lvregina.top&insecure=1#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Montreal%20%7C%20%5BBL%5D
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.83.219:443/?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Minoh%20%28Saitoaokita%29%20%7C%20%5BBL%5D
+hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=off%2Cjp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Minoh%20%28Saitoaokita%29%20%7C%20%5BBL%5D
 hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?sni=bing.com&alpn=h3&insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Minoh%20%28Saitoaokita%29%20%7C%20%5BBL%5D
-hysteria2://bwKo1u_r-UpjELxU0RFg2Wsaqm2OWpOXzk0-Ee65x8rgcbp87yOu3cPh6yFTi0dO@208.123.119.252:443?insecure=1#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-hysteria2://bwKo1u_r-UpjELxU0RFg2Wsaqm2OWpOXzk0-Ee65x8rgcbp87yOu3cPh6yFTi0dO@208.123.119.252:50211?sni=208.123.119.252#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-hysteria2://244e33b84b50218452f1f181e7dc28ec@132.226.73.55:443?insecure=1&sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Phoenix%20%7C%20%5BBL%5D
-trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@kaizen-hk-1.gocmydns.com:443?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
-trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@kaizen-hk-2.gocmydns.com:443?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
+hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443/?insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Shibuya%20City%20%7C%20%5BBL%5D
+hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160/?insecure=1&sni=152-69-231-175.liao.kdns.fr#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2C%20Chuncheon-si%20%7C%20%5BBL%5D
+hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=off%2Ckr#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2C%20Chuncheon-si%20%7C%20%5BBL%5D
+hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=www.bing.com%2Ckr#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2C%20Yangcheondong%20%7C%20%5BBL%5D
+hysteria2://maintell@152.70.237.123:2053?insecure=1&sni=bing.comsocks5%3A%2F%2F152.70.237.238%3A3128#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2C%20Yangcheondong%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443/?insecure=1&sni=vk.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=speedtest.tinkoff.ru#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+hysteria2://gf1%3Agfhysteria2024@5.129.235.85:443?insecure=1&sni=www.linux.com#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.163:13337?insecure=1&sni=mother-earth.fyi#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.190:13337?sni=mother-earth.fyi&alpn=h3#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D
+hysteria2://fce629d692a7b1ad71a17dae29d8b3c6@172.87.24.53:8443?insecure=1#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
+hysteria2://4afd4e1b1b0edd429b10d800a1cf64a7@47.89.232.46:8443?insecure=1&sni=hysteria2.local%2Cus#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Minkler%20%7C%20%5BBL%5D
+hysteria2://8dOHZ13sx33R1%2FPQbhTK%2Fw%3D%3D@34.24.25.1:443?sni=bing.com&insecure=1#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20North%20Charleston%20%7C%20%5BBL%5D
+hysteria2://eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4@173.249.207.119:443?sni=cfg.summerleaf.me#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@kaizen-hk-3.gocmydns.com:443?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
 trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@kaizen-hk-8.gocmydns.com:443?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Kam%20Tin%20%7C%20%5BBL%5D
 trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@kaizen-hk-9.gocmydns.com:443?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Kam%20Tin%20%7C%20%5BBL%5D
+trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?allowInsecure=1&insecure=1&type=tcp&security=tls#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%5BBL%5D
+trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?security=tls&insecure=1&allowInsecure=1&fp=chrome&alpn=h2%2Chttp%2F1.1&type=tcp#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%5BBL%5D
+trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:769?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Koto-ku%20%28Toyosu%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:764?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Hougang%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:763?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2C%20Seo-gu%20%7C%20%5BBL%5D
 trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@kaizen-tw-6.paolu.co:443?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2C%20Taipei%20%7C%20%5BBL%5D
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=hk.catxstar.com&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%2C%20London%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.163:443?mode=auto&path=%2F&security=tls&insecure=1&host=mi4utu834wxu.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.163:443?mode=auto&path=%2F&security=tls&insecure=1&host=mi4utu834wxu.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=qq#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.163:443?mode=auto&path=%2F&security=tls&insecure=1&host=mi4utu834wxu.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=safari#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.163:443?mode=auto&path=/&security=tls&insecure=1&host=mi4utu834wxu.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=ios#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=qq#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=safari#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=/&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+trojan://GangUs2026Tr0jan@38.80.191.149:8444?security=tls&sni=www.tesla.com&allowInsecure=1&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
+trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:766?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:760?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20New%20York%20%7C%20%5BBL%5D
+trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.163:443?mode=auto&path=/&security=tls&insecure=1&host=mi4utu834wxu.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Reston%20%28Hunter%20Mill%20District%29%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&fp=chrome&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D
-trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:763?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%B7%20%F0%9F%87%B0%F0%9F%87%B7%20%7C%20%5BBL%5D
-trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:768?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20%7C%20%5BBL%5D
-trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:769?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AF%F0%9F%87%B5%20%7C%20%5BBL%5D
-trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:764?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B8%F0%9F%87%AC%20%7C%20%5BBL%5D
-trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:767?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20%7C%20%5BBL%5D
-trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:760?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
-trojan://29db38f0-e302-3768-8867-0b9bf00c77e4cmynw@gtm-6wr2p27i310-ng.gocmydns.com:766?security=tls&sni=www.zueuqnpjvcllc.co&allowInsecure=1&type=grpc&authority=&serviceName=mm_grpc&mode=gun#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
+hysteria2://eb9de982-1556-42ca-88b3-01e2dc860ca8@189.74.114.169:54183?sni=api.siltmeadow.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
 hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.83.219:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+trojan://ecwAy_YmyuP6GpqkmJWWNsXbB6Rj_M69@80.66.65.203:8443?security=tls&sni=achieve.shubnechkin.online&alpn=http%2F1.1&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%5B%2ACIDR%5D
