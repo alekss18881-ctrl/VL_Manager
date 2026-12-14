@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 129 configs · last update: 07:30 14/12/2026
+#announce: https://t.me/vpnrouter1_bot · 132 configs · last update: 09:45 14/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 trojan://c08498df-c401-4371-b517-159ccd497137@172.66.42.45:2087?path=%2Fstream%2FDEVCOP%2F159ccd497137%2Fcf-direct%3Fed%3D2048&security=tls&insecure=0&host=vota-hp92.kabe-j644wz.workers.dev&fp=random&type=ws&allowInsecure=0&sni=vota-hp92.kabe-j644wz.workers.dev#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D
@@ -134,3 +134,6 @@ trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@188.114.98.0:443?security=tls&type
 trojan://trojan@104.18.35.86:8443?security=tls&sni=longwanghen.pages.dev&type=ws&path=/&Host=longwanghen.pages.dev#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5BBL%5D
 trojan://zhs000666@172.66.0.118:443?host=666-4sd.pages.dev&insecure=0&path=/%3Fed%3D2560%26proxyip%3Dts.hpc.tw&security=tls&sni=666-4sd.pages.dev&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B7%F0%9F%87%BA%20%7C%20%5BBL%5D
 trojan://f426d3c9-fb43-43c0-868b-898dfa451a74@101.99.76.88:2053?sni=likejennie.pages.dev&fp=firefox&type=ws&path=%2F&host=likejennie.pages.dev&security=tls#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AE%F0%9F%87%AA%20%F0%9F%87%AE%F0%9F%87%B6%20%F0%9F%87%B3%F0%9F%87%B1%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
+hysteria2://e6233a37-2b77-4742-979a-24b2d51529f5@189.74.114.169:54183?sni=api.siltmeadow.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
+trojan://bd0ap1CQE_VVDuUQ0kyJ_YSF2KuzDNPk@video.rf-video.cloud:443?type=grpc&security=tls&sni=video.rf-video.cloud&alpn=h2&serviceName=trgrpc&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AC%F0%9F%87%A7%20%7C%20%5B%2ACIDR%5D
+trojan://bd0ap1CQE_VVDuUQ0kyJ_YSF2KuzDNPk@video.rf-video.cloud:443?type=grpc&security=tls&sni=video.rf-video.cloud&alpn=h2&serviceName=trgrpc&fp=qq#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AC%F0%9F%87%A7%20%5B%2ACIDR%5D
