@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 95 configs · last update: 21:54 15/12/2026
+#announce: https://t.me/vpnrouter1_bot · 99 configs · last update: 23:55 15/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?headerType=none&encryption=none&sni=dc1.evilnet.lat#%F0%9F%87%A7%F0%9F%87%B7%20Brazil%2C%20S%C3%A3o%20Paulo%20%7C%20%5BBL%5D
@@ -99,4 +99,8 @@ trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=safari#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=/&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://GangUs2026Tr0jan@38.80.191.149:8444?security=tls&sni=www.tesla.com&allowInsecure=1&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
-hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+hysteria2://22447f23-cd59-4539-8b2d-2835bb626347@189.74.114.174:54183?sni=yandex.volgatrassa.top&fp=firefox&alpn=h3#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
+hysteria2://2b917b80-b6dc-4f4a-a996-1690cd9d4352@189.74.114.174:54183?sni=yandex.volgatrassa.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?sni=www.godotengine.org&insecure=1#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+hysteria2://22447f23-cd59-4539-8b2d-2835bb626347@189.74.114.206:54183?sni=yandex.volgatrassa.top&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
+hysteria2://22447f23-cd59-4539-8b2d-2835bb626347@yandex.volgatrassa.top:54183/?sni=yandex.volgatrassa.top#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
