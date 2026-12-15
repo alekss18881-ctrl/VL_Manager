@@ -1,0 +1,10 @@
+#profile-title: Hysteria_Trojan__02
+#profile-update-interval: 1
+#support-url: https://t.me/vpnrouter1_bot
+#profile-web-page-url: https://github.com/ПУСТО
+#announce: https://t.me/vpnrouter1_bot · 3 configs · last update: 12:48 15/12/2026
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+
+trojan://f426d3c9-fb43-43c0-868b-898dfa451a74@107.189.2.206:8443?security=tls&sni=likejennie.pages.dev&type=ws&path=/#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%AD%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%AE%F0%9F%87%AA%20%7C%20%5BBL%5D
+hysteria2://b1b85aa6-8483-4b7e-b77b-8a53a2983b21@189.74.114.172:54183?sni=yandex.volgatrassa.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
+hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
