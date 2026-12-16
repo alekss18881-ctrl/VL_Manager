@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 52 configs · last update: 13:36 16/12/2026
+#announce: https://t.me/vpnrouter1_bot · 51 configs · last update: 14:33 16/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?path=/&security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ganniniang-hahaha.pages.dev#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
@@ -56,4 +56,3 @@ trojan://f426d3c9-fb43-43c0-868b-898dfa451a74@107.189.2.206:8443?security=tls&sn
 trojan://trojan@172.64.153.61:8443?Host=longwanghen.pages.dev&path=/&security=tls&sni=longwanghen.pages.dev&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
 hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.38.181:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-hysteria2://2WfsTR3PvPGMllVw6fhDy9CHEr9T3ciH7a7W8g@89.111.141.132:9445?sni=aiapi.aiagenfordocru.ru#%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
