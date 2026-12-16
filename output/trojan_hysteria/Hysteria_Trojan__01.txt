@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 107 configs · last update: 01:54 16/12/2026
+#announce: https://t.me/vpnrouter1_bot · 107 configs · last update: 03:43 16/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?insecure=1&sni=dc1.evilnet.lat#%F0%9F%87%A7%F0%9F%87%B7%20Brazil%2C%20S%C3%A3o%20Paulo%20%7C%20%5BBL%5D
