@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 108 configs · last update: 08:25 16/12/2026
+#announce: https://t.me/vpnrouter1_bot · 110 configs · last update: 09:23 16/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?insecure=1&sni=bing.com%2Cjp#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5BBL%5D
@@ -108,8 +108,10 @@ trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=/&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://GangUs2026Tr0jan@38.80.191.149:8444?security=tls&sni=www.tesla.com&allowInsecure=1&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
 trojan://SvCfTrojanbcdd0a945ddc@188.114.98.0:443?security=tls&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&sni=proxy.csctvawtfagent.com&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D
+hysteria2://bd38d2fe-b680-4441-b33c-0f2d3baa6fb7@189.74.114.175:54183?sni=streamquay.top&fp=firefox#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
 hysteria2://bd38d2fe-b680-4441-b33c-0f2d3baa6fb7@189.74.114.175:54183?sni=streamquay.top&fp=firefox&alpn=h3#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
 hysteria2://dc45b818-f610-40d2-8705-b719e37e0913@189.74.114.175:54183?sni=streamquay.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
 hysteria2://0xJ5rAQVkpnQxcwec26DWh@188.225.39.176:443?insecure=1&sni=www.godotengine.org#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
+hysteria2://bd38d2fe-b680-4441-b33c-0f2d3baa6fb7@189.74.114.207:54183?sni=streamquay.top#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
 hysteria2://bd38d2fe-b680-4441-b33c-0f2d3baa6fb7@189.74.114.207:54183?sni=streamquay.top&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
 hysteria2://dc45b818-f610-40d2-8705-b719e37e0913@streamquay.top:54183/?sni=streamquay.top#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
