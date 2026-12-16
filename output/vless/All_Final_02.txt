@@ -2,48 +2,40 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 42 configs · last update: 23:13 16/12/2026
+#announce: https://t.me/vpnrouter1_bot · 34 configs · last update: 00:21 17/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.67.146.84:2052?encryption=none&security=none&packetEncoding=xudp&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
-vless://83c44052-7b61-4b4e-8e23-7f7e27c6ce16@212.109.218.189:443?encryption=none&security=reality&sni=www.lenovo.com&fp=firefox&pbk=HptpbUtBYzM5JPdWO-wbN9oyv8_J9xkI_f7kU75E0RE&sid=0c203e78519eb899&flow=xtls-rprx-vision&type=tcp#UnitedStatesCIDR
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@185.125.50.21:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=chrome&alpn=http%2F1.1&type=ws&path=/cdn/v3/live#GermanyFrankfurtamMainBL
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=safari&type=ws&path=/cdn/v3/live#GermanyFrankfurtamMainBL
-vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.18.0.1:2052?encryption=none&security=none&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@185.125.50.21:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=firefox&alpn=http%2F1.1&type=ws&path=/cdn/v3/live&host=st3b6e5.rumedia-cdn.com#GermanyFrankfurtamMainBL
-vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@eu02.123450908.xyz:2052?encryption=none&security=none&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=ios&type=ws&path=/cdn/v3/live#GermanyFrankfurtamMainBL
-vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.67.156.116:2052?encryption=none&security=none&packetEncoding=xudp&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@cedar74.tidecanvas.top:443?encryption=none&security=tls&sni=cedar74.tidecanvas.top&fp=ios&alpn=http%2F1.1&type=ws&path=/api/wash/v74-de&host=cedar74.tidecanvas.top#Anycast-IPCIDRVK
 vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=ios&type=ws&path=/cdn/v3/live&host=st3b6e5.rumedia-cdn.com#GermanyFrankfurtamMainBL
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=chrome&allowInsecure=0&type=ws&path=/cdn/v3/live&host=st3b6e5.rumedia-cdn.com#GermanyFrankfurtamMainBL
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=firefox&alpn=http%2F1.1&packetEncoding=xudp&type=ws&path=/cdn/v3/live&host=st3b6e5.rumedia-cdn.com#GermanyFrankfurtamMainBL
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=edge&type=ws&path=/cdn/v3/live#GermanyFrankfurtamMainBL
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@167.17.64.42:52014?encryption=none&security=reality&sni=cloudflare.com&fp=safari&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&flow=xtls-rprx-vision&type=tcp#FranceParisBL
-vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.17.3.81:2052?encryption=none&security=none&packetEncoding=xudp&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@185.125.50.21:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=chrome&type=ws&path=/cdn/v3/live#GermanyFrankfurtamMainBL
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@38.91.101.135:52014?encryption=none&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&flow=xtls-rprx-vision&type=tcp#..BL
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=firefox&type=ws&path=/cdn/v3/live#GermanyFrankfurtamMainBL
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=edge&type=ws&path=/cdn/v3/live&host=st3b6e5.rumedia-cdn.com#GermanyFrankfurtamMainBL
-vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.21.63.142:2052?encryption=none&security=none&packetEncoding=xudp&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=safari&allowInsecure=0&type=ws&path=/cdn/v3/live&host=st3b6e5.rumedia-cdn.com#GermanyFrankfurtamMainBL
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=chrome&alpn=http%2F1.1&type=ws&path=/cdn/v3/live&host=st3b6e5.rumedia-cdn.com#GermanyFrankfurtamMainBL
-vless://1d1eda2e-0bd7-4478-877b-1c5425c6c4dd@cloud-de04.dynv6.net:8443?encryption=none&security=reality&sni=tradingview.com&fp=chrome&pbk=yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38&sid=8f3c6e2a1b5d4f09&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#UnitedStatesNewarkCentralBusinessDistrictBL
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.20.160.11:443?encryption=none&security=tls&sni=uk1.connectsuite.org&fp=chrome&type=ws&path=/cdn-cgi/ws&host=uk1.connectsuite.org#UnitedKingdomBL
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=chrome&type=ws&path=/cdn/v3/live#GermanyFrankfurtamMainBL
-vless://fbe22815-0718-4eae-816f-e91c67d15b54@185.125.50.21:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=firefox&allowInsecure=0&type=ws&path=/cdn/v3/live#GermanyFrankfurtamMainBL
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.20.160.11:443?encryption=none&security=tls&sni=uk1.connectsuite.org&fp=firefox&type=ws&path=/cdn-cgi/ws&host=uk1.connectsuite.org#UnitedKingdomBL
-vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.64.229.129:2052?encryption=none&security=none&packetEncoding=xudp&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
-vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?encryption=none&security=tls&sni=cedar74.tidecanvas.top&fp=safari&alpn=http%2F1.1&type=ws&path=/api/wash/v74-de&host=cedar74.tidecanvas.top#Anycast-IPCIDRVK
 vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.20.160.11:443?encryption=none&security=tls&sni=uk1.connectsuite.org&fp=chrome&type=ws&path=/cdn-cgi/ws#UnitedKingdomBL
-vless://14288ba3-e8e7-4287-bd29-992eb1c40958@unpkg.com:443?encryption=none&security=tls&sni=ws.holograms.media&fp=chrome&type=ws&path=/ws&host=ws.holograms.media#Anycast-IPBL
-vless://ac1b4994-a9db-4b34-a5d6-70fcd0591b0a@146.185.242.74:443?encryption=none&security=tls&sni=cedar74.tidecanvas.top&fp=chrome&alpn=http%2F1.1&type=ws&path=/api/wash/v74-de&host=cedar74.tidecanvas.top#Anycast-IPCIDRVK
-vless://14288ba3-e8e7-4287-bd29-992eb1c40958@104.21.84.217:443?encryption=none&security=tls&sni=ws.holograms.media&fp=chrome&type=ws&path=/ws&host=ws.holograms.media#Anycast-IPBL
+vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.20.160.11:443?encryption=none&security=tls&sni=uk1.connectsuite.org&fp=chrome&type=ws&path=/cdn-cgi/ws&host=uk1.connectsuite.org#UnitedKingdomBL
+vless://95967c4e-f3ed-441c-b593-1b1e70f6154a@185.86.147.204:14443?encryption=none&security=tls&sni=ras.rtkdvbr.cc&fp=chrome&type=ws&path=/euapws&host=ras.rtkdvbr.cc#TheNetherlandsCIDRVK
+vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.20.160.11:443?encryption=none&security=tls&sni=uk1.connectsuite.org&fp=firefox&type=ws&path=/cdn-cgi/ws#UnitedKingdomBL
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.67.146.84:2052?encryption=none&security=none&packetEncoding=xudp&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@eu02.123450908.xyz:2052?encryption=none&security=none&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://86fc90d5-67de-46cb-b1b9-c98067c80df9@91.132.190.191:443?encryption=none&security=reality&sni=www.wildberries.ru&fp=firefox&pbk=vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs&sid=793396d68d218397&flow=xtls-rprx-vision&type=tcp#TheNetherlandsAmsterdamBL
+vless://fda89998-7e9a-4494-857a-cd0d00661b58@51.20.160.11:443?encryption=none&security=tls&sni=uk1.connectsuite.org&fp=firefox&type=ws&path=/cdn-cgi/ws&host=uk1.connectsuite.org#UnitedKingdomBL
+vless://fbe22815-0718-4eae-816f-e91c67d15b54@191.217.215.228:2096?encryption=none&security=tls&sni=st3b6e5.rumedia-cdn.com&fp=edge&type=ws&path=/cdn/v3/live#GermanyFrankfurtamMainBL
+vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=firefox&type=ws&path=/api/notes/v128-fi#Anycast-IPCIDRVK
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.18.0.1:2052?encryption=none&security=none&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.67.156.116:2052?encryption=none&security=none&packetEncoding=xudp&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
 vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.97.6:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
-vless://ddba5bcc-f901-4188-bdb1-a1e725463763@31.58.191.140:8443?encryption=none&security=reality&sni=aws.amazon.com&fp=firefox&pbk=X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc&sid=75add29ad308a69f&packetEncoding=xudp&type=tcp#IranIsfahanBL
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=safari&alpn=http%2F1.1&type=ws&path=/api/notes/v128-fi&host=notes128.gazette.help#FinlandCIDRVK
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=ios&alpn=http%2F1.1&type=ws&path=/api/notes/v128-fi&host=notes128.gazette.help#FinlandCIDRVK
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=firefox&type=ws&path=/api/notes/v128-fi#FinlandCIDRVK
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=edge&alpn=http%2F1.1&type=ws&path=/api/notes/v128-fi&host=notes128.gazette.help#FinlandCIDRVK
-vless://14288ba3-e8e7-4287-bd29-992eb1c40958@ws.holograms.media:443?encryption=none&security=tls&sni=ws.holograms.media&fp=chrome&type=ws&path=/ws&host=ws.holograms.media#Anycast-IPBL
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=firefox&alpn=http%2F1.1&type=ws&path=/api/notes/v128-fi&host=notes128.gazette.help#FinlandCIDRVK
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=edge&type=ws&path=/api/notes/v128-fi#FinlandCIDRVK
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.67.118.45:2052?encryption=none&security=none&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://0ef50eb6-5115-4809-8092-ae42e254aa83@216.167.119.75:40410?encryption=none&security=reality&sni=explore.amd.com&fp=firefox&pbk=wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw&sid=d24288ca&flow=xtls-rprx-vision&type=tcp#UnitedStatesNewYorkBL
+vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=safari&alpn=http%2F1.1&type=ws&path=/api/notes/v128-fi&host=notes128.gazette.help#Anycast-IPCIDRVK
+vless://7a87d516-058e-495a-bc09-e527178639b4@jp.075661.xyz:46935?encryption=none&security=reality&sni=yahoo.com&fp=random&pbk=MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4&sid=e582410c5e3ccd68&flow=xtls-rprx-vision&type=tcp#JapanInzaiOtsukaBL
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.19.45.205:2052?encryption=none&security=none&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://7a87d516-058e-495a-bc09-e527178639b4@jp.075661.xyz:46935?encryption=none&security=reality&sni=yahoo.com&fp=chrome&pbk=MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4&sid=e582410c5e3ccd68&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#JapanInzaiOtsukaBL
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.64.229.129:2052?encryption=none&security=none&packetEncoding=xudp&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=firefox&alpn=http%2F1.1&type=ws&path=/api/notes/v128-fi&host=notes128.gazette.help#Anycast-IPCIDRVK
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.24.0.1:2052?encryption=none&security=none&packetEncoding=xudp&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=edge&type=ws&path=/api/notes/v128-fi#Anycast-IPCIDRVK
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.19.9.47:2052?encryption=none&security=none&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=edge&alpn=http%2F1.1&type=ws&path=/api/notes/v128-fi&host=notes128.gazette.help#Anycast-IPCIDRVK
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.17.3.81:2052?encryption=none&security=none&packetEncoding=xudp&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=chrome&alpn=http%2F1.1&type=ws&path=/api/notes/v128-fi#Anycast-IPCIDRVK
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@172.64.150.43:2052?encryption=none&security=none&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=ios&alpn=http%2F1.1&type=ws&path=/api/notes/v128-fi&host=notes128.gazette.help#Anycast-IPCIDRVK
+vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=android&alpn=http%2F1.1&type=ws&path=/api/notes/v128-fi&host=notes128.gazette.help#Anycast-IPCIDRVK
+vless://5744e593-1cc8-48fa-b8ca-57cd494fe35b@104.19.45.195:2052?encryption=none&security=none&type=ws&path=/rain1226&host=eu02.123450908.xyz#Anycast-IPBL
+vless://e598c27d-3a29-4e29-83bb-58f0feb7a0c1@37.139.40.128:443?encryption=none&security=tls&sni=notes128.gazette.help&fp=firefox&alpn=http%2F1.1&type=ws&path=/api/notes/v128-de&host=notes128.gazette.help#Anycast-IPCIDRVK
