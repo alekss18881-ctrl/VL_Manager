@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 94 configs · last update: 22:28 17/12/2026
+#announce: https://t.me/vpnrouter1_bot · 89 configs · last update: 23:15 17/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?sni=dc1.evilnet.lat#%F0%9F%87%A7%F0%9F%87%B7%20Brazil%2C%20S%C3%A3o%20Paulo%20%7C%20%5BBL%5D
@@ -94,8 +94,3 @@ trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=ios#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=qq#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=safari#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@base2.enclave-cloud.com:8001?type=tcp&security=reality&sni=static.anmbl.com&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&sid=43dcff53849b81e6&fp=qq#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@base2.enclave-cloud.com:8001?type=tcp&security=reality&sni=static.anmbl.com&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&sid=43dcff53849b81e6&fp=android#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@base2.enclave-cloud.com:8001?type=tcp&security=reality&sni=static.anmbl.com&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&sid=43dcff53849b81e6&fp=chrome#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@base2.enclave-cloud.com:8001?type=tcp&security=reality&sni=static.anmbl.com&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&sid=43dcff53849b81e6&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@base2.enclave-cloud.com:8001?type=tcp&security=reality&sni=static.anmbl.com&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&sid=43dcff53849b81e6&fp=safari#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%7C%20%5B%2ACIDR%5D
