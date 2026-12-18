@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 173 configs · last update: 09:18 18/12/2026
+#announce: https://t.me/vpnrouter1_bot · 167 configs · last update: 10:47 18/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://Tgl1IeAIUEOdOOXR@b41b14h.de24.hopnode.icu:25690?insecure=1&sni=b41b14h.de24.hopnode.icu#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%2C%20Istanbul%20%7C%20%5BBL%5D
@@ -170,11 +170,5 @@ trojan://42611d09-569f-4d3b-ab8b-6114e41e2aa1@us02.node.qixi.best:443?type=ws&pa
 trojan://273e3ba1-ef63-47c1-88db-c368bf1e8736@172.64.151.252:443?security=tls&type=ws&host=musetest.pages.dev&fp=chrome&sni=musetest.pages.dev&path=%2F&encryption=none&alpn=#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
 trojan://e7TTceggMwUMg%2BaFN:F4@188.114.97.0:443?security=tls&sni=Apkd964o1oghltGhhT0L0oF.PAGEs.DeV&type=ws&path=/tr/K6yFgCX8e93ySqOO4K?ed=2560#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 trojan://xhl549341@cf.090227.xyz:443?security=tls&sni=tro.baiyi.cloudns.org&type=ws&host=tro.baiyi.cloudns.org&path=%2F#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
-trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@185.86.145.142:10458?security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
-trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@185.86.145.142:10458?security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
-trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@suzdal-divan.xrent.cloud:10458?type=tcp&security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
-trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@suzdal-divan.xrent.cloud:10458?type=tcp&security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
-trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@185.86.145.142:10458?security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=edge#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D%20VK
-trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@185.86.145.142:10458?security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D%20VK
-trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@suzdal-divan.xrent.cloud:10458?type=tcp&security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D%20VK
-trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@suzdal-divan.xrent.cloud:10458?type=tcp&security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D%20VK
+hysteria2://145d697e-d4ae-4ffa-a0dc-699361ad9b7f@189.74.114.179:54183?sni=volgawavegrid.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
+hysteria2://922f1550-a10c-4f15-b696-effa7726df4a@189.74.114.179:54183?sni=volgawavegrid.top&fp=firefox&alpn=h3#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
