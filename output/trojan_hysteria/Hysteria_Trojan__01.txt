@@ -2,24 +2,16 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 18 configs · last update: 03:02 18/12/2026
+#announce: https://t.me/vpnrouter1_bot · 10 configs · last update: 04:38 18/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=www.bing.com%2Ckr%2Ckr#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2C%20Yangcheondong%20%7C%20%5BBL%5D
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?insecure=1#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2C%20Taoyuan%20%7C%20%5BBL%5D
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
-trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.163:443?mode=auto&path=%2F&security=tls&insecure=1&host=mi4utu834wxu.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.163:443?mode=auto&path=%2F&security=tls&insecure=1&host=mi4utu834wxu.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.163:443?mode=auto&path=%2F&security=tls&insecure=1&host=mi4utu834wxu.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=qq#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.163:443?mode=auto&path=%2F&security=tls&insecure=1&host=mi4utu834wxu.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=safari#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=ios#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=qq#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-trojan://PZ21Lf0lOv43ISp3wWtpOg@90.98.22.173:443?mode=auto&path=%2F&security=tls&insecure=1&host=i4jrcuk8lvn2.global.ssl.fastly.net&type=xhttp&allowInsecure=1&sni=office.net&fp=safari#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+trojan://42611d09-569f-4d3b-ab8b-6114e41e2aa1@us01.node.qixi.best:443?type=ws&path=%2Fdownload&host=us01.node.qixi.best&security=tls&sni=us01.node.qixi.best&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&type=ws&path=/trojan-cf&Host=proxy.csctvawtfagent.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D
+trojan://42611d09-569f-4d3b-ab8b-6114e41e2aa1@us02.node.qixi.best:443?type=ws&path=%2Fdownload&host=us02.node.qixi.best&security=tls&sni=us02.node.qixi.best&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
+hysteria2://018cf824-0dc2-4d93-90a4-9c1ae37004c0@189.74.114.211:54183?sni=volgawavegrid.top&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
 hysteria2://018cf824-0dc2-4d93-90a4-9c1ae37004c0@189.74.114.211:54183?sni=volgawavegrid.top&fp=firefox&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
-trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@185.86.145.142:10458?security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
-trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@185.86.145.142:10458?security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
-trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@suzdal-divan.xrent.cloud:10458?type=tcp&security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
-trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@suzdal-divan.xrent.cloud:10458?type=tcp&security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
 trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@suzdal-divan.xrent.cloud:10458?type=tcp&security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%7C%20%5B%2ACIDR%5D%20VK
+trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@185.86.145.142:10458?security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D%20VK
+trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@185.86.145.142:10458?security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D%20VK
 trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@185.86.145.142:10458?security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=safari#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D%20VK
+trojan://7k-YBW9HFczgbY-ne7Kd97HuEg5jBVjr@suzdal-divan.xrent.cloud:10458?type=tcp&security=tls&sni=ru1.quickgo.cc&alpn=http%2F1.1&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D%20VK
