@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 173 configs · last update: 08:24 18/12/2026
+#announce: https://t.me/vpnrouter1_bot · 173 configs · last update: 09:18 18/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://Tgl1IeAIUEOdOOXR@b41b14h.de24.hopnode.icu:25690?insecure=1&sni=b41b14h.de24.hopnode.icu#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%2C%20Istanbul%20%7C%20%5BBL%5D
