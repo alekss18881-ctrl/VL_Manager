@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 14 configs · last update: 12:26 18/12/2026
+#announce: https://t.me/vpnrouter1_bot · 16 configs · last update: 13:24 18/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://Tgl1IeAIUEOdOOXR@b41b14h.de24.hopnode.icu:25690?insecure=1&sni=b41b14h.de24.hopnode.icu#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%2C%20Istanbul%20%7C%20%5BBL%5D
@@ -19,3 +19,5 @@ trojan://zhs000666@172.66.0.118:443?host=666-4sd.pages.dev&insecure=0&path=%2F%3
 trojan://zhs000666@172.66.0.118:443?security=tls&sni=666-4sd.pages.dev&fp=chrome&type=ws&path=%2F#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
 trojan://50414e45-4c5f-5a45-5553-0bc3065943fb@knz9lvezu0ds.mooiieenn.workers.dev:443?path=/stream/PANEL_ZEUS/0bc3065943fb&security=tls&fm={
 trojan://42611d09-569f-4d3b-ab8b-6114e41e2aa1@us02.node.qixi.best:443?type=ws&path=%2Fdownload&host=us02.node.qixi.best&security=tls&sni=us02.node.qixi.best&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
+hysteria2://da7f7def-0756-4060-b7ec-0189991d2b78@189.74.114.211:54183?sni=volgawavegrid.top#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
+hysteria2://fbcdf2f6-cd69-4363-869a-751e69b717b3@189.74.114.211:54183?sni=volgawavegrid.top&fp=firefox&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
