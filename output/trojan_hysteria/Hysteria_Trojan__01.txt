@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 152 configs · last update: 09:15 19/12/2026
+#announce: https://t.me/vpnrouter1_bot · 151 configs · last update: 10:33 19/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 trojan://c08498df-c401-4371-b517-159ccd497137@172.66.42.45:2087?path=%2Fstream%2FDEVCOP%2F159ccd497137%2Fcf-direct%3Fed%3D2048&security=tls&insecure=0&host=vota-hp92.kabe-j644wz.workers.dev&fp=random&type=ws&allowInsecure=0&sni=vota-hp92.kabe-j644wz.workers.dev#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D
@@ -156,4 +156,3 @@ trojan://xhl549341@cf.090227.xyz:443?security=tls&sni=tro.baiyi.cloudns.org&type
 trojan://f426d3c9-fb43-43c0-868b-898dfa451a74@194.5.98.83:8443?security=tls&sni=likejennie.pages.dev&type=ws&path=/#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B3%F0%9F%87%B4%20%7C%20%5BBL%5D
 trojan://f426d3c9-fb43-43c0-868b-898dfa451a74@194.9.62.42:8443?security=tls&sni=likejennie.pages.dev&fp=firefox&type=ws&host=likejennie.pages.dev&path=%2F#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B5%F0%9F%87%B9%20%7C%20%5BBL%5D
 trojan://f426d3c9-fb43-43c0-868b-898dfa451a74@194.9.62.42:8443?security=tls&sni=likejennie.pages.dev&type=ws&path=/#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B5%F0%9F%87%B9%20%7C%20%5BBL%5D
-hysteria2://e440fe74-cfdc-47ef-9c83-d36b27f41c0b@189.74.114.179:54183?sni=edge.rivenelo.top&fp=firefox&alpn=h3#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
