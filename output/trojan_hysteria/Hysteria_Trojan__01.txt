@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 6 configs · last update: 17:09 19/12/2026
+#announce: https://t.me/vpnrouter1_bot · 5 configs · last update: 18:06 19/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://c877423b-e4de-4dfc-a256-58fb77d3e0bf@103.73.67.112:8402?insecure=1#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Hong%20Kong%20%7C%20%5BBL%5D
@@ -10,4 +10,3 @@ hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1#%F0%
 hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Shibuya%20City%20%7C%20%5BBL%5D
 hysteria2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?sni=185.184.223.135&insecure=1#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Shibuya%20City%20%7C%20%5BBL%5D
 trojan://d0298536-d670-4045-bbb1-ddd5ea68683e@104.19.173.68:443?type=ws&security=tls&path=%2Fazadnet-5vk.pages.dev%2F%3Fed%3D2560%26PROT_TYPE%3Dtrojan&sni=azadnet-5vk.pages.dev&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
-hysteria2://76815030-7903-4d79-9c6d-aefb04ec6298@189.74.114.179:54183?sni=edge.rivenelo.top&fp=firefox&alpn=h3#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
