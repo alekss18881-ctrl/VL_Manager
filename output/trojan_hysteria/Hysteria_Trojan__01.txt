@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 7 configs · last update: 05:21 19/12/2026
+#announce: https://t.me/vpnrouter1_bot · 7 configs · last update: 06:17 19/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://137353e0-a209-49cd-a990-de409124deae@40.119.237.233:3488?insecure=1&sni=admin.blob.core.windows.net#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%7C%20%5BBL%5D
