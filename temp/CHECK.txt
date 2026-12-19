@@ -1,9 +1,9 @@
 profile-title: CHECK
 #profile-update-interval: 1
-#check-info: keys=23 | last-update=18:03 19/12/2026 МСК
+#check-info: keys=29 | last-update=19:03 19/12/2026 МСК
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 23 configs · last update: 18:03 19/12/2026 МСК
+#announce: https://t.me/vpnrouter1_bot · 29 configs · last update: 19:03 19/12/2026 МСК
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 vless://14288ba3-e8e7-4287-bd29-992eb1c40958@ws.holograms.media:443?encryption=none&security=tls&sni=ws.holograms.media&fp=chrome&type=ws&path=/ws&packetEncoding=xudp#Anycast-IPBL
@@ -16,7 +16,6 @@ vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.6.186:443?encryption=none&se
 vless://14288ba3-e8e7-4287-bd29-992eb1c40958@188.114.98.0:443?encryption=none&security=tls&sni=ws.holograms.media&alpn=http/1.1&fp=chrome&type=ws&host=ws.holograms.media&path=/ws&packetEncoding=xudp#Anycast-IPBL
 vless://14288ba3-e8e7-4287-bd29-992eb1c40958@104.21.84.217:443?encryption=none&security=tls&sni=ws.holograms.media&fp=chrome&type=ws&host=ws.holograms.media&path=/ws&packetEncoding=xudp#Anycast-IPBL
 vless://c43dd787-b10a-42cc-9209-8e0e8d3c385f@68.164.173.83:2083?encryption=none&type=grpc&serviceName=service-c0a9d9d7eb6d&packetEncoding=xudp#TheNetherlandsAmsterdamBL
-vless://55bd4521-3f45-4749-9855-6f37d0140984@dc56f0g.pl6.hopnode.icu:443?encryption=none&security=reality&sni=dc56f0g.pl6.hopnode.icu&fp=firefox&pbk=TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E&sid=943707aa6d8f9300&type=grpc&serviceName=f285e2f0f29d&packetEncoding=xudp#PolandWarsawrdmiecieBL
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@a5f590g.nl26.hopnode.icu:443?encryption=none&security=reality&sni=a5f590g.nl26.hopnode.icu&fp=firefox&pbk=i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ&sid=fc8e5fe34703dbb7&type=grpc&serviceName=929bd1552ca3&packetEncoding=xudp#SingaporeSingaporeBL
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl9.hopnode.icu:443?encryption=none&security=reality&sni=55661dt.nl9.hopnode.icu&fp=safari&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&packetEncoding=xudp#SingaporeSingaporeBL
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@a5f590g.nl15.hopnode.icu:443?encryption=none&security=reality&sni=a5f590g.nl15.hopnode.icu&fp=firefox&pbk=i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ&sid=fc8e5fe34703dbb7&type=grpc&serviceName=929bd1552ca3&packetEncoding=xudp#SingaporeSingaporeBL
@@ -25,17 +24,14 @@ vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl9.hopnode.icu:443?encrypt
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl26.hopnode.icu:443?encryption=none&security=reality&sni=55661dt.nl26.hopnode.icu&fp=firefox&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&packetEncoding=xudp#SingaporeSingaporeBL
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl9.hopnode.icu:443?encryption=none&security=reality&sni=55661dt.nl9.hopnode.icu&fp=firefox&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&packetEncoding=xudp#SingaporeSingaporeBL
 vless://38cc352e-9297-43c7-807a-48d5a1d7183e@ghosts-spasm.quick-cdn.net:443?encryption=none&security=tls&sni=ghosts-spasm.quick-cdn.net&alpn=http/1.1&fp=chrome&type=ws&host=ghosts-spasm.quick-cdn.net&path=/ws&packetEncoding=xudp#UnitedStatesBL
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.19.48.107:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&host=jp3.yohototo.top&path=/tyxyws&packetEncoding=xudp#JapanInzaiOtsukaBL
 vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.16.111.195:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&host=jp3.yohototo.top&path=/tyxyws&packetEncoding=xudp#JapanInzaiOtsukaBL
 vless://e3a869b9-b2cd-4070-a209-0e7ada53de9c@160.21.150.180:2083?encryption=none&type=grpc&serviceName=service-26a089e89452&packetEncoding=xudp#GermanyFrankfurtamMainBL
 vless://f49f19c4-2c6c-42c7-8e28-89110daf3198@189.31.10.196:2083?encryption=none&type=grpc&serviceName=service-b8141146c0a9&packetEncoding=xudp#GermanyFrankfurtamMainBL
-vless://14288ba3-e8e7-4287-bd29-992eb1c40958@104.21.84.217:443?encryption=none&security=tls&sni=ws.holograms.media&fp=chrome&type=ws&host=ws.holograms.media&path=/ws&packetEncoding=xudp#Anycast-IPBL
 vless://55bd4521-3f45-4749-9855-6f37d0140984@dc56f0g.pl6.hopnode.icu:443?encryption=none&security=reality&sni=dc56f0g.pl6.hopnode.icu&fp=chrome&pbk=TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E&sid=943707aa6d8f9300&type=grpc&serviceName=f285e2f0f29d&packetEncoding=xudp#PolandWarsawrdmiecieBL
 vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@55661dt.nl26.hopnode.icu:443?encryption=none&security=reality&sni=55661dt.nl26.hopnode.icu&fp=chrome&pbk=9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY&sid=e1fe01eaac657173&packetEncoding=xudp#SingaporeSingaporeBL
 vless://730eb8ee-703a-4796-9794-fab68c82381e@187.55.20.211:2083?encryption=none&type=grpc&serviceName=service-a109ab3baa4b&packetEncoding=xudp#CanadaMontrealBL
-vless://14288ba3-e8e7-4287-bd29-992eb1c40958@ws.holograms.media:443?encryption=none&security=tls&sni=ws.holograms.media&fp=chrome&type=ws&path=/ws&packetEncoding=xudp#Anycast-IPBL
 vless://730eb8ee-703a-4796-9794-fab68c82381e@189.73.45.217:2083?encryption=none&type=grpc&serviceName=service-a109ab3baa4b&packetEncoding=xudp#CanadaMontrealBL
 vless://730eb8ee-703a-4796-9794-fab68c82381e@200.138.37.191:2083?encryption=none&type=grpc&serviceName=service-a109ab3baa4b&packetEncoding=xudp#CanadaMontrealBL
 vless://14288ba3-e8e7-4287-bd29-992eb1c40958@unpkg.com:443?encryption=none&security=tls&sni=ws.holograms.media&fp=chrome&type=ws&host=ws.holograms.media&path=/ws&packetEncoding=xudp#Anycast-IPBL
-vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.108.248.3:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=no1.nfnpx.online&fp=ios&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&sid=80658c8c412c90a1&packetEncoding=xudp#NorwayCIDR%20%20%23%20SINGBOX_FAILED:%20ENDPOINT_CHECK_FAILED:%20gstatic=ERROR,%20cloudflare=ERROR;%20cloudflare_204=no
-vless://73cb2e66-0fe3-463d-96b5-ddc2ffbb7050@lay-prairie-corporation-lines.trycloudflare.com:443?encryption=none&security=tls&sni=lay-prairie-corporation-lines.trycloudflare.com&fp=chrome&type=ws&host=lay-prairie-corporation-lines.trycloudflare.com&path=/AXiiovrXQp&packetEncoding=xudp#GermanyBL%20%20%23%20SINGBOX_FAILED:%20ENDPOINT_CHECK_FAILED:%20gstatic=ERROR,%20cloudflare=ERROR;%20cloudflare_204=no
+vless://bc91db10-1fa1-4af2-8210-19f289214eb1@176.108.248.3:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=no1.nfnpx.online&fp=ios&pbk=0umbNTMuKSeaTCDhINV7qSjDVagQtDcXMt1wXoz9TzQ&sid=80658c8c412c90a1&packetEncoding=xudp#NorwayCIDR
+vless://73cb2e66-0fe3-463d-96b5-ddc2ffbb7050@lay-prairie-corporation-lines.trycloudflare.com:443?encryption=none&security=tls&sni=lay-prairie-corporation-lines.trycloudflare.com&fp=chrome&type=ws&host=lay-prairie-corporation-lines.trycloudflare.com&path=/AXiiovrXQp&packetEncoding=xudp#GermanyBL
