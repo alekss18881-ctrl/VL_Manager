@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 151 configs · last update: 10:33 19/12/2026
+#announce: https://t.me/vpnrouter1_bot · 151 configs · last update: 11:18 19/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 trojan://c08498df-c401-4371-b517-159ccd497137@172.66.42.45:2087?path=%2Fstream%2FDEVCOP%2F159ccd497137%2Fcf-direct%3Fed%3D2048&security=tls&insecure=0&host=vota-hp92.kabe-j644wz.workers.dev&fp=random&type=ws&allowInsecure=0&sni=vota-hp92.kabe-j644wz.workers.dev#%F0%9F%87%A8%F0%9F%87%A6%20Canada%2C%20Toronto%20%7C%20%5BBL%5D
