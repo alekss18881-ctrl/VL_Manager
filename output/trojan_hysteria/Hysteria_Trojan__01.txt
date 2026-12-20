@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 12 configs · last update: 21:19 20/12/2026
+#announce: https://t.me/vpnrouter1_bot · 12 configs · last update: 22:23 20/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.129.34:443?sni=hy-us-102-154.w-mebel.pro&fp=firefox&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%5BBL%5D
@@ -16,4 +16,4 @@ hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.214.156:443?sni=hy-lt-443
 hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.214.165:443/?sni=hy-lt-443.w-mebel.pro#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%2C%20%C5%A0iauliai%20%7C%20%5BBL%5D
 hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.214.165:443?sni=hy-lt-443.w-mebel.pro&fp=firefox&alpn=h3#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%2C%20%C5%A0iauliai%20%7C%20%5BBL%5D
 hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.214.233:443?sni=hy-lt-443.w-mebel.pro&fp=firefox&alpn=h3#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%2C%20%C5%A0iauliai%20%7C%20%5BBL%5D
-hysteria2://7f4686f2-2a5e-4eb7-971e-0b7404a742f1@77.73.70.123:443?sni=ru5.rapiragroup.top&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%BA%F0%9F%87%B8%20%5B%2ACIDR%5D
+hysteria2://3118312f-91a7-4d61-88bb-3d357cd7c70a@189.74.114.180:54183?sni=edge.rivenelo.top&fp=firefox&alpn=h3#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
