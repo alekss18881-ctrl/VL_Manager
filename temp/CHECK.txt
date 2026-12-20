@@ -1,9 +1,9 @@
 profile-title: CHECK
 #profile-update-interval: 1
-#check-info: keys=29 | last-update=20:29 20/12/2026 МСК
+#check-info: keys=29 | last-update=21:15 20/12/2026 МСК
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 29 configs · last update: 20:29 20/12/2026 МСК
+#announce: https://t.me/vpnrouter1_bot · 29 configs · last update: 21:15 20/12/2026 МСК
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 vless://14288ba3-e8e7-4287-bd29-992eb1c40958@ws.holograms.media:443?encryption=none&security=tls&sni=ws.holograms.media&fp=chrome&type=ws&path=/ws&packetEncoding=xudp#Anycast-IPBL
