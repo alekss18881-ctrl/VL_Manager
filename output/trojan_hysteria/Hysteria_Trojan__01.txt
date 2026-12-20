@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 166 configs · last update: 09:11 20/12/2026
+#announce: https://t.me/vpnrouter1_bot · 166 configs · last update: 10:34 20/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@179.236.128.5:443?sni=cli3495.de2-vk6.wcloud.su#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
