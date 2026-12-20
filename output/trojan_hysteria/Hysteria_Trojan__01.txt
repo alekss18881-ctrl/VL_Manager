@@ -2,7 +2,10 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 1 configs · last update: 05:13 20/12/2026
+#announce: https://t.me/vpnrouter1_bot · 4 configs · last update: 06:15 20/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@179.236.128.5:443?sni=cli3495.de2-vk6.wcloud.su#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
+hysteria2://184b710d-9dff-46f7-8d9e-8d9969412d17@189.74.114.179:54183?sni=edge.rivenelo.top&alpn=h3#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
+hysteria2://adf67c9f-f3cb-4b81-add5-0c4beff18550@189.74.114.179:54183?sni=edge.rivenelo.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
+hysteria2://184b710d-9dff-46f7-8d9e-8d9969412d17@189.74.114.212:54183?sni=edge.rivenelo.top&fp=firefox&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
