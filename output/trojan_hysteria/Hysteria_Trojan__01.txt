@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 22 configs · last update: 12:16 20/12/2026
+#announce: https://t.me/vpnrouter1_bot · 22 configs · last update: 13:11 20/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://5f9bc9fb-5e7b-46de-b745-b30ebdf2827d@5.175.136.248:443?sni=parcelgamma.ratethatrestaurant.org&fp=firefox#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%2C%20Istanbul%20%7C%20%5BBL%5D
