@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 14 configs · last update: 01:18 22/12/2026
+#announce: https://t.me/vpnrouter1_bot · 14 configs · last update: 02:15 22/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://4a82826f-1721-4d9c-b654-2515983ee729@dehys.federal-usa.com:8443?security=tls&alpn=h3&insecure=0&sni=dehys.federal-usa.com#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%2C%20Jelgava%20%7C%20%5BBL%5D
