@@ -2,26 +2,20 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 20 configs · last update: 06:28 21/12/2026
+#announce: https://t.me/vpnrouter1_bot · 14 configs · last update: 07:38 21/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.54.150:443/?sni=hy-us-102-154.w-mebel.pro#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%5BBL%5D
-hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.54.150:443?sni=hy-us-102-154.w-mebel.pro&fp=firefox&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%5BBL%5D
-hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.182.3:443/?sni=hy-direct-de.w-mebel.pro#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.182.3:443?sni=hy-direct-de.w-mebel.pro&fp=firefox&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.70.91:443/?sni=hy-direct-de.w-mebel.pro#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.70.91:443?sni=hy-direct-de.w-mebel.pro&fp=firefox&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-hysteria2://4a82826f-1721-4d9c-b654-2515983ee729@2.26.178.46:8443?sni=dehys.federal-usa.com#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%2C%20Jelgava%20%7C%20%5BBL%5D
-hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.151.247:443/?sni=hy-lt-443.w-mebel.pro#%F0%9F%87%B1%F0%9F%87%B9%20Lithuania%2C%20%C5%A0iauliai%20%7C%20%5BBL%5D
-hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.23.100:443?sni=hy-direct-sg.w-mebel.pro&fp=firefox&alpn=h3#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%7C%20%5BBL%5D
-hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.23.117:443?sni=hy-direct-sg.w-mebel.pro&fp=firefox&alpn=h3#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%7C%20%5BBL%5D
-hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.102.145:443/?sni=nl-vlh.w-mebel.pro#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
-hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.102.152:443?sni=nl-vlh.w-mebel.pro&fp=firefox&alpn=h3#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%7C%20%5BBL%5D
-hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.57.137:443/?sni=hy-us-102-154.w-mebel.pro#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Chicago%20%7C%20%5BBL%5D
-hysteria2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@cli3495.de2-vk6.wcloud.su:443?sni=cli3495.de2-vk6.wcloud.su&fm=%7B#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
+hysteria2://4a82826f-1721-4d9c-b654-2515983ee729@dehys.federal-usa.com:8443?security=tls&alpn=h3&insecure=0&sni=dehys.federal-usa.com#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%2C%20Jelgava%20%7C%20%5BBL%5D
+trojan://15d2732f-8431-5ecb-a461-948f75a6b041@122.9.212.100:3110?security=tls&sni=bua01.bbprovm.com#%F0%9F%87%BA%F0%9F%87%A6%20Ukraine%2C%20Vinnytsia%20%7C%20%5BBL%5D
 trojan://q40A_5jyfqg8X1i__GcNfA@ipfaast2.kingmna.com:443?mode=auto&path=%2F&security=tls&insecure=1&host=qn84t2wl4qud.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
-trojan://1JBRHV0Qd6vcaqFmujH1U4UJuPcUXkmH@130.78.31.166:2096?security=tls&sni=node-7412808bcf.hosttcp.fun&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A6%F0%9F%87%AA%20%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%5BBL%5D
-hysteria2://77998cc6-8a4d-4251-b974-ebff48a84c4d@46.8.210.117:14231?security=tls&fm=%7B%7D&sni=work.sywl2live.us#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20%5B%2ACIDR%5D
-hysteria2://f6eaca4f-23a2-4465-a4ee-3236a269331d@46.8.210.117:14231?sni=work.sywl2live.us&fp=firefox&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20%F0%9F%87%AE%F0%9F%87%AA%20%5B%2ACIDR%5D
-hysteria2://f6eaca4f-23a2-4465-a4ee-3236a269331d@46.8.210.117:18241/?sni=work.sywl2live.us#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20%F0%9F%87%AE%F0%9F%87%AA%20%F0%9F%87%B1%F0%9F%87%BB%20%5B%2ACIDR%5D
-hysteria2://f6eaca4f-23a2-4465-a4ee-3236a269331d@46.8.210.117:14231?sni=work.sywl2live.us&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AE%F0%9F%87%AA%20%F0%9F%87%B1%F0%9F%87%BB%20%5B%2ACIDR%5D
+trojan://SvCfTrojanbcdd0a945ddc@104.21.13.111:443/?type=ws&host=proxy.csctvawtfagent.com&path=/trojan-cf&security=tls&sni=proxy.csctvawtfagent.com&allowInsecure=1#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D
+trojan://SvCfTrojanbcdd0a945ddc@188.114.98.0:443?alpn=http/1.1&fp=chrome&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&security=tls&sni=proxy.csctvawtfagent.com&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D
+trojan://SvCfTrojanbcdd0a945ddc@188.114.98.0:443?security=tls&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&sni=proxy.csctvawtfagent.com&alpn=http%2F1.1&fp=unsafe&cs=TLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3ATLS_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%22tcp%22%3A%20%5B%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%22tlshello%22%2C%20%22lengths%22%3A%20%5B%220%22%2C%20%22104%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%220%22%5D%2C%20%22maxSplit%22%3A%20%220%22%7D%7D%2C%7B%22type%22%3A%20%22fragment%22%2C%20%22settings%22%3A%20%7B%22packets%22%3A%20%221-1%22%2C%20%22lengths%22%3A%20%5B%22114%22%2C%20%221%22%5D%2C%20%22delays%22%3A%20%5B%221%22%5D%2C%20%22maxSplit%22%3A%20%2211%22%7D%7D%5D%7D#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&fp=chrome&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&fp=android#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D
+hysteria2://f6eaca4f-23a2-4465-a4ee-3236a269331d@46.8.210.117:18241?sni=work.sywl2live.us&fp=edge&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20%5B%2ACIDR%5D
+hysteria2://77998cc6-8a4d-4251-b974-ebff48a84c4d@46.8.210.117:14231?security=tls&fm=%7B%7D&sni=work.sywl2live.us#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20%F0%9F%87%AE%F0%9F%87%AA%20%5B%2ACIDR%5D
+hysteria2://f6eaca4f-23a2-4465-a4ee-3236a269331d@46.8.210.117:14231?sni=work.sywl2live.us&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20%F0%9F%87%AE%F0%9F%87%AA%20%5B%2ACIDR%5D
+hysteria2://f6eaca4f-23a2-4465-a4ee-3236a269331d@46.8.210.117:14231?sni=work.sywl2live.us&fp=firefox&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20%F0%9F%87%AE%F0%9F%87%AA%20%F0%9F%87%B1%F0%9F%87%BB%20%5B%2ACIDR%5D
+hysteria2://f6eaca4f-23a2-4465-a4ee-3236a269331d@46.8.210.117:18241?sni=work.sywl2live.us&fp=edge#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20%F0%9F%87%AE%F0%9F%87%AA%20%F0%9F%87%B1%F0%9F%87%BB%20%5B%2ACIDR%5D
