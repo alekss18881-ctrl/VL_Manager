@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 10 configs · last update: 00:20 22/12/2026
+#announce: https://t.me/vpnrouter1_bot · 14 configs · last update: 01:18 22/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://4a82826f-1721-4d9c-b654-2515983ee729@dehys.federal-usa.com:8443?security=tls&alpn=h3&insecure=0&sni=dehys.federal-usa.com#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%2C%20Jelgava%20%7C%20%5BBL%5D
@@ -14,4 +14,8 @@ trojan://SvCfTrojanbcdd0a945ddc@188.114.98.0:443?security=tls&type=ws&host=proxy
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&fp=chrome&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D
 trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?security=tls&sni=proxy.csctvawtfagent.com&type=ws&host=proxy.csctvawtfagent.com&path=%2Ftrojan-cf&fp=android#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D
+hysteria2://22baafcf-bdb3-40f7-a2c1-ccacd5ca372f@153.51.175.226:9450/?sni=sub.mogg-vpn.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D
+hysteria2://22baafcf-bdb3-40f7-a2c1-ccacd5ca372f@153.51.175.226:9452/?sni=sub.mogg-vpn.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D
+hysteria2://22baafcf-bdb3-40f7-a2c1-ccacd5ca372f@153.51.175.226:9453/?sni=sub.mogg-vpn.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D
 hysteria2://22baafcf-bdb3-40f7-a2c1-ccacd5ca372f@153.51.175.226:9454/?sni=sub.mogg-vpn.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D
+hysteria2://22baafcf-bdb3-40f7-a2c1-ccacd5ca372f@153.51.175.226:9455/?sni=sub.mogg-vpn.ru#%F0%9F%87%B7%F0%9F%87%BA%20Russia%20%5B%2ACIDR%5D
