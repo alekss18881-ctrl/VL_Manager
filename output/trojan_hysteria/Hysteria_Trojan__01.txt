@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 4 configs · last update: 21:17 22/12/2026
+#announce: https://t.me/vpnrouter1_bot · 4 configs · last update: 22:31 22/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://f6808c61-2b23-4285-aec6-9bb2f74dc6dd@92.42.102.225:443?sni=fn.acekai.ru&fp=firefox&alpn=h3#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Vantaa%20%28Vierum%C3%A4ki%29%20%7C%20%5BBL%5D
