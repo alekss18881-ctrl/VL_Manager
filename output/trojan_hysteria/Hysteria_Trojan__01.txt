@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 4 configs · last update: 23:22 22/12/2026
+#announce: https://t.me/vpnrouter1_bot · 4 configs · last update: 00:17 23/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@daa92e0e9a3f276b529e6a07.excloud.fun:25005?sni=daa92e0e9a3f276b529e6a07.excloud.fun&fp=chrome&alpn=h3#%F0%9F%87%AE%F0%9F%87%B1%20Israel%2C%20Tel%20Aviv%20%7C%20%5BBL%5D
