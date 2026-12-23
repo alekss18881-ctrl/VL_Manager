@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 5 configs · last update: 18:28 23/12/2026
+#announce: https://t.me/vpnrouter1_bot · 8 configs · last update: 19:28 23/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 trojan://e20fd145-65f1-4aa3-96be-da0524bbb16e@us003.421421.xyz:20230?security=tls&allowInsecure=1&sni=www.alibaba.com&type=ws&host=&path=%252F&fp=&alpn=#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5BBL%5D
@@ -10,3 +10,6 @@ trojan://uAr_Uq9D-o_fL-WLtpNPJA@90.98.0.5:443?mode=auto&path=/&security=tls&inse
 trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast1.kingmna.com:443?mode=auto&path=/&security=tls&insecure=1&host=hk4ig6yof0m1.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast2.kingmna.com:443?mode=auto&path=/&security=tls&insecure=1&host=klwzpdygb486.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast3.kingmna.com:443?mode=auto&path=/&security=tls&insecure=1&host=bx83frq0ekit.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+hysteria2://6445a5c4-5d09-4da1-9020-5bec0118e09e@189.74.114.215:54183?sni=edge.rivenelo.top#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%5B%2ACIDR%5D
+hysteria2://35d1c03e-669f-4a93-a117-645882aa4734@46.8.210.117:18241?sni=work.sywl2live.us&fp=edge&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20%F0%9F%87%AE%F0%9F%87%AA%20%5B%2ACIDR%5D
+hysteria2://35d1c03e-669f-4a93-a117-645882aa4734@46.8.210.117:14231?sni=work.sywl2live.us&fp=firefox&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20%F0%9F%87%AE%F0%9F%87%AA%20%F0%9F%87%B1%F0%9F%87%BB%20%5B%2ACIDR%5D
