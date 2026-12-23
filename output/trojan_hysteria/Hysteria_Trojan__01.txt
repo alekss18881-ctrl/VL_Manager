@@ -2,14 +2,12 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 10 configs · last update: 22:33 23/12/2026
+#announce: https://t.me/vpnrouter1_bot · 8 configs · last update: 23:16 23/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://40639730-e027-11ea-87ad-f23c913c8d2b@e0064cf5-tmm5c0-to0mym-z93q.hk3.hyhuawei.com:443?insecure=1&sni=e0064cf5-tmm5c0-to0mym-z93q.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
-hysteria2://40639730-e027-11ea-87ad-f23c913c8d2b@e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com:443?sni=e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%2C%20Central%20%7C%20%5BBL%5D
 hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@daa92e0e9a3f276b529e6a07.excloud.fun:25005/?sni=daa92e0e9a3f276b529e6a07.excloud.fun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
 hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@dad711b3142c029c8dafed1a.excloud.fun:25002?insecure=1&alpn=h3&sni=dad711b3142c029c8dafed1a.excloud.fun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
-hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@dad711b3142c029c8dafed1a.excloud.fun:25002?insecure=1&sni=dad711b3142c029c8dafed1a.excloud.fun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
+hysteria2://78a6a052-b09d-4004-b6f0-0afcf6dba8cd@179.236.128.16:443?sni=cli3495.de2-vk6.wcloud.su&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Orem%20%7C%20%5BBL%5D
 trojan://uAr_Uq9D-o_fL-WLtpNPJA@90.98.0.5:443?mode=auto&path=/&security=tls&insecure=1&host=ax1oq5um3jgo.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast1.kingmna.com:443?mode=auto&path=/&security=tls&insecure=1&host=hk4ig6yof0m1.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
 trojan://uAr_Uq9D-o_fL-WLtpNPJA@ipfaast2.kingmna.com:443?mode=auto&path=/&security=tls&insecure=1&host=klwzpdygb486.global.ssl.fastly.net&fp=chrome&type=xhttp&allowInsecure=1&sni=office.net#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
