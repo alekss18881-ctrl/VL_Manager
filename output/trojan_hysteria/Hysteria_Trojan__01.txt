@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 4 configs · last update: 16:42 23/12/2026
+#announce: https://t.me/vpnrouter1_bot · 4 configs · last update: 17:33 23/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://3736a333-65ab-4d59-a7c8-6f2023b4c930@dad711b3142c029c8dafed1a.excloud.fun:25002?insecure=1&alpn=h3&sni=dad711b3142c029c8dafed1a.excloud.fun#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Newark%20%28Central%20Business%20District%29%20%7C%20%5BBL%5D
