@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 6 configs · last update: 02:12 23/12/2026
+#announce: https://t.me/vpnrouter1_bot · 6 configs · last update: 03:11 23/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://a2685b4e2d5255fa9e0badc996ec8fbc@5.187.3.230:8443/?sni=de1.allgoodvpn.su#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
