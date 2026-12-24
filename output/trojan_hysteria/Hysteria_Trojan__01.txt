@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 7 configs · last update: 16:43 24/12/2026
+#announce: https://t.me/vpnrouter1_bot · 7 configs · last update: 17:31 24/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Minoh%20%28Saitoaokita%29%20%7C%20%5BBL%5D
