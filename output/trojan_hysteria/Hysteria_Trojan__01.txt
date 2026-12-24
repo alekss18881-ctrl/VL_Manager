@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 151 configs · last update: 07:36 24/12/2026
+#announce: https://t.me/vpnrouter1_bot · 151 configs · last update: 08:32 24/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://0c89122e-8757-4e76-bae2-c3b47d581b53@187.54.13.69:8443?sni=se02.static-s3.org&fp=edge&alpn=h3#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Fort%20Lauderdale%20%28South%20Fort%20Lauderdale%29%20%7C%20%5BBL%5D
