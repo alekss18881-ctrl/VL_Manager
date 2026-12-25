@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 65 configs · last update: 08:34 25/12/2026
+#announce: https://t.me/vpnrouter1_bot · 64 configs · last update: 09:32 25/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://hy-20261223062921-cb3154e2%3AdpMD1ILaQz8yfJrIZJKAadjRdeulnXDELGLSjkHIMRM@31.59.120.18:1935?sni=ildefrance2.tofreedom.ru&alpn=h3#%F0%9F%87%AB%F0%9F%87%B7%20France%2C%20Paris%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
@@ -69,4 +69,3 @@ trojan://xhl549341@104.18.43.174:443?security=tls&sni=tro.baiyi.cloudns.org&fp=c
 trojan://xhl549341@172.64.144.82:443?security=tls&sni=tro.baiyi.cloudns.org&fp=chrome&type=ws&path=%2F#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 trojan://xhl549341@172.64.145.158:443?alpn=h3&host=tro.baiyi.cloudns.org&path=%2F%3Fed%3D2560&security=tls&sni=tro.baiyi.cloudns.org&type=ws&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 trojan://xhl549341@172.64.152.241:443?type=ws&security=tls&fp=chrome&sni=tro.baiyi.cloudns.org&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
-hysteria2://46003b17-f0cd-4c8b-a1de-3e8da52c3f5b@189.74.114.183:54183?sni=rivernova.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
