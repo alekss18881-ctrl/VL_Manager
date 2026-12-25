@@ -2,7 +2,8 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 1 configs · last update: 18:24 25/12/2026
+#announce: https://t.me/vpnrouter1_bot · 2 configs · last update: 19:22 25/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy2.kipfel.dev:33000?sni=hy2.kipfel.dev&mport=33000-39000#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Shibuya%20City%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+hysteria2://7a9d9b1c-642b-4d77-a377-d371c00f8652@189.74.114.183:54183?sni=rivernova.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
