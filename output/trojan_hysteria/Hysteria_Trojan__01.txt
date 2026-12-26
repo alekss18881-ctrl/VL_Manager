@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 155 configs · last update: 06:29 26/12/2026
+#announce: https://t.me/vpnrouter1_bot · 154 configs · last update: 07:31 26/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://dca14e9f-0501-4b65-b740-b801c09fd80c@168.138.161.153:16435/?sni=maps.google.com&insecure=1#%F0%9F%87%B8%F0%9F%87%AC%20Singapore%2C%20Singapore%20%28Loyang%29%20%7C%20%5BBL%5D
@@ -156,7 +156,6 @@ trojan://c08498df-c401-4371-b517-159ccd497137@172.67.128.53:2087?path=/stream/DE
 trojan://f426d3c9-fb43-43c0-868b-898dfa451a74@194.9.62.42:8443?security=tls&sni=likejennie.pages.dev&fp=firefox&type=ws&host=likejennie.pages.dev&path=%2F#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B5%F0%9F%87%B9%20%7C%20%5BBL%5D
 trojan://trojan@104.17.0.1:8443?Host=longwanghen.pages.dev&alpn=http/1.1&ech=cloudflare-ech.com+udp://1.1.1.1&fp=chrome&host=longwanghen.pages.dev&path=/&security=tls&sni=longwanghen.pages.dev&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
 trojan://trojan@104.18.35.86:8443?security=tls&sni=longwanghen.pages.dev&type=ws&path=/&Host=longwanghen.pages.dev#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
+hysteria2://7a84171f-d290-4243-a78a-56b805f01fb8@rivernova.top:54183/?sni=rivernova.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D
+hysteria2://7914b0c4-dbef-437c-8034-13f45ea204ea@althys2.superbuba.top:44445?sni=althys2.superbuba.top&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D
 hysteria2://7914b0c4-dbef-437c-8034-13f45ea204ea@46.8.210.180:44445?security=tls&sni=althys.superbuba.top&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-hysteria2://7914b0c4-dbef-437c-8034-13f45ea204ea@althys2.superbuba.top:44445?sni=althys2.superbuba.top#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-hysteria2://7914b0c4-dbef-437c-8034-13f45ea204ea@althys2.superbuba.top:44445?sni=althys2.superbuba.top&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-hysteria2://904a1c0e-6884-4a63-9956-2f319c5e0afc@46.8.210.117:18241?sni=work.sywl2live.us#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20%F0%9F%87%B1%F0%9F%87%BB%20%5B%2ACIDR%5D
