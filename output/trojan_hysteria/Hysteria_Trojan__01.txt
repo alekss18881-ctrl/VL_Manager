@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 2 configs · last update: 17:17 26/12/2026
+#announce: https://t.me/vpnrouter1_bot · 2 configs · last update: 18:12 26/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://f02a875a-844b-44ed-9052-fb122ad88473@74.0.60.46:443/?sni=nld3.pink-service.ru#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Columbus%20%28Far%20North%29%20%7C%20%5BBL%5D
