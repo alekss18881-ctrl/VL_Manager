@@ -1,0 +1,57 @@
+#profile-title: All_Final_07
+#profile-update-interval: 1
+#support-url: https://t.me/vpnrouter1_bot
+#profile-web-page-url: https://github.com/ПУСТО
+#announce: https://t.me/vpnrouter1_bot · 50 configs · last update: 06:29 26/12/2026
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+
+vless://50414e45-4c5f-5a45-5553-548f3d923efa@92.53.189.245:443?encryption=none&security=tls&sni=j8zyajexutxs.gdzliieyu01s.workers.dev&fp=chrome&packetEncoding=xudp&type=ws&path=/stream/PANEL_ZEUS/548f3d923efa/loc-1&host=j8zyajexutxs.gdzliieyu01s.workers.dev#FranceMeythetBL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.21.83.94:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=xx.jimobenpao.com#Anycast-IPBL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@162.159.237.72:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&type=ws&path=/&host=xx.jimobenpao.com#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.6.186:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=firefox&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.228:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=firefox&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.189.171:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=xx.jimobenpao.com#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.156.147:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@cf.0sm.com:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&type=ws&path=/&host=xx.jimobenpao.com#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.21:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=edge&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.19.34.37:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=xx.jimobenpao.com#Anycast-IPBL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@icook.tw:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=xx.jimobenpao.com#Anycast-IPBL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@162.159.152.81:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=xx.jimobenpao.com#Anycast-IPBL
+vless://50414e45-4c5f-5a45-5553-9c45f3fee7fb@103.116.7.10:2053?encryption=none&security=tls&sni=dzzxiyeku44s.mahdihonarvar5.workers.dev&fp=safari&type=ws&path=/stream/PANEL_ZEUS/9c45f3fee7fb&host=dzzxiyeku44s.mahdihonarvar5.workers.dev#Anycast-IPBL
+vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@135.136.186.84:443?encryption=none&security=tls&sni=byyzz.pages.dev&fp=chrome&type=ws&path=/&host=byyzz.pages.dev#Anycast-IPBL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.garmin.com:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&type=ws&path=/&host=xx.jimobenpao.com#Anycast-IPBL
+vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@130.195.222.215:443?encryption=none&security=tls&sni=byyzz.pages.dev&fp=chrome&type=ws&path=/&host=byyzz.pages.dev#Anycast-IPBL
+vless://0c492b73-98de-4ad2-bbe9-eb25661d17ac@5.181.202.134:443?encryption=none&security=tls&sni=byyzz.pages.dev&fp=chrome&type=ws&path=/&host=byyzz.pages.dev#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.99.137:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.228:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.217.240:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=firefox&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@79.182.72.202:443?encryption=none&security=reality&sni=ea3933t.ee5.tidalnest.shop&fp=firefox&pbk=WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY&sid=8bb8b79f1b956c75&type=tcp#EstoniaTallinnBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.156.147:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=safari&packetEncoding=xudp&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.97.6:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=edge&alpn=http%2F1.1&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.156.147:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=android&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.21:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=android&packetEncoding=xudp&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.21:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&packetEncoding=xudp&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.upwork.com:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=xx.jimobenpao.com#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.21:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=ios&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://bb92a111-892e-48a9-ab64-18e263edd643@188.114.99.137:8443?encryption=none&security=tls&sni=freenettunneling.sahanwickraramasinghe.tech&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=freenettunneling.sahanwickraramasinghe.tech#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.0.87:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&packetEncoding=xudp&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.98.0:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.97.6:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=edge&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.33.59:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=firefox&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://76fbf097-5e11-4d39-9cb5-838960308c98@news.zoom.us:2096?encryption=none&security=tls&sni=specialforces.asia&fp=chrome&type=ws&host=specialforces.asia#SingaporeSingaporeOutramBL
+vless://76fbf097-5e11-4d39-9cb5-838960308c98@141.193.213.20:2096?encryption=none&security=tls&sni=specialforces.asia&fp=chrome&type=ws&host=specialforces.asia#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.6.186:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=edge&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.33.59:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=ios&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.0.87:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=firefox&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@icook.hk:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=xx.jimobenpao.com#Anycast-IPBL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.145.43:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=xx.jimobenpao.com#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.228:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&packetEncoding=xudp&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.6.186:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=android&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.98.0:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&alpn=http%2F1.1&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.98.0:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=android&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://bb92a111-892e-48a9-ab64-18e263edd643@104.17.70.206:8443?encryption=none&security=tls&sni=freenettunneling.sahanwickraramasinghe.tech&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=freenettunneling.sahanwickraramasinghe.tech#SingaporeSingaporeBL
+vless://d667b167-9fb1-46b9-a1fc-0893028bc8da@109.66.98.170:443?encryption=none&security=reality&sni=6bab49t.pl4.fernpath.top&fp=firefox&pbk=pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8&sid=3fa7061ba75a8305&type=tcp#IsraelTelAvivBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.34.106:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=firefox&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.16.20.118:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=xx.jimobenpao.com#Anycast-IPBL
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@188.114.97.3:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&alpn=http%2F1.1&type=ws&path=/tyxyws&host=jp3.yohototo.top#Anycast-IPBL
+vless://4574ff5c-01b6-4eb2-a32a-aaaef69a3d62@172.66.40.229:2096?encryption=none&security=tls&sni=freenettunneling.sahanwickraramasinghe.tech&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=freenettunneling.sahanwickraramasinghe.tech#SingaporeSingaporeBL
