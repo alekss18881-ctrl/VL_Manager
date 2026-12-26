@@ -2,6 +2,8 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 0 configs · last update: 20:14 26/12/2026
+#announce: https://t.me/vpnrouter1_bot · 2 configs · last update: 21:06 26/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
+hysteria2://3b798d23-09bc-4f07-8029-9aa7aca6adf7@45.88.176.116:40448?sni=nl.originpull.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Shibuya%20City%20%7C%20%5BBL%5D
+hysteria2://cdd21509-9f2a-4835-a40f-448d2b4f1db7@82.148.252.174:443?sni=at-269-ten3.tunel-to-russia.site&fp=firefox&alpn=h3#%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
