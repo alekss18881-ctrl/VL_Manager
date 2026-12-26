@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 8 configs · last update: 04:43 26/12/2026
+#announce: https://t.me/vpnrouter1_bot · 8 configs · last update: 05:27 26/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://f02a875a-844b-44ed-9052-fb122ad88473@74.0.60.46:443/?sni=nld3.pink-service.ru#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Columbus%20%28Far%20North%29%20%7C%20%5BBL%5D
@@ -12,4 +12,4 @@ trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=%2Ftrojan-cf&s
 hysteria2://7914b0c4-dbef-437c-8034-13f45ea204ea@46.8.210.180:44445?security=tls&sni=althys.superbuba.top&fp=chrome#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://7914b0c4-dbef-437c-8034-13f45ea204ea@althys2.superbuba.top:44445?sni=althys2.superbuba.top#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
 hysteria2://7914b0c4-dbef-437c-8034-13f45ea204ea@althys2.superbuba.top:44445?sni=althys2.superbuba.top&alpn=h3#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%F0%9F%8C%90%20%5B%2ACIDR%5D
-hysteria2://904a1c0e-6884-4a63-9956-2f319c5e0afc@46.8.210.117:18241?sni=work.sywl2live.us#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20%F0%9F%87%AE%F0%9F%87%AA%20%5B%2ACIDR%5D
+hysteria2://904a1c0e-6884-4a63-9956-2f319c5e0afc@46.8.210.117:18241?sni=work.sywl2live.us#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20%F0%9F%87%B1%F0%9F%87%BB%20%5B%2ACIDR%5D
