@@ -2,7 +2,6 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 1 configs · last update: 18:12 27/12/2026
+#announce: https://t.me/vpnrouter1_bot · 0 configs · last update: 19:11 27/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://38235e4f-28cd-40c3-9732-1c39c6fc51f9@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
