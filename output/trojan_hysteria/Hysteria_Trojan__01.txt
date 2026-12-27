@@ -2,13 +2,6 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 7 configs · last update: 21:08 27/12/2026
+#announce: https://t.me/vpnrouter1_bot · 0 configs · last update: 22:19 27/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://f25f19f29ce3fb53a35bf1b35b452a43@129.159.156.109:50160?insecure=1&sni=www.bing.com#%F0%9F%87%AE%F0%9F%87%B1%20Israel%2C%20Jerusalem%20%7C%20%5BBL%5D
-hysteria2://oGV1YVfn2ukvQw9C@82.24.154.22:26516/?insecure=1&hop_interval=10&sni=f3b21at.de23.hopnode.icu#%F0%9F%87%AE%F0%9F%87%B1%20Israel%2C%20Tel%20Aviv%20%7C%20%5BBL%5D
-trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=chrome#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D
-trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=firefox#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%5B%2ACIDR%5D
-trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=android#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5B%2ACIDR%5D
-trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=edge#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5B%2ACIDR%5D
-trojan://4674241d-36bb-4c97-b3c5-65e6b70864cf@176.32.39.116:443?type=tcp&security=tls&sni=msk4.freeguard.org&alpn=h2%2Chttp%2F1.1&fp=safari#%F0%9F%87%AB%F0%9F%87%AE%20Finland%20%7C%20%5B%2ACIDR%5D
