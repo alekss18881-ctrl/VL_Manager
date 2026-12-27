@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 127 configs · last update: 08:31 27/12/2026
+#announce: https://t.me/vpnrouter1_bot · 127 configs · last update: 09:22 27/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://5ce9b619-d6bb-4681-88cf-7df615bf0c1e@157.180.7.55:25285?insecure=1&sni=www.bing.com#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
