@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 122 configs · last update: 07:26 27/12/2026
+#announce: https://t.me/vpnrouter1_bot · 127 configs · last update: 08:31 27/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://5ce9b619-d6bb-4681-88cf-7df615bf0c1e@157.180.7.55:25285?insecure=1&sni=www.bing.com#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
@@ -125,5 +125,10 @@ trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&i
 trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?cs=TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384%3ATLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256%3ATLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256%3ATLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_RSA_WITH_AES_256_CBC_SHA%3ATLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256%3ATLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256&fm=%7B%0A++%22tcp%22%3A+%5B%0A++++%7B%22type%22%3A+%22fragment%22%2C+%22settings%22%3A+%7B%22packets%22%3A+%22tlshello%22%2C+%22lengths%22%3A+%5B%220%22%2C+%22104%22%2C+%221%22%5D%2C+%22delays%22%3A+%5B%220%22%5D%2C+%22maxSplit%22%3A+%220%22%7D%7D%2C%0A++++%7B%22type%22%3A+%22fragment%22%2C+%22settings%22%3A+%7B%22packets%22%3A+%221-1%22%2C+%22lengths%22%3A+%5B%22114%22%2C+%221%22%5D%2C+%22delays%22%3A+%5B%221%22%5D%2C+%22maxSplit%22%3A+%2211%22%7D%7D%0A++%5D%0A%7D&fp=unsafe&host=ganniniang-hahaha.pages.dev&path=%2F&security=tls&sni=ganniniang-hahaha.pages.dev&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 trojan://GanNiNiangJiBai-Gun@190.93.246.83:443?path=%2F&security=tls&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=ganniniang-hahaha.pages.dev#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
 trojan://f426d3c9-fb43-43c0-868b-898dfa451a74@194.9.62.42:8443?security=tls&sni=likejennie.pages.dev&type=ws&path=/#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B5%F0%9F%87%B9%20%7C%20%5BBL%5D
-hysteria2://25a90ecb-566c-4a3c-a5e2-c16b992cb374@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
-hysteria2://410cfab3-32a2-4e34-838e-1fef8802d732@45.150.38.245:443?sni=45.150.38.245#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
+hysteria2://1a720184-2bfe-4e8a-9b84-4bb0e37264df@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
+hysteria2://30ac9bb1-5078-421d-b84b-923ad46acd4f@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
+hysteria2://356c331a-c0ac-4b8d-b5c7-31342d3d118e@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
+hysteria2://99d8b676-5bf8-4b20-a98f-cce412e288c9@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
+hysteria2://b12470ea-e321-4483-aa2c-be26ca3b8699@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
+hysteria2://d0aa660d-adf2-4c55-8319-31e99583dce3@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
+hysteria2://f851bda7-d6d7-4a74-b530-ae602df6b82b@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
