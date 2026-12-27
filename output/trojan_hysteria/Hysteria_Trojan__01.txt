@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 22 configs · last update: 10:41 27/12/2026
+#announce: https://t.me/vpnrouter1_bot · 20 configs · last update: 11:24 27/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://5ce9b619-d6bb-4681-88cf-7df615bf0c1e@157.180.7.55:25285?insecure=1&sni=www.bing.com#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D
@@ -23,7 +23,5 @@ trojan://zhs000666@172.66.0.118:443?allowInsecure=1&insecure=1&security=tls&sni=
 trojan://zhs000666@172.66.0.118:443?host=666-4sd.pages.dev&insecure=0&path=%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw&security=tls&sni=666-4sd.pages.dev&type=ws&fp=chrome#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
 trojan://zhs000666@172.66.0.118:443?host=666-4sd.pages.dev&insecure=0&path=%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw&security=tls&sni=666-4sd.pages.dev&type=ws&fp=ios#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
 trojan://zhs000666@172.66.0.118:443?host=666-4sd.pages.dev&insecure=0&path=/%3Fed%3D2560%26proxyip%3Dts.hpc.tw&security=tls&sni=666-4sd.pages.dev&type=ws#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AB%F0%9F%87%AE%20%7C%20%5BBL%5D
-hysteria2://99d8b676-5bf8-4b20-a98f-cce412e288c9@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
-hysteria2://b12470ea-e321-4483-aa2c-be26ca3b8699@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
-hysteria2://d0aa660d-adf2-4c55-8319-31e99583dce3@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
-hysteria2://f851bda7-d6d7-4a74-b530-ae602df6b82b@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
+hysteria2://710340b9-426a-4451-9255-2cc55b061a51@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
+hysteria2://d8a6c564-97ca-4f74-a32d-debe7dbf123f@45.150.38.245:443?sni=45.150.38.245#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
