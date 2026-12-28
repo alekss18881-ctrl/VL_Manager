@@ -2,49 +2,29 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 43 configs · last update: 16:44 28/12/2026
+#announce: https://t.me/vpnrouter1_bot · 23 configs · last update: 18:22 28/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-vless://7d7c2c1a-5220-431e-afb0-3b588baffb83@grimness-backlogs.cdn-content.com:443?encryption=none&security=tls&sni=grimness-backlogs.cdn-content.com&fp=chrome&alpn=http%2F1.1&type=ws&path=/ws&host=grimness-backlogs.cdn-content.com#UnitedStatesBL
-vless://476bdb75-0d9b-49f2-a492-4cd68f594d32@bounded-crammed.video-streams.org:443?encryption=none&security=tls&sni=bounded-crammed.video-streams.org&fp=chrome&type=ws&path=/ws&host=bounded-crammed.video-streams.org#UnitedStatesBL
-vless://18b91bec-1abf-45c0-bd06-f2c6ed22a125@bounded-crammed.video-streams.org:443?encryption=none&security=tls&sni=bounded-crammed.video-streams.org&fp=chrome&alpn=http%2F1.1&type=ws&path=/ws&host=bounded-crammed.video-streams.org#UnitedStatesBL
-vless://3d5f6543-8d96-4e94-b0dc-0a4bc7c3b363@bounded-crammed.video-streams.org:443?encryption=none&security=tls&sni=bounded-crammed.video-streams.org&fp=chrome&type=ws&path=/ws&host=bounded-crammed.video-streams.org#UnitedStatesBL
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@joyfuller-altruists.quick-cdn.net:443?encryption=none&security=tls&sni=joyfuller-altruists.quick-cdn.net&fp=chrome&type=ws&path=/ws&host=joyfuller-altruists.quick-cdn.net#UnitedStatesBL
-vless://409f4682-a458-4671-8805-40dfc6978336@grimness-backlogs.cdn-content.com:443?encryption=none&security=tls&sni=grimness-backlogs.cdn-content.com&fp=chrome&alpn=http%2F1.1&packetEncoding=xudp&type=ws&path=/ws&host=grimness-backlogs.cdn-content.com#UnitedStatesBL
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@joyfuller-altruists.quick-cdn.net:443?encryption=none&security=tls&sni=joyfuller-altruists.quick-cdn.net&fp=chrome&type=ws&path=/ws#UnitedStatesBL
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@sparkling-gadabout.quick-cdn.net:443?encryption=none&security=tls&sni=sparkling-gadabout.quick-cdn.net&fp=chrome&type=ws&path=/ws#UnitedStatesBL
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@joyfuller-altruists.quick-cdn.net:443?encryption=none&security=tls&sni=joyfuller-altruists.quick-cdn.net&fp=firefox&type=ws&path=/ws&host=joyfuller-altruists.quick-cdn.net#UnitedStatesBL
-vless://d6eaeee8-a38b-496a-9db1-2108a9776597@84.75.64.44:443?encryption=none&security=reality&sni=8c7ca4t.de25.rushfield.top&fp=chrome&pbk=E9XXA3EYDVdvzOuTLrJQivJvF5Dt9PH_uIXwTZhbI1E&sid=a99415785d56e056&flow=xtls-rprx-vision&packetEncoding=xudp&type=tcp#UnitedStatesGreenwoodVillageBL
-vless://ba034b42-0ccb-4bbe-a89d-52c9e1460675@91.220.109.3:455?encryption=none&security=tls&sni=s4.24buratino.ru&fp=chrome&alpn=h2&type=grpc&serviceName=buratino#Anycast-IPCIDR
-vless://d6eaeee8-a38b-496a-9db1-2108a9776597@8c7ca4t.de25.rushfield.top:443?encryption=none&security=reality&sni=8c7ca4t.de25.rushfield.top&fp=random&pbk=E9XXA3EYDVdvzOuTLrJQivJvF5Dt9PH_uIXwTZhbI1E&sid=a99415785d56e056&flow=xtls-rprx-vision&type=tcp#UnitedStatesGreenwoodVillageBL
+vless://2e0d54b1-625f-46ec-b235-5fbe7ffa3857@2.27.255.31:443?encryption=none&security=tls&sni=dedu2027.site&fp=chrome&flow=xtls-rprx-vision&type=tcp#LatviaJelgavaBL
 vless://a43d2226-c682-4bd5-a23b-45af981ee9d4@213.110.70.181:443?encryption=none&security=reality&sni=addons.mozilla.org&fp=chrome&pbk=zyEPy9K43T5moVytmxh3ecUXkfZ9tEmM6xNEMMPe8XQ&sid=3f5079f57e81ab41&flow=xtls-rprx-vision&type=tcp#HongKongBL
-vless://bcbd46fb-3585-40b3-a6de-a97e0bd369fb@178.20.208.89:2096?encryption=none&security=tls&sni=create.cloud-accel.uk&fp=ios&alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&type=tcp#..CIDR
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&alpn=http%2F1.1&allowInsecure=0&type=ws&path=/&host=site.check-looks.space#GermanyFalkensteinBL
-vless://bcbd46fb-3585-40b3-a6de-a97e0bd369fb@178.20.208.89:2096?encryption=none&security=tls&sni=create.cloud-accel.uk&fp=chrome&alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&type=tcp#..CIDR
-vless://bcbd46fb-3585-40b3-a6de-a97e0bd369fb@178.20.208.89:2096?encryption=none&security=tls&sni=create.cloud-accel.uk&fp=firefox&alpn=h2%2Chttp%2F1.1&flow=xtls-rprx-vision&type=tcp#..CIDR
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=safari&packetEncoding=xudp&type=ws&path=/&host=site.check-looks.space#GermanyFalkensteinBL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&packetEncoding=xudp&type=ws&host=site.check-looks.space#Anycast-IPBL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=edge&packetEncoding=xudp&type=ws&path=/&host=site.check-looks.space#GermanyFalkensteinBL
+vless://187a5654-dea9-4637-b072-eb0580387ea6@179.253.101.15:443?encryption=none&security=tls&sni=tls-101-85.antiviruses.cc&fp=firefox&flow=xtls-rprx-vision&type=tcp#UnitedStatesOremBL
+vless://2863984f-8c52-4ed9-a9a0-e718386b2047@eu.cosmograff.com:443?encryption=none&security=reality&sni=m.lyard.ru&fp=firefox&pbk=x56un-2RMDIwXT8_D2qiMCyV-IZ7s-nFAf7sinOL2ko&sid=49ba45948553221f&flow=xtls-rprx-vision&type=tcp#PolandWarsawBL
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&alpn=http%2F1.1&type=ws&host=site.check-looks.space#GermanyFalkensteinBL
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&type=ws&path=/&host=site.check-looks.space#GermanyFalkensteinBL
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=firefox&alpn=http%2F1.1&type=ws&path=/&host=site.check-looks.space#GermanyFalkensteinBL
-vless://2863984f-8c52-4ed9-a9a0-e718386b2047@eu.cosmograff.com:443?encryption=none&security=reality&sni=m.lyard.ru&fp=firefox&pbk=x56un-2RMDIwXT8_D2qiMCyV-IZ7s-nFAf7sinOL2ko&sid=49ba45948553221f&flow=xtls-rprx-vision&type=tcp#PolandWarsawBL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=firefox&alpn=http%2F1.1&type=ws&host=site.check-looks.space#Anycast-IPBL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&alpn=http%2F1.1&type=ws&host=site.check-looks.space#Anycast-IPBL
-vless://55bd4521-3f45-4749-9855-6f37d0140984@109.66.98.207:443?encryption=none&security=reality&sni=dc56f0g.pl6.hopnode.icu&fp=firefox&pbk=TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E&sid=943707aa6d8f9300&type=grpc&serviceName=f285e2f0f29d#PolandWarsawrdmiecieBL
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=edge&packetEncoding=xudp&type=ws&path=/&host=site.check-looks.space#GermanyFalkensteinBL
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&packetEncoding=xudp&type=ws&host=site.check-looks.space#GermanyFalkensteinBL
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=safari&packetEncoding=xudp&type=ws&path=/&host=site.check-looks.space#GermanyFalkensteinBL
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&type=ws&host=site.check-looks.space#GermanyFalkensteinBL
-vless://7c99688e-18c6-41a8-94bd-8ecdb22ceb4d@146.75.117.242:443?encryption=none&security=tls&sni=barbered-mattocks.video-streams.org&fp=firefox&type=ws&path=/ws&host=barbered-mattocks.video-streams.org#UnitedStatesBL
-vless://67f19a60-f4da-4e9a-b867-52adb1570625@45.147.201.148:47706?encryption=none&security=reality&sni=9c17fft.de29.mirabelt.icu&fp=edge&pbk=0UWcQgUA_9_bmjsiMH6uG4kr2myVF4N0cCY6t6Jtx2Y&sid=718104a847178e7a&flow=xtls-rprx-vision&type=tcp#GermanyCIDR
-vless://c9c52e8d-1866-4dee-8f54-fa8c625c3ac1@146.75.117.242:443?encryption=none&security=tls&sni=barbered-mattocks.video-streams.org&fp=firefox&type=ws&path=/ws&host=barbered-mattocks.video-streams.org#UnitedStatesBL
-vless://3825dcb0-bc7e-4c8a-832e-b6d74c98e219@api.cherdak.me:443?encryption=none&security=tls&sni=api.cherdak.me&fp=chrome&alpn=http%2F1.1&type=ws&path=/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9&host=api.cherdak.me#Anycast-IPCIDR
-vless://3825dcb0-bc7e-4c8a-832e-b6d74c98e219@api.cherdak.me:443?encryption=none&security=tls&sni=api.cherdak.me&fp=safari&alpn=http%2F1.1&type=ws&path=/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9&host=api.cherdak.me#Anycast-IPCIDR
-vless://67f19a60-f4da-4e9a-b867-52adb1570625@45.147.201.148:47706?encryption=none&security=reality&sni=9c17fft.de29.mirabelt.icu&fp=chrome&pbk=0UWcQgUA_9_bmjsiMH6uG4kr2myVF4N0cCY6t6Jtx2Y&sid=718104a847178e7a&flow=xtls-rprx-vision&type=tcp#GermanyCIDR
-vless://3825dcb0-bc7e-4c8a-832e-b6d74c98e219@api.cherdak.me:443?encryption=none&security=tls&sni=api.cherdak.me&fp=firefox&alpn=http%2F1.1&type=ws&path=/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9&host=api.cherdak.me#Anycast-IPCIDR
-vless://67f19a60-f4da-4e9a-b867-52adb1570625@45.147.201.148:47706?encryption=none&security=reality&sni=9c17fft.de29.mirabelt.icu&fp=safari&pbk=0UWcQgUA_9_bmjsiMH6uG4kr2myVF4N0cCY6t6Jtx2Y&sid=718104a847178e7a&flow=xtls-rprx-vision&type=tcp#GermanyCIDR
-vless://6f46fe49-9692-4e74-bfd0-5515fc677963@bounded-crammed.video-streams.org:443?encryption=none&security=tls&sni=bounded-crammed.video-streams.org&fp=chrome&alpn=http%2F1.1&type=ws&path=/ws&host=bounded-crammed.video-streams.org#UnitedStatesBL
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&alpn=http%2F1.1&allowInsecure=0&type=ws&path=/&host=site.check-looks.space#GermanyFalkensteinBL
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&packetEncoding=xudp&type=ws&path=/&host=site.check-looks.space#GermanyFalkensteinBL
+vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=firefox&alpn=http%2F1.1&type=ws&host=site.check-looks.space#GermanyFalkensteinBL
 vless://76fbf097-5e11-4d39-9cb5-838960308c98@141.193.213.20:2096?encryption=none&security=tls&sni=specialforces.asia&fp=firefox&type=ws&path=/&host=specialforces.asia#SingaporeSingaporeOutramBL
-vless://76fbf097-5e11-4d39-9cb5-838960308c98@news.zoom.us:2096?encryption=none&security=tls&sni=specialforces.asia&fp=chrome&type=ws&path=/&host=specialforces.asia#SingaporeSingaporeOutramBL
-vless://76fbf097-5e11-4d39-9cb5-838960308c98@141.193.213.20:2096?encryption=none&security=tls&sni=specialforces.asia&fp=chrome&type=ws&host=specialforces.asia#SingaporeSingaporeOutramBL
 vless://76fbf097-5e11-4d39-9cb5-838960308c98@news.zoom.us:2096?encryption=none&security=tls&sni=specialforces.asia&fp=firefox&type=ws&path=/&host=specialforces.asia#SingaporeSingaporeOutramBL
-vless://d2285863-72f2-4ba5-8046-21f5066877ab@146.75.37.242:443?encryption=none&security=tls&sni=joyfuller-altruists.quick-cdn.net&fp=chrome&allowInsecure=0&type=ws&path=/ws&host=joyfuller-altruists.quick-cdn.net#UnitedStatesBL
+vless://ac4ee53e-205c-ea61-85d5-d7a13dbece70@31.128.37.8:443?encryption=none&security=reality&sni=eh.vk.com&fp=safari&pbk=8MsnbzzhOSrPRzuOZ93WoH9dpTMaMu0g5MC99eaGLTA&sid=f9577fd72143e7db&flow=xtls-rprx-vision&type=tcp#Anycast-IPCIDR
+vless://cf9b375b-0eff-4762-b312-1ed73c051940@cf.meiqiu816.top:2083?encryption=none&security=tls&sni=cf.meiqiu816.top&fp=chrome&packetEncoding=xudp&type=ws&path=/cfws#UnitedStatesBL
+vless://76fbf097-5e11-4d39-9cb5-838960308c98@141.193.213.20:2096?encryption=none&security=tls&sni=specialforces.asia&fp=chrome&type=ws&host=specialforces.asia#SingaporeSingaporeOutramBL
+vless://cf9b375b-0eff-4762-b312-1ed73c051940@172.67.136.139:2083?encryption=none&security=tls&sni=cf.meiqiu816.top&fp=chrome&packetEncoding=xudp&type=ws&path=/cfws&host=cf.meiqiu816.top#UnitedStatesBL
 vless://cf9b375b-0eff-4762-b312-1ed73c051940@cf.meiqiu816.top:2083?encryption=none&security=tls&sni=cf.meiqiu816.top&fp=chrome&type=ws&path=/cfws&host=cf.meiqiu816.top#UnitedStatesBL
 vless://cf9b375b-0eff-4762-b312-1ed73c051940@cf.meiqiu816.top:2083?encryption=none&security=tls&sni=cf.meiqiu816.top&fp=chrome&type=ws&path=/cfws#UnitedStatesBL
+vless://3825dcb0-bc7e-4c8a-832e-b6d74c98e219@95.129.232.220:443?encryption=none&security=tls&sni=claude.prem-ai.shop&fp=firefox&type=ws&path=/gateway/v1/ws/0b9a45f442be0384dc7d896585f0f588&host=claude.prem-ai.shop#UnitedStatesCIDR
