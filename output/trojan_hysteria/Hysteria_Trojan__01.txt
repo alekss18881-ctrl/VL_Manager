@@ -2,7 +2,7 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 3 configs · last update: 19:27 28/12/2026
+#announce: https://t.me/vpnrouter1_bot · 3 configs · last update: 20:24 28/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
 hysteria2://f25f19f29ce3fb53a35bf1b35b452a43@129.159.156.109:50160?insecure=1&sni=www.bing.com#%F0%9F%87%AE%F0%9F%87%B1%20Israel%2C%20Jerusalem%20%7C%20%5BBL%5D
