@@ -2,9 +2,11 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 3 configs · last update: 20:24 28/12/2026
+#announce: https://t.me/vpnrouter1_bot · 5 configs · last update: 04:19 29/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://f25f19f29ce3fb53a35bf1b35b452a43@129.159.156.109:50160?insecure=1&sni=www.bing.com#%F0%9F%87%AE%F0%9F%87%B1%20Israel%2C%20Jerusalem%20%7C%20%5BBL%5D
-hysteria2://3b798d23-09bc-4f07-8029-9aa7aca6adf7@45.88.176.116:40448?sni=nl.originpull.com#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Shibuya%20City%20%7C%20%5BBL%5D
-trojan://wczsjd7JJitMfGASCiRrQg%3D%3D@43.174.246.31:443?security=tls&type=ws&sni=i.jiecs.top&path=%2Fws#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Limburg%20an%20der%20Lahn%20%7C%20%5BBL%5D
+hysteria2://1Bao3iudBk7TXRea@45.92.160.85:8443?sni=ru4-selfsni-node.nekopass.ru&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20%F0%9F%87%AB%F0%9F%87%AE%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
+trojan://e20fd145-65f1-4aa3-96be-da0524bbb16e@us003.421421.xyz:20230?security=tls&allowInsecure=1&sni=www.alibaba.com&type=ws&host=&path=%252F&fp=&alpn=#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5BBL%5D
+trojan://Puj01Rc8UcA9IzcFcYOs8KMOhCz6aX2Q@104.21.71.115:443?security=tls&allowInsecure=1&sni=libredhistoirechinois.nl.eu.org&type=ws&host=libredhistoirechinois.nl.eu.org&path=%2FtjwsLhx0SFASG4l9FERJ1g&fp=&alpn=#%F0%9F%87%B1%F0%9F%87%BA%20Luxembourg%2C%20Bissen%20%7C%20%5BBL%5D
+trojan://9fee1c7e-4392-4ae2-8366-32b113b80c8b@tw.wuotanz.xyz:443?type=ws&security=tls&fp=chrome&sni=tw.wuotanz.xyz#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2C%20Taoyuan%20%7C%20%5BBL%5D
+trojan://SvCfTrojanbcdd0a945ddc@188.114.98.0:443?alpn=http/1.1&fp=chrome&host=proxy.csctvawtfagent.com&path=/trojan-cf&security=tls&sni=proxy.csctvawtfagent.com&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D
