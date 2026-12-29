@@ -2,10 +2,8 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 4 configs · last update: 11:51 29/12/2026
+#announce: https://t.me/vpnrouter1_bot · 2 configs · last update: 20:36 29/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-hysteria2://f6207505171a5f7e7cb36ae9@158.180.78.108:443?insecure=1&sni=www.bing.com#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2C%20Chuncheon-si%20%7C%20%5BBL%5D
-hysteria2://cdd21509-9f2a-4835-a40f-448d2b4f1db7@85.192.29.175:443?sni=nl-301-hluq.tunel-to-russia.site&fp=firefox&alpn=h3#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20%F0%9F%87%B3%F0%9F%87%B1%20%7C%20%5BBL%5D
-trojan://qGBJd2J3dcviModUGfuh@52.59.252.142:8443?security=tls&sni=www.speedtest.net&type=tcp&alpn=http%2F1.1&fp=chrome&allowInsecure=1#%F0%9F%87%A9%F0%9F%87%AA%20Germany%2C%20Frankfurt%20am%20Main%20%7C%20%5BBL%5D
-trojan://DrmKTHiyxIZPdpvO@153.80.254.25:62421?type=tcp&security=reality&sni=1d9764t.es14.kettlemoor.icu&pbk=cPzRnHxAEvnl9Gr_ossNpv_bVzylgcRgi-ybBaJnGEc&sid=9d9ac77aba5af6e6&fp=firefox&spx=/#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%AA%F0%9F%87%B8%20%7C%20%5BBL%5D
+trojan://e20fd145-65f1-4aa3-96be-da0524bbb16e@us003.421421.xyz:20230?security=tls&allowInsecure=1&sni=www.alibaba.com&type=ws&host=&path=%252F&fp=&alpn=#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Boardman%20%7C%20%F0%9F%8C%90%20%7C%20%5BBL%5D
+trojan://SvCfTrojanbcdd0a945ddc@188.114.98.0:443?alpn=http/1.1&fp=chrome&host=proxy.csctvawtfagent.com&path=/trojan-cf&security=tls&sni=proxy.csctvawtfagent.com&type=ws#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20San%20Jose%20%7C%20%5BBL%5D
