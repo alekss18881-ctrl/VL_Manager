@@ -2,37 +2,9 @@
 #profile-update-interval: 1
 #support-url: https://t.me/vpnrouter1_bot
 #profile-web-page-url: https://github.com/ПУСТО
-#announce: https://t.me/vpnrouter1_bot · 31 configs · last update: 11:35 31/12/2026
+#announce: https://t.me/vpnrouter1_bot · 3 configs · last update: 19:44 31/12/2026
 #subscription-userinfo: upload=0; download=0; total=0; expire=0
 
-vless://ca4281a7-6331-4c16-ad73-482aa56d47e6@3.173.53.133:443?encryption=none&security=tls&sni=d14jyezfrcyf60.cloudfront.net&fp=chrome&alpn=http%2F1.1&type=ws&path=/&host=d14jyezfrcyf60.cloudfront.net#FranceBL
-vless://06285b43-b428-4512-9e49-715154406d4a@plcdn-a1.msemse.ru:443?encryption=none&security=reality&sni=plcdn-a1.msemse.ru&fp=random&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&sid=58b281371fb21d07&flow=xtls-rprx-vision&type=tcp#PolandWarsawBL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=firefox&alpn=http%2F1.1&type=ws&path=/&host=site.check-looks.space#GermanyFalkensteinBL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=edge&packetEncoding=xudp&type=ws&path=/&host=site.check-looks.space#GermanyFalkensteinBL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&alpn=http%2F1.1&allowInsecure=0&type=ws&path=/&host=site.check-looks.space#GermanyFalkensteinBL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=firefox&packetEncoding=xudp&type=ws&host=site.check-looks.space#GermanyFalkensteinBL
-vless://9983627b-bb13-483d-b789-05024496a239@188.114.99.0:443?encryption=none&security=tls&sni=tjc.ensf.top&fp=chrome&alpn=http%2F1.1&type=ws&path=/api/v1/tjc_payment_intent&host=tjc.ensf.top#Anycast-IPBL
-vless://800a232e-97a0-4025-a3ab-afe7636ccacb@172.217.117.24:443?encryption=none&security=tls&sni=tm-google-cloud-260151848748.europe-west3.run.app&fp=chrome&type=ws&path=/&host=tm-google-cloud-260151848748.europe-west3.run.app#GermanyFrankfurtamMainBL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=safari&packetEncoding=xudp&type=ws&path=/&host=site.check-looks.space#GermanyFalkensteinBL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&packetEncoding=xudp&type=ws&host=site.check-looks.space#GermanyFalkensteinBL
+vless://8b2768b4-6568-4bb5-a8eb-4f854e811447@65.9.95.124:443?encryption=none&security=tls&sni=d23br0fn2cyr09.cloudfront.net&fp=chrome&alpn=http%2F1.1&type=httpupgrade#GermanyFalkensteinBL
+vless://9983627b-bb13-483d-b789-05024496a239@188.114.99.0:443?encryption=none&security=tls&sni=tjc.ensf.top&fp=chrome&alpn=http%2F1.1&type=ws&path=/api/v1/tjc_payment_intent&host=tjc.ensf.top#ChinaYouyiluBL
 vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&packetEncoding=xudp&type=ws&path=/&host=site.check-looks.space#GermanyFalkensteinBL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&alpn=http%2F1.1&type=ws&host=site.check-looks.space#GermanyFalkensteinBL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.97.6:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=firefox&alpn=http%2F1.1&type=ws&host=site.check-looks.space#GermanyFalkensteinBL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&type=ws&path=/&host=site.check-looks.space#GermanyFalkensteinBL
-vless://bd6c11e0-0233-4fb1-ba97-8d5f16d7155f@188.114.99.137:2083?encryption=none&security=tls&sni=site.check-looks.space&fp=chrome&type=ws&host=site.check-looks.space#GermanyFalkensteinBL
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.6.186:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.33.59:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=android&packetEncoding=xudp&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
-vless://800a232e-97a0-4025-a3ab-afe7636ccacb@172.217.117.24:443?encryption=none&security=tls&sni=play.google.com&fp=firefox&alpn=http%2F1.1&type=ws&path=/&host=tm-google-cloud-260151848748.europe-west3.run.app#GermanyFrankfurtamMainBL
-vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@172.67.159.162:443?encryption=none&security=tls&sni=abibas.nl.eu.org&fp=chrome&alpn=http%2F1.1&type=ws&path=/l33tLhx0SFASG4l9FERJ1g&host=abibas.nl.eu.org#LuxembourgBissenBL
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.0.1:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=chrome&alpn=http%2F1.1&packetEncoding=xudp&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
-vless://800a232e-97a0-4025-a3ab-afe7636ccacb@172.217.117.24:443?encryption=none&security=tls&sni=play.google.com&fp=chrome&alpn=http%2F1.1&allowInsecure=0&type=ws&path=/&host=tm-google-cloud-260151848748.europe-west3.run.app#GermanyFrankfurtamMainBL
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.156.147:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=safari&packetEncoding=xudp&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.6.186:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=safari&packetEncoding=xudp&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.228:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=android&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
-vless://54b0b6d1-c378-47ae-b4f7-b1755bd6c63a@104.19.0.1:443?encryption=none&security=tls&sni=orc.a56.me&fp=safari&packetEncoding=xudp&type=ws&path=/cdnws&host=orc.a56.me#SingaporeSingaporeJurongEastBL
-vless://54b0b6d1-c378-47ae-b4f7-b1755bd6c63a@104.19.0.1:443?encryption=none&security=tls&sni=orc.a56.me&fp=chrome&packetEncoding=xudp&type=ws&path=/cdnws&host=orc.a56.me#SingaporeSingaporeJurongEastBL
-vless://538193f3-8f09-483f-9a0c-4ee2b2af9d0e@172.67.159.162:443?encryption=none&security=tls&sni=abibas.nl.eu.org&fp=firefox&alpn=http%2F1.1&type=ws&path=/l33tLhx0SFASG4l9FERJ1g&host=abibas.nl.eu.org#LuxembourgBissenBL
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.67.217.240:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=firefox&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.34.106:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=ios&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.70.21:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=edge&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@104.21.34.106:443?encryption=none&security=tls&sni=jp3.yohototo.top&fp=firefox&type=ws&path=/tyxyws&host=jp3.yohototo.top#JapanInzaiOtsukaBL
